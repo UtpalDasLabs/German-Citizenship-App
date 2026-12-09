@@ -214,9 +214,9 @@ Facts and where they come from (all read 8 Dec 2026):
 
 [calm] One. Lotto. In Germany, one field of Lotto six out of forty-nine costs one euro twenty, and of all the money everyone plays, exactly half goes back out as prizes.
 
-> SCENE (stat): The expected value.
-> 60 cents | back, on average, for every 1.20 € @ sixty cents
-> 1 in 139,838,160 | the jackpot chance @ a hundred and forty million
+> SCENE (list): The expected value.
+> About 60 cents back | for every 1.20 €, on average
+> Jackpot chance | 1 in 139,838,160 @ a hundred and forty million
 
 [calm] So, can this rule make you rich with Lotto? Here's the honest answer. On average, one euro twenty buys you sixty cents, plus a small fee on every slip. The jackpot chance is about one in a hundred and forty million. No system changes that. The rule can't make you rich with Lotto, but it can stop Lotto making you poorer: if you play for fun, fine, just know the price of the fun.
 
