@@ -8,6 +8,7 @@ import { timeline } from './lib/timeline';
 import { LongForm, type LongFormProps } from './longform/LongForm';
 import { SeriesShort } from './longform/SeriesShort';
 import { QuestionShort, type QuestionShortProps } from './QuestionShort';
+import { PracticeTest, practiceFrames, type PracticeTestProps } from './practice/PracticeTest';
 
 /**
  * One composition for every question: pick the question with `id`. Its length
@@ -54,6 +55,19 @@ export function Root() {
         defaultProps={{ plan: EMPTY_PLAN } satisfies LongFormProps}
         calculateMetadata={({ props }) => ({
           durationInFrames: Math.max(1, props.plan.total),
+        })}
+      />
+      {/* A long practice test, 16:9, from the shorts' narration (scripts/render-practice.mjs). */}
+      <Composition
+        id="PracticeTest"
+        component={PracticeTest}
+        width={1920}
+        height={1080}
+        fps={FPS}
+        durationInFrames={FPS}
+        defaultProps={{ items: [{ id: 1, n: 1, beatSeconds: {} }], of: 300 } satisfies PracticeTestProps}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(1, practiceFrames(props, FPS)),
         })}
       />
       {/* A vertical short cut from a series video (render-longform.mjs --short). */}
