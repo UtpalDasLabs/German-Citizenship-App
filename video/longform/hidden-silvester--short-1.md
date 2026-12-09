@@ -14,7 +14,8 @@ questions: []
 ## Short
 
 > SCENE (photo): The shelf.
-> shelf-b | Not sold out. Not allowed yet. | color key
+> shelf | 27 December | color key
+> shelf-b | Not sold out. Not allowed yet. | color key @ The shelf is empty
 
 [calm] The twenty-seventh of December, a German supermarket, and the firework shelf is empty.
 
@@ -27,9 +28,9 @@ questions: []
 
 [calm] In Germany, the fireworks you feel in your chest, rockets and bangers, may only be sold from the twenty-ninth to the thirty-first of December. If one of those days is a Sunday, shops may start on the twenty-eighth. This year, that's Tuesday to Thursday.
 
-> SCENE (list): Two categories.
-> Rockets and bangers | 18 and over; set off only on 31 Dec and 1 Jan @ eighteen
-> Sparklers, party poppers | on sale all year, from age 12 @ small stuff
+> SCENE (stat): Two categories.
+> 18+ | rockets and bangers: lit only on 31 Dec and 1 Jan @ eighteen
+> 12+ | sparklers, party poppers: on sale all year @ small stuff
 
 [calm] You must be eighteen to buy them, and you may only set them off on two days: the thirty-first of December and the first of January. The small stuff, sparklers and party poppers, is a different category: on sale all year, for anyone twelve and over.
 

@@ -23,8 +23,8 @@ questions: []
 
 > SCENE (photo): The knock.
 > knock-a |  | color
-> knock-m |  | color @ They agree
-> knock-b | Same night, two kinds of happy. | color key @ turns the radio
+> fw-park |  | color @ rockets to the park
+> midnight-park | Same night, two kinds of happy. | color key @ turns the radio
 
 [warmly] On the thirtieth, Ana knocks on his door. They agree: she takes her rockets to the park, he closes the windows early and turns the radio up. Same night, two kinds of happy.
 
