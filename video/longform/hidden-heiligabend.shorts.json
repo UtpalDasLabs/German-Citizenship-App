@@ -1,0 +1,7 @@
+{
+  "shorts": [
+    { "id": "1", "hook": "In Germany, presents come on the 24th.", "spoken": "In Germany, the presents are opened on the evening of the twenty-fourth. Not on Christmas morning.", "paragraphs": [6, 8, 9] },
+    { "id": "2", "hook": "The Christkind started as a Protestant idea.", "spoken": "The Christkind, who brings presents in southern Germany, started as a Protestant idea.", "paragraphs": [11, 12, 14] },
+    { "id": "3", "hook": "Why a candle in the window on Christmas Eve?", "spoken": "Why do some people in Germany put a candle in the window on Christmas Eve?", "paragraphs": [19, 20] }
+  ]
+}

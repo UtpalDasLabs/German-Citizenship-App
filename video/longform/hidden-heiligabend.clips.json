@@ -1,0 +1,142 @@
+{
+  "topic": "hidden-heiligabend",
+  "note": "Pixabay stock (Content License); no AI footage in draft 1.",
+  "clips": [
+    {
+      "id": "hd-morning",
+      "source": "pixabay",
+      "pixabayId": 31672,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by kelvinreislavras from Pixabay: https://pixabay.com/videos/id-31672/"
+    },
+    {
+      "id": "hd-gift",
+      "source": "pixabay",
+      "pixabayId": 326954,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by Solarselle77 from Pixabay: https://pixabay.com/videos/id-326954/"
+    },
+    {
+      "id": "hd-room",
+      "source": "pixabay",
+      "pixabayId": 142554,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by Joe_hackney from Pixabay: https://pixabay.com/videos/id-142554/"
+    },
+    {
+      "id": "hd-tree-fire",
+      "source": "pixabay",
+      "pixabayId": 3565,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by Skylent from Pixabay: https://pixabay.com/videos/id-3565/"
+    },
+    {
+      "id": "hd-shop",
+      "source": "pixabay",
+      "pixabayId": 159164,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by DocumentaciónAudiovisual from Pixabay: https://pixabay.com/videos/id-159164/"
+    },
+    {
+      "id": "hd-checkout",
+      "source": "pixabay",
+      "pixabayId": 23796,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by klimkin from Pixabay: https://pixabay.com/videos/id-23796/"
+    },
+    {
+      "id": "hd-sunset-a",
+      "source": "pixabay",
+      "pixabayId": 144200,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by Matthias_Groeneveld from Pixabay: https://pixabay.com/videos/id-144200/"
+    },
+    {
+      "id": "hd-glass",
+      "source": "pixabay",
+      "pixabayId": 46348,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by caelan from Pixabay: https://pixabay.com/videos/id-46348/"
+    },
+    {
+      "id": "hd-pew",
+      "source": "pixabay",
+      "pixabayId": 7456,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by tiburi from Pixabay: https://pixabay.com/videos/id-7456/"
+    },
+    {
+      "id": "hd-firs",
+      "source": "pixabay",
+      "pixabayId": 143497,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by L30nxx from Pixabay: https://pixabay.com/videos/id-143497/"
+    },
+    {
+      "id": "hd-bauble",
+      "source": "pixabay",
+      "pixabayId": 141964,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by NickyPe from Pixabay: https://pixabay.com/videos/id-141964/"
+    },
+    {
+      "id": "hd-candle-a",
+      "source": "pixabay",
+      "pixabayId": 33244,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by fabriciosena2020 from Pixabay: https://pixabay.com/videos/id-33244/"
+    },
+    {
+      "id": "hd-candle-b",
+      "source": "pixabay",
+      "pixabayId": 4615,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by MixailMixail from Pixabay: https://pixabay.com/videos/id-4615/"
+    },
+    {
+      "id": "hd-dinner",
+      "source": "pixabay",
+      "pixabayId": 172686,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by Eaktas06 from Pixabay: https://pixabay.com/videos/id-172686/"
+    },
+    {
+      "id": "hd-coffee",
+      "source": "pixabay",
+      "pixabayId": 27230,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by jeffjacobs1990 from Pixabay: https://pixabay.com/videos/id-27230/"
+    },
+    {
+      "id": "hd-presents",
+      "source": "pixabay",
+      "pixabayId": 13236,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by RoyBuri from Pixabay: https://pixabay.com/videos/id-13236/"
+    },
+    {
+      "id": "hd-candle-c",
+      "source": "pixabay",
+      "pixabayId": 63242,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-63242/"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "topic": "hidden-heiligabend",
+  "note": "Every picture, where it came from and under what licence.",
+  "images": [
+    {
+      "id": "nikolaus",
+      "file": "Kath. Illustratie 1869-1870 nr 15 p.113 gravure De H. Nicolaas.jpg",
+      "scene": "Saint Nicholas, engraving 1869",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Signed H.Bogaerts X:A: Walter., scan by Havang(nl)",
+      "date": "1869",
+      "source": "https://commons.wikimedia.org/wiki/File:Kath._Illustratie_1869-1870_nr_15_p.113_gravure_De_H._Nicolaas.jpg",
+      "size": "2993x3953",
+      "sha1": "329c168d015ee025e9d3c2e81674a6b42c05bbc0"
+    },
+    {
+      "id": "luther",
+      "file": "Lucas Cranach (I) - Bildnis Martin Luthers 1532 (Eremitage).jpg",
+      "scene": "Martin Luther, Cranach 1532",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Lucas Cranach the Elder",
+      "date": "between circa 1532 and circa 1533",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_(I)_-_Bildnis_Martin_Luthers_1532_(Eremitage).jpg",
+      "size": "2805x3840",
+      "sha1": "4baca0366a64868c3222eb14e6725f3f94bd763f"
+    },
+    {
+      "id": "christkind-nbg",
+      "file": "2018 Sternstunden-Gala - Rebecca Ammon - by 2eight - DSC5857.jpg",
+      "scene": "The Nuremberg Christkind, 2018",
+      "licence": "CC BY-SA 3.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "author": "Stefan Brending (2eight)",
+      "date": "2018-12-14 20:35:12",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Sternstunden-Gala_-_Rebecca_Ammon_-_by_2eight_-_DSC5857.jpg",
+      "size": "1363x2048",
+      "sha1": "ea97d30af929a59e189f667d34dc29e398e76454"
+    },
+    {
+      "id": "fallersleben",
+      "file": "Hoffmann von Fallersleben by Schumacher 1819.jpg",
+      "scene": "Hoffmann von Fallersleben",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Carl Georg Christian Schumacher",
+      "date": "1819",
+      "source": "https://commons.wikimedia.org/wiki/File:Hoffmann_von_Fallersleben_by_Schumacher_1819.jpg",
+      "size": "468x612",
+      "sha1": "3cd14344bb89089d0d36f4557bd0b26fdb622888"
+    },
+    {
+      "id": "weihnachtsmann-card",
+      "file": "A Merry Christmas, German Santa in Green Robe, Holding a book and many gifts (NBY 2748).jpg",
+      "scene": "A Weihnachtsmann postcard",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Unknown authorUnknown author",
+      "date": "Unknown date",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Merry_Christmas,_German_Santa_in_Green_Robe,_Holding_a_book_and_many_gifts_(NBY_2748).jpg",
+      "size": "524x811",
+      "sha1": "c62c2e7356bb050c3c5376ea01827bd6d0417cab"
+    },
+    {
+      "id": "kalckreuth",
+      "file": "Kalckreuth Children by the Christmas tree.jpg",
+      "scene": "Kalckreuth, children by the tree",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Leopold Graf von Kalckreuth",
+      "date": "first quarter of 20th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalckreuth_Children_by_the_Christmas_tree.jpg",
+      "size": "2326x1979",
+      "sha1": "3c156ae8588dc2bfb8ebcaf33138819abb3790a0"
+    },
+    {
+      "id": "strasbourg",
+      "file": "Innenraum Straßburger Münster 2018.jpg",
+      "scene": "Strasbourg Cathedral",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Kameister",
+      "date": "2018-06-30 15:52:56",
+      "source": "https://commons.wikimedia.org/wiki/File:Innenraum_Stra%C3%9Fburger_M%C3%BCnster_2018.jpg",
+      "size": "4148x3111",
+      "sha1": "24b5293caef2fd494b2ef17851e630a5614046fd"
+    },
+    {
+      "id": "werther",
+      "file": "GoetheDieLeidenDesJungenWerthersTitelblatt1774S51.jpg",
+      "scene": "Werther, 1774",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Johann Wolfgang von Goethe",
+      "date": "1774",
+      "source": "https://commons.wikimedia.org/wiki/File:GoetheDieLeidenDesJungenWerthersTitelblatt1774S51.jpg",
+      "size": "392x554",
+      "sha1": "6beaffb093f5ce65e27e5ed4813021971bfe452f"
+    },
+    {
+      "id": "kartoffelsalat",
+      "file": "Kartoffelsalat mit Wiener Würstchen.JPG",
+      "scene": "Potato salad and sausages",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "3268zauber",
+      "date": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Kartoffelsalat_mit_Wiener_W%C3%BCrstchen.JPG",
+      "size": "3456x2592",
+      "sha1": "aba7ca0a4e75111cff9cc544d0cd23486440fc34"
+    },
+    {
+      "id": "berlin-1961",
+      "file": "Bundesarchiv B 145 Bild-F061394-0001, Berlin, Gewerkschafter aus Libanon.jpg",
+      "scene": "Berlin, 10 Dec 1961",
+      "licence": "CC BY-SA 3.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "author": "Unknown authorUnknown author",
+      "date": "10 December 1961",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F061394-0001,_Berlin,_Gewerkschafter_aus_Libanon.jpg",
+      "size": "790x552",
+      "sha1": "414802e9594b3eb24b7f7e4ae154e4e6a1018a7e"
+    }
+  ]
+}

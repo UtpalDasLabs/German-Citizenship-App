@@ -1,0 +1,38 @@
+{
+  "topic": "hidden-sternsinger",
+  "note": "Pixabay stock (Content License); no AI footage.",
+  "clips": [
+    {
+      "id": "st-door-handle",
+      "source": "pixabay",
+      "pixabayId": 11285,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by GreenCardShow from Pixabay: https://pixabay.com/videos/id-11285/"
+    },
+    {
+      "id": "st-snow-walk",
+      "source": "pixabay",
+      "pixabayId": 1222,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by TBIT from Pixabay: https://pixabay.com/videos/id-1222/"
+    },
+    {
+      "id": "st-snow-street",
+      "source": "pixabay",
+      "pixabayId": 205423,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by adege from Pixabay: https://pixabay.com/videos/id-205423/"
+    },
+    {
+      "id": "st-coins",
+      "source": "pixabay",
+      "pixabayId": 12751,
+      "start": 0,
+      "speed": 1,
+      "credit": "Video by Westark from Pixabay: https://pixabay.com/videos/id-12751/"
+    }
+  ]
+}

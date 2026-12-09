@@ -1,0 +1,150 @@
+{
+  "topic": "hidden-sternsinger",
+  "note": "Every picture, where it came from and under what licence.",
+  "images": [
+    {
+      "id": "door-chalk",
+      "file": "20*C+M+B+24 (Uchtelfangen) 2024-01-07 (01).jpg",
+      "scene": "Blessing above a door, Uchtelfangen 2024",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Simon Mannweiler",
+      "date": "2024-01-06 14:08:51",
+      "source": "https://commons.wikimedia.org/wiki/File:20*C%2BM%2BB%2B24_(Uchtelfangen)_2024-01-07_(01).jpg",
+      "size": "8185x5165",
+      "sha1": "cd906752ea5ad47c5b40d40e22096cf2f3b9655e"
+    },
+    {
+      "id": "st-door-b",
+      "file": "Wuppertal, Kleistplatz 9, Haustür.jpg",
+      "scene": "A front door in Wuppertal",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Im Fokus",
+      "date": "2018-05-08 12:51:20",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Kleistplatz_9,_Haust%C3%BCr.jpg",
+      "size": "2736x3647",
+      "sha1": "3ddc1d807206a0aaf358e096c5e29599ac983152"
+    },
+    {
+      "id": "st-neumarkt",
+      "file": "Sternsingeraussendung Neumarkt 2016 - 115.jpg",
+      "scene": "Sternsinger setting out, Neumarkt 2016",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "DALIBRI",
+      "date": "2016-12-29 12:46:54",
+      "source": "https://commons.wikimedia.org/wiki/File:Sternsingeraussendung_Neumarkt_2016_-_115.jpg",
+      "size": "6000x4000",
+      "sha1": "631b99a013928882ff3ccb932c1a9f0e2360f4db"
+    },
+    {
+      "id": "st-sticker",
+      "file": "Sternsinger Aufkleber in Tauberbischofsheim Heilige drei Könige 2023.jpg",
+      "scene": "Blessing sticker, Tauberbischofsheim 2023",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Triplec85",
+      "date": "6 January 2023 (according to Exif data)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sternsinger_Aufkleber_in_Tauberbischofsheim_Heilige_drei_K%C3%B6nige_2023.jpg",
+      "size": "3648x2736",
+      "sha1": "127c67f631cb8912de23ca10ff42568d10f1a3d5"
+    },
+    {
+      "id": "st-door-night",
+      "file": "Weihnachtsdekoration (Uchtelfangen) 2023-12-30 (01).jpg",
+      "scene": "A door at night",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Simon Mannweiler",
+      "date": "2023-12-30 20:24:44",
+      "source": "https://commons.wikimedia.org/wiki/File:Weihnachtsdekoration_(Uchtelfangen)_2023-12-30_(01).jpg",
+      "size": "4065x6018",
+      "sha1": "8e4c321191c30ffba7f63018bdab3496dedb0520"
+    },
+    {
+      "id": "st-shrine",
+      "file": "Dreikönigenschrein- Kölner Dom.jpg",
+      "scene": "Shrine of the Three Kings, Cologne",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "CherryX",
+      "date": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Dreik%C3%B6nigenschrein-_K%C3%B6lner_Dom.jpg",
+      "size": "2000x1250",
+      "sha1": "a30496367dc660f2ae085048d2f78997050376bd"
+    },
+    {
+      "id": "st-shrine-detail",
+      "file": "Dreikönigenschrein, Salomonsseite (Teilansicht).jpg",
+      "scene": "Shrine detail",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Elya",
+      "date": "2014-07-20",
+      "source": "https://commons.wikimedia.org/wiki/File:Dreik%C3%B6nigenschrein,_Salomonsseite_(Teilansicht).jpg",
+      "size": "2000x1387",
+      "sha1": "80b59ae0457b9767efd8bc4463a499dd81981961"
+    },
+    {
+      "id": "st-shrine-crowd",
+      "file": "Unterschreiten des Dreikönigenschreins zum 850. Jahrestag Translatio.jpg",
+      "scene": "Pilgrims under the shrine",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Elya",
+      "date": "2014-07-23",
+      "source": "https://commons.wikimedia.org/wiki/File:Unterschreiten_des_Dreik%C3%B6nigenschreins_zum_850._Jahrestag_Translatio.jpg",
+      "size": "2000x1411",
+      "sha1": "0e5cb54099e18fff304055463971c2ce49b1437c"
+    },
+    {
+      "id": "st-salzburg",
+      "file": "Salzburg Stift St. Peter Innenhof 052.jpg",
+      "scene": "St. Peter's Abbey, Salzburg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "GFreihalter",
+      "date": "2022-06-30",
+      "source": "https://commons.wikimedia.org/wiki/File:Salzburg_Stift_St._Peter_Innenhof_052.jpg",
+      "size": "4896x3264",
+      "sha1": "9349d38deba583a262bf82b96e5e2604c700c4bc"
+    },
+    {
+      "id": "st-president",
+      "file": "Bundesarchiv B 145 Bild-F064527-0032, Bundespräsident empfängt Sternsinger.jpg",
+      "scene": "The Federal President receives Sternsinger",
+      "licence": "CC BY-SA 3.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "author": "Engelbert Reineke",
+      "date": "1 December 1982",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F064527-0032,_Bundespr%C3%A4sident_empf%C3%A4ngt_Sternsinger.jpg",
+      "size": "800x510",
+      "sha1": "d852e5661cae22f9f2b0a84c1f2ea3059a02e432"
+    },
+    {
+      "id": "st-moosach",
+      "file": "Sternsinger, Neu-St. Martin, Moosach.jpg",
+      "scene": "Sternsinger, Moosach",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Gerda Arendt",
+      "date": "2022-01-06",
+      "source": "https://commons.wikimedia.org/wiki/File:Sternsinger,_Neu-St._Martin,_Moosach.jpg",
+      "size": "2825x2138",
+      "sha1": "10a623228abd1bfe52f998fb046a54c39fa1c2e8"
+    },
+    {
+      "id": "st-door-c",
+      "file": "Sternsinger Aufkleber in Tauberbischofsheim Heilige drei Könige 2023 2.jpg",
+      "scene": "Blessing on a door",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Triplec85",
+      "date": "6 January 2023 (according to Exif data)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sternsinger_Aufkleber_in_Tauberbischofsheim_Heilige_drei_K%C3%B6nige_2023_2.jpg",
+      "size": "3648x2736",
+      "sha1": "9b5690db434e2b02f1bba36023565ba2aca70f09"
+    }
+  ]
+}
