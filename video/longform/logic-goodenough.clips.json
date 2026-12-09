@@ -1,0 +1,107 @@
+{
+  "topic": "logic-goodenough",
+  "note": "Gemini Omni hero clips, Pixar 3D look, one look all episode. Elif and Max are made-up people.",
+  "clips": [
+    {
+      "id": "omni-hook-restaurant",
+      "source": "veo",
+      "file": "veo/goodenough/hook-restaurant.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening lamp light, a living room in a Munich flat. ELIF: a woman in her early thirties, long dark-brown hair, light olive skin, cherry-red coat, expressive face sits on the sofa scrolling a map app full of restaurant pins, zooming and frowning; next to her MAX: a man in his early thirties, light skin, sandy short hair, round friendly face, beige knit sweater and dark blue scarf looks at the clock on the wall, then at his stomach, patiently hungry. Comic, gentle. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.6
+    },
+    {
+      "id": "omni-kitchen-closed",
+      "source": "veo",
+      "file": "veo/goodenough/kitchen-closed.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, night, a quiet Munich street. Same ELIF: a woman in her early thirties, long dark-brown hair, light olive skin, cherry-red coat, expressive face and same MAX: a man in his early thirties, light skin, sandy short hair, round friendly face, beige knit sweater and dark blue scarf arrive at a cosy restaurant door with a small closed sign hanging on it; Elif covers her face with both hands, Max bursts out laughing. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-restaurant"
+    },
+    {
+      "id": "omni-crisps",
+      "source": "veo",
+      "file": "veo/goodenough/crisps.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, night under a street lamp, a bench on a snowy Munich street. Same MAX: a man in his early thirties, light skin, sandy short hair, round friendly face, beige knit sweater and dark blue scarf eats crisps from a bag, same ELIF: a woman in her early thirties, long dark-brown hair, light olive skin, cherry-red coat, expressive face leans her head on his shoulder and steals one; both laugh. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-restaurant"
+    },
+    {
+      "id": "omni-sticky-note",
+      "source": "veo",
+      "file": "veo/goodenough/sticky-note.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, a kitchen table in the Munich flat. Same ELIF: a woman in her early thirties, long dark-brown hair, light olive skin, cherry-red coat, expressive face writes three short lines on a yellow sticky note with a pen, very decisive; same MAX: a man in his early thirties, light skin, sandy short hair, round friendly face, beige knit sweater and dark blue scarf reads over her shoulder and nods, impressed. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-restaurant"
+    },
+    {
+      "id": "omni-dinner",
+      "source": "veo",
+      "file": "veo/goodenough/dinner.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm, busy small Vietnamese restaurant with steam rising from bowls. Same ELIF: a woman in her early thirties, long dark-brown hair, light olive skin, cherry-red coat, expressive face and same MAX: a man in his early thirties, light skin, sandy short hair, round friendly face, beige knit sweater and dark blue scarf sit at a small table with big bowls of noodle soup, laughing, chopsticks in hand. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-restaurant"
+    },
+    {
+      "id": "omni-ending-goodenough",
+      "source": "veo",
+      "file": "veo/goodenough/ending.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, night, a snowy Munich street with warm windows. Same ELIF: a woman in her early thirties, long dark-brown hair, light olive skin, cherry-red coat, expressive face and same MAX: a man in his early thirties, light skin, sandy short hair, round friendly face, beige knit sweater and dark blue scarf walk home arm in arm, full and happy, talking and smiling; Elif shrugs and laughs. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-restaurant"
+    },
+    {
+      "id": "px-office-1950s",
+      "source": "pixabay",
+      "pixabayId": 38626,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by marksalner from Pixabay: https://pixabay.com/videos/id-38626/"
+    },
+    {
+      "id": "px-phones-shop",
+      "source": "pixabay",
+      "pixabayId": 142641,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by u_etjkkdz15b from Pixabay: https://pixabay.com/videos/id-142641/"
+    },
+    {
+      "id": "px-gift-wrap",
+      "source": "pixabay",
+      "pixabayId": 388457,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Suraajm20 from Pixabay: https://pixabay.com/videos/id-388457/"
+    },
+    {
+      "id": "px-job-apply",
+      "source": "pixabay",
+      "pixabayId": 52823,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by dayanandgarg from Pixabay: https://pixabay.com/videos/id-52823/"
+    }
+  ]
+}

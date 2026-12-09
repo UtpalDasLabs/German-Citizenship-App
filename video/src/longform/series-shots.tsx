@@ -1414,3 +1414,177 @@ export function TheatreFade() {
     </AbsoluteFill>
   );
 }
+
+/* Logic to Live By #13-#16 (Jan 2027): pareto, doors, planes, satisfice */
+
+/** #13: seventeen fights sorted into causes, tallest first, with the running share. */
+export function Pareto() {
+  const shot = useShot();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const accent = useAccent();
+  const bars = [
+    { label: 'Dishes', v: 7 },
+    { label: 'Late', v: 6 },
+    { label: 'Heating', v: 2 },
+    { label: 'Music', v: 1 },
+    { label: 'Bathroom', v: 1 },
+  ];
+  const start = cue(shot, 'a small share', fps, { fallback: 0.1 });
+  const share = cue(shot, 'roughly twenty', fps, { fallback: 0.45 });
+  const shape = cue(shot, 'the shape', fps, { fallback: 0.75 });
+  const base = 800;
+  const unit = 70;
+  const total = bars.reduce((s, b) => s + b.v, 0);
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      <div style={{ position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 60, color: C.text }}>
+        A few causes, <span style={{ color: accent }}>most of the effect</span>
+      </div>
+      {bars.map((b, i) => {
+        const at = start + i * Math.round(fps * 0.6);
+        const p = interpolate(frame, [at, at + 18], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic) });
+        const h = b.v * unit * p;
+        const vital = i < 2;
+        const glow = vital ? rise(frame, share, 14) : 0;
+        return (
+          <React.Fragment key={b.label}>
+            <div style={{ position: 'absolute', left: 260 + i * 290, top: base - h, width: 220, height: h, borderRadius: '16px 16px 0 0', background: vital ? accent : '#5B6576', boxShadow: `0 0 ${40 * glow}px ${alpha(accent, 0.6 * glow)}` }} />
+            <div style={{ position: 'absolute', left: 260 + i * 290, top: base - h - 80, width: 220, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 60, color: C.text, opacity: p }}>{b.v}</div>
+            <div style={{ position: 'absolute', left: 230 + i * 290, top: base + 20, width: 280, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 38, color: '#C9D3E0', opacity: p }}>{b.label}</div>
+          </React.Fragment>
+        );
+      })}
+      <div style={{ position: 'absolute', left: 240, top: base - 13 * unit / 1.6 - 150, width: 560, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 46, color: accent, opacity: rise(frame, share, 14) }}>
+        2 of 5 causes · {Math.round((13 / total) * 100)}% of the fights
+      </div>
+      <div style={{ position: 'absolute', bottom: 60, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 46, color: '#C9D3E0', opacity: rise(frame, shape, 14) }}>
+        Never exactly 80/20. <span style={{ color: accent }}>The shape is the point.</span>
+      </div>
+    </AbsoluteFill>
+  );
+}
+
+/** #14: a heavy door that closes and locks, and a light door that swings both ways. */
+export function Doors() {
+  const shot = useShot();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const accent = useAccent();
+  const two = cue(shot, 'two-way door, decide', fps, { fallback: 0.25 });
+  const one = cue(shot, 'one-way door, slow', fps, { fallback: 0.6 });
+  const shut = interpolate(frame, [one, one + 24], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad) });
+  const swing = Math.sin(((frame - two) / fps) * Math.PI * 0.9) * rise(frame, two, 10);
+  const frameBox = (x: number) => ({ position: 'absolute' as const, left: x, top: 200, width: 420, height: 560, border: '10px solid #8A94A6', borderBottom: 'none', borderRadius: '10px 10px 0 0' });
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      <div style={{ position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 60, color: C.text }}>
+        Can you <span style={{ color: accent }}>walk back</span> through it?
+      </div>
+      {/* two-way door, left */}
+      <div style={frameBox(300)} />
+      <div style={{ position: 'absolute', left: 310, top: 210, width: 400, height: 550, background: alpha(accent, 0.35), border: `4px solid ${accent}`, transformOrigin: 'left center', transform: `perspective(1400px) rotateY(${swing * 55}deg)` }} />
+      <div style={{ position: 'absolute', left: 300, top: 790, width: 440, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 52, color: accent, opacity: rise(frame, two, 12) }}>⇄ TWO-WAY</div>
+      <div style={{ position: 'absolute', left: 260, top: 860, width: 520, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 40, color: '#C9D3E0', opacity: rise(frame, two + fps, 12) }}>wrong is cheap: decide fast</div>
+      {/* one-way door, right */}
+      <div style={frameBox(1180)} />
+      <div style={{ position: 'absolute', left: 1190, top: 210, width: 400, height: 550, background: '#5B4636', border: '4px solid #3A2C22', transformOrigin: 'left center', transform: `perspective(1400px) rotateY(${(1 - shut) * -70}deg)` }} />
+      <div style={{ position: 'absolute', left: 1520, top: 470, fontSize: 64, opacity: rise(frame, one + 26, 6), transform: `scale(${1.6 - 0.6 * rise(frame, one + 26, 6)})` }}>🔒</div>
+      <div style={{ position: 'absolute', left: 1180, top: 790, width: 440, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 52, color: '#E8B04B', opacity: rise(frame, one, 12) }}>→ ONE-WAY</div>
+      <div style={{ position: 'absolute', left: 1140, top: 860, width: 520, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 40, color: '#C9D3E0', opacity: rise(frame, one + fps, 12) }}>wrong is expensive: slow down</div>
+    </AbsoluteFill>
+  );
+}
+
+/** A small plane seen from above, as an SVG path (wingspan 200, length 160). */
+function PlaneShape({ color }: { color: string }) {
+  return (
+    <svg width={200} height={160} viewBox="0 0 200 160">
+      <path d="M100 4 C108 4 110 20 110 40 L110 62 L196 84 L196 98 L110 90 L108 130 L134 144 L134 154 L100 148 L66 154 L66 144 L92 130 L90 90 L4 98 L4 84 L90 62 L90 40 C90 20 92 4 100 4 Z" fill={color} />
+      <rect x={44} y={68} width={14} height={22} rx={4} fill="#2A3140" />
+      <rect x={142} y={68} width={14} height={22} rx={4} fill="#2A3140" />
+    </svg>
+  );
+}
+
+/** #15: returning planes show holes on wings and body; the ones hit on the engines fade out. Our illustration, not Wald's. */
+export function Planes() {
+  const shot = useShot();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const accent = useAccent();
+  const holes = cue(shot, 'bullet holes', fps, { fallback: 0.2 });
+  const gone = cue(shot, "didn't come back", fps, { fallback: 0.7 });
+  const rng = (n: number) => { const x = Math.sin(n * 9301 + 49297) * 233280; return x - Math.floor(x); };
+  const planes = Array.from({ length: 12 }, (_, i) => ({ i, engine: i % 4 === 1 }));
+  const wingHole = (k: number) => ({ x: rng(k) < 0.5 ? 10 + rng(k + 1) * 30 : 160 + rng(k + 1) * 30, y: 82 + rng(k + 2) * 10 });
+  const bodyHole = (k: number) => ({ x: 93 + rng(k) * 14, y: 30 + rng(k + 1) * 100 });
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      <div style={{ position: 'absolute', top: 50, left: 0, right: 0, textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 56, color: C.text }}>
+        You only see the planes that <span style={{ color: accent }}>came back</span>
+      </div>
+      {planes.map(({ i, engine }) => {
+        const x = 170 + (i % 6) * 270;
+        const y = 220 + Math.floor(i / 6) * 330;
+        const fade = engine ? 1 - 0.85 * rise(frame, gone, 20) : 1;
+        const dots = engine
+          ? [{ x: 51, y: 79 }, { x: 149, y: 79 }]
+          : Array.from({ length: 6 }, (_, k) => (k % 2 ? wingHole(i * 20 + k) : bodyHole(i * 20 + k)));
+        return (
+          <div key={i} style={{ position: 'absolute', left: x, top: y, width: 200, height: 160, opacity: fade * rise(frame, i * 3, 10) }}>
+            <PlaneShape color={engine && frame > gone ? '#3A4150' : '#8A94A6'} />
+            {dots.map((d, k) => (
+              <div key={k} style={{ position: 'absolute', left: d.x - 6, top: d.y - 6, width: 12, height: 12, borderRadius: 6, background: '#E5484D', opacity: rise(frame, holes + k * 4 + i, 6) }} />
+            ))}
+          </div>
+        );
+      })}
+      <div style={{ position: 'absolute', bottom: 70, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 44, color: '#C9D3E0', opacity: rise(frame, gone, 14) }}>
+        Hit in the engines? <span style={{ color: accent }}>Those planes never made it into the data.</span>
+      </div>
+      <div style={{ position: 'absolute', top: 130, right: 60, fontFamily: FONT, fontWeight: 600, fontSize: 26, color: '#8A94A6' }}>illustration</div>
+    </AbsoluteFill>
+  );
+}
+
+/** #16: options arrive one by one; the bar is set first, and the first option over it wins. */
+export function Satisfice() {
+  const shot = useShot();
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const accent = useAccent();
+  const bar = cue(shot, 'set your bar', fps, { fallback: 0.15 });
+  const first = cue(shot, 'the first option', fps, { fallback: 0.5 });
+  const scores = [0.45, 0.62, 0.78, 0.55, 0.9, 0.7];
+  const threshold = 0.72;
+  const base = 820;
+  const H = 560;
+  const winner = scores.findIndex((s) => s >= threshold);
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      <div style={{ position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', fontFamily: SERIF, fontWeight: 600, fontSize: 60, color: C.text }}>
+        Set the bar <span style={{ color: accent }}>first</span>
+      </div>
+      <div style={{ position: 'absolute', left: 180, right: 180, top: base - threshold * H, height: 0, borderTop: `5px dashed ${accent}`, opacity: rise(frame, bar, 12) }} />
+      <div style={{ position: 'absolute', right: 190, top: base - threshold * H - 60, fontFamily: FONT, fontWeight: 900, fontSize: 40, color: accent, opacity: rise(frame, bar, 12) }}>GOOD ENOUGH</div>
+      {scores.map((s, i) => {
+        const at = bar + fps + i * Math.round(fps * 0.9);
+        const p = interpolate(frame, [at, at + 16], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic) });
+        const after = i > winner && frame > first;
+        const win = i === winner;
+        const h = s * H * p;
+        return (
+          <React.Fragment key={i}>
+            <div style={{ position: 'absolute', left: 260 + i * 240, top: base - h, width: 160, height: h, borderRadius: '14px 14px 0 0', background: win && frame > first ? accent : '#5B6576', opacity: after ? 0.25 : 1 }} />
+            <div style={{ position: 'absolute', left: 260 + i * 240, top: base + 16, width: 160, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 36, color: '#C9D3E0', opacity: p * (after ? 0.35 : 1) }}>option {i + 1}</div>
+            {win && <div style={{ position: 'absolute', left: 260 + i * 240, top: base - h - 110, width: 160, textAlign: 'center', fontSize: 80, opacity: rise(frame, first, 8) }}>✓</div>}
+          </React.Fragment>
+        );
+      })}
+      <div style={{ position: 'absolute', bottom: 60, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 46, color: '#C9D3E0', opacity: rise(frame, first + fps, 14) }}>
+        Take the first one that clears it. <span style={{ color: accent }}>Stop looking.</span>
+      </div>
+    </AbsoluteFill>
+  );
+}

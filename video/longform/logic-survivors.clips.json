@@ -1,0 +1,104 @@
+{
+  "topic": "logic-survivors",
+  "note": "Gemini Omni hero clips, Pixar 3D look, one look all episode. Nadia, Tobi and Selin are made-up people.",
+  "clips": [
+    {
+      "id": "omni-hook-nadia",
+      "source": "veo",
+      "file": "veo/survivors/hook-nadia.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, a small café in Cologne at closing time, chairs on tables. NADIA: a woman in her late twenties, dark curly hair tied back, brown skin, small gold hoop earrings, burgundy top wearing a café apron leans on the counter scrolling her phone, her smile slowly fading into a tired, a little sad look. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.6
+    },
+    {
+      "id": "omni-phone-feed",
+      "source": "veo",
+      "file": "veo/survivors/phone-feed.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, close-up of a stylised cartoon smartphone screen scrolling through cheerful posts: a person holding a new job contract, a certificate with a gold star, a new flat with keys, confetti and hearts. Bright colours, no readable words. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65
+    },
+    {
+      "id": "omni-class-talk",
+      "source": "veo",
+      "file": "veo/survivors/class-talk.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, soft daylight, a German language classroom during a coffee break. Same NADIA: a woman in her late twenties, dark curly hair tied back, brown skin, small gold hoop earrings, burgundy top sits at a table with TOBI: a man in his late twenties, light skin, short red hair, green flannel shirt and SELIN: a woman in her late twenties, long straight black hair, cream turtleneck, paper coffee cups in hand; Tobi shrugs and holds up his fingers counting, Selin laughs and shakes her head, Nadia's face opens in surprise and relief. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-nadia"
+    },
+    {
+      "id": "omni-honest-post",
+      "source": "veo",
+      "file": "veo/survivors/honest-post.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm lamp light at night, a small Cologne flat. Same NADIA: a woman in her late twenties, dark curly hair tied back, brown skin, small gold hoop earrings, burgundy top sits at a desk typing on her laptop, pauses, smiles a little to herself, and presses a key decisively. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-nadia"
+    },
+    {
+      "id": "omni-ending-survivors",
+      "source": "veo",
+      "file": "veo/survivors/ending.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, bright morning light, the same small flat. Same NADIA: a woman in her late twenties, dark curly hair tied back, brown skin, small gold hoop earrings, burgundy top in pyjamas holds her phone, which keeps lighting up with little heart icons, and she laughs in happy surprise, hand over her mouth. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-nadia"
+    },
+    {
+      "id": "px-friends-bench",
+      "source": "pixabay",
+      "pixabayId": 83868,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-83868/"
+    },
+    {
+      "id": "px-fund-chart",
+      "source": "pixabay",
+      "pixabayId": 5435,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-5435/"
+    },
+    {
+      "id": "px-lecture-hall",
+      "source": "pixabay",
+      "pixabayId": 296169,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by padmajatutorials40 from Pixabay: https://pixabay.com/videos/id-296169/"
+    },
+    {
+      "id": "px-old-town",
+      "source": "pixabay",
+      "pixabayId": 34458,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by photoscene from Pixabay: https://pixabay.com/videos/id-34458/"
+    },
+    {
+      "id": "px-phone-woman",
+      "source": "pixabay",
+      "pixabayId": 130647,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-130647/"
+    }
+  ]
+}

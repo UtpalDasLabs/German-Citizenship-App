@@ -1,0 +1,125 @@
+{
+  "topic": "logic-doors",
+  "note": "Gemini Omni hero clips, Pixar 3D look, one look all episode. Karim and Jule are made-up people.",
+  "clips": [
+    {
+      "id": "omni-hook-sofa",
+      "source": "veo",
+      "file": "veo/doors/hook-sofa.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, bright daylight, a furniture showroom full of sofas. KARIM: a man in his mid thirties, short dark wavy hair, olive skin, trimmed stubble, navy bomber jacket over a white T-shirt sits on a grey sofa and bounces slightly to test it, then looks at his phone, swipes, frowns, looks at a green sofa next to it, sighs, completely undecided. Comic, gentle. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.6
+    },
+    {
+      "id": "omni-send",
+      "source": "veo",
+      "file": "veo/doors/send.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, night, inside a Hamburg tram with city lights passing. Same KARIM: a man in his mid thirties, short dark wavy hair, olive skin, trimmed stubble, navy bomber jacket over a white T-shirt types fast on his phone with a tense, hurt face, hesitates one second, then presses send firmly and leans back, jaw tight. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-sofa"
+    },
+    {
+      "id": "omni-jule-reads",
+      "source": "veo",
+      "file": "veo/doors/jule-reads.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm lamp light, a living room in a Hamburg flat. JULE: a woman in her mid thirties, light skin, blonde hair in a messy bun, large round tortoiseshell glasses, rust-orange knit sweater sits on the sofa with a cup of tea, her phone buzzes, she reads it and her face falls; she puts the phone face down slowly. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-sofa"
+    },
+    {
+      "id": "omni-regret",
+      "source": "veo",
+      "file": "veo/doors/regret.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, soft grey Saturday morning, a small café counter. Same KARIM: a man in his mid thirties, short dark wavy hair, olive skin, trimmed stubble, navy bomber jacket over a white T-shirt stands looking down at his phone, reading what he sent, and closes his eyes in regret, rubbing his forehead. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-sofa"
+    },
+    {
+      "id": "omni-better-text",
+      "source": "veo",
+      "file": "veo/doors/better-text.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, soft daylight, a park bench in Hamburg. Same KARIM: a man in his mid thirties, short dark wavy hair, olive skin, trimmed stubble, navy bomber jacket over a white T-shirt types slowly on his phone, deletes, thinks, types a short message, takes a breath and sends it calmly; his shoulders relax. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-sofa"
+    },
+    {
+      "id": "omni-ending-doors",
+      "source": "veo",
+      "file": "veo/doors/ending.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening lamp light, the Hamburg living room with a new green sofa. Same KARIM: a man in his mid thirties, short dark wavy hair, olive skin, trimmed stubble, navy bomber jacket over a white T-shirt and same JULE: a woman in her mid thirties, light skin, blonde hair in a messy bun, large round tortoiseshell glasses, rust-orange knit sweater sit on the green sofa facing each other, talking; Jule laughs, Karim smiles with relief, two cups of tea on the table. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-sofa"
+    },
+    {
+      "id": "px-door-closing",
+      "source": "pixabay",
+      "pixabayId": 125778,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by Kmeel_com from Pixabay: https://pixabay.com/videos/id-125778/"
+    },
+    {
+      "id": "px-door-train",
+      "source": "pixabay",
+      "pixabayId": 71914,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by pauldaley1977 from Pixabay: https://pixabay.com/videos/id-71914/"
+    },
+    {
+      "id": "px-door-swing",
+      "source": "pixabay",
+      "pixabayId": 12513,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by SaigonJoe from Pixabay: https://pixabay.com/videos/id-12513/"
+    },
+    {
+      "id": "px-camera-woman",
+      "source": "pixabay",
+      "pixabayId": 91,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-91/"
+    },
+    {
+      "id": "px-parcel-return",
+      "source": "pixabay",
+      "pixabayId": 388479,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Suraajm20 from Pixabay: https://pixabay.com/videos/id-388479/"
+    },
+    {
+      "id": "px-friends-hug",
+      "source": "pixabay",
+      "pixabayId": 159243,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by laiaduran from Pixabay: https://pixabay.com/videos/id-159243/"
+    }
+  ]
+}

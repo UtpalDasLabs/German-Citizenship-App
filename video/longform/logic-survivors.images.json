@@ -1,0 +1,16 @@
+{
+  "topic": "logic-survivors",
+  "note": "Every picture, where it came from and under what licence.",
+  "images": [
+    {
+      "id": "b17-1943",
+      "file": "B-17F formation over Schweinfurt, Germany, August 17, 1943.jpg",
+      "scene": "B-17 bombers, 1943"
+    },
+    {
+      "id": "columbia-low",
+      "file": "Low Memorial Library Columbia University NYC retouched.jpg",
+      "scene": "Columbia University, New York"
+    }
+  ]
+}

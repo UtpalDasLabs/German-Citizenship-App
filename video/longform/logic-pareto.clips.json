@@ -1,0 +1,107 @@
+{
+  "topic": "logic-pareto",
+  "note": "Gemini Omni hero clips, Pixar 3D look, one look all episode. Mira and Daniel are made-up people.",
+  "clips": [
+    {
+      "id": "omni-hook-fight",
+      "source": "veo",
+      "file": "veo/pareto/hook-fight.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, a small kitchen in an old Leipzig apartment with tall windows. MIRA: a woman in her early thirties, wavy auburn shoulder-length hair, freckles, teal cardigan over a white T-shirt and DANIEL: a man in his early thirties, tall, short black hair, dark brown skin, neat short beard, grey hoodie stand on either side of a sink piled with dirty dishes, both talking at once with exasperated hand gestures, then both throw up their hands and turn away. Light, relatable, not angry or violent. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.6
+    },
+    {
+      "id": "omni-balcony",
+      "source": "veo",
+      "file": "veo/pareto/balcony.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, cool blue night, a small balcony of an old Leipzig apartment, warm light inside. Same DANIEL: a man in his early thirties, tall, short black hair, dark brown skin, neat short beard, grey hoodie leans on the balcony railing outside, quiet and thoughtful; through the glass door, same MIRA: a woman in her early thirties, wavy auburn shoulder-length hair, freckles, teal cardigan over a white T-shirt sits on the sofa hugging a cushion, also quiet. Melancholy but gentle. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-fight"
+    },
+    {
+      "id": "omni-fridge-list",
+      "source": "veo",
+      "file": "veo/pareto/fridge-list.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm morning light, the same small kitchen. Same MIRA: a woman in her early thirties, wavy auburn shoulder-length hair, freckles, teal cardigan over a white T-shirt pins a blank sheet of paper to the fridge with a round magnet and writes a heading with a marker; same DANIEL: a man in his early thirties, tall, short black hair, dark brown skin, neat short beard, grey hoodie watches with a mug of coffee, curious, raising an eyebrow, starting to smile. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-fight"
+    },
+    {
+      "id": "omni-tally",
+      "source": "veo",
+      "file": "veo/pareto/tally.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm lamp light, the same kitchen a month later. Same MIRA: a woman in her early thirties, wavy auburn shoulder-length hair, freckles, teal cardigan over a white T-shirt and same DANIEL: a man in his early thirties, tall, short black hair, dark brown skin, neat short beard, grey hoodie stand at the fridge reading a sheet covered with short lines and tally marks, pointing at it, looking at each other in surprise, then laughing. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-fight"
+    },
+    {
+      "id": "omni-coffee",
+      "source": "veo",
+      "file": "veo/pareto/coffee.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, soft Saturday morning sunlight, a cosy bedroom. Same DANIEL: a man in his early thirties, tall, short black hair, dark brown skin, neat short beard, grey hoodie carefully carries a cup of coffee to the bed and hands it to same MIRA: a woman in her early thirties, wavy auburn shoulder-length hair, freckles, teal cardigan over a white T-shirt, who is sitting up sleepy, and she gives a small warm smile. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-fight"
+    },
+    {
+      "id": "omni-ending-pareto",
+      "source": "veo",
+      "file": "veo/pareto/ending.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, the same kitchen, music playing. Same MIRA: a woman in her early thirties, wavy auburn shoulder-length hair, freckles, teal cardigan over a white T-shirt and same DANIEL: a man in his early thirties, tall, short black hair, dark brown skin, neat short beard, grey hoodie wash up together side by side, one washing, one drying, bumping shoulders and laughing; behind them, a nearly empty sheet on the fridge. No readable text, no logos. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-fight"
+    },
+    {
+      "id": "px-crash-screen",
+      "source": "pixabay",
+      "pixabayId": 27876,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Ceos_Stock from Pixabay: https://pixabay.com/videos/id-27876/"
+    },
+    {
+      "id": "px-vocab-notebook",
+      "source": "pixabay",
+      "pixabayId": 69625,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by SalvadorVaron from Pixabay: https://pixabay.com/videos/id-69625/"
+    },
+    {
+      "id": "px-tidy-room",
+      "source": "pixabay",
+      "pixabayId": 9375,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by chayka1270 from Pixabay: https://pixabay.com/videos/id-9375/"
+    },
+    {
+      "id": "px-todo-circle",
+      "source": "pixabay",
+      "pixabayId": 131993,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Dx21 from Pixabay: https://pixabay.com/videos/id-131993/"
+    }
+  ]
+}
