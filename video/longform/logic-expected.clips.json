@@ -1,0 +1,172 @@
+{
+  "topic": "logic-expected",
+  "note": "Gemini Omni hero clips, Pixar 3D look, one look all episode. Jonas, Lea, Aylin are made-up people.",
+  "clips": [
+    {
+      "id": "omni-hook-jonas",
+      "source": "veo",
+      "file": "veo/expected/hook-jonas.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, a small adult-education classroom in Berlin with a whiteboard showing German words. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater under a dark green parka, gentle shy face. Jonas sits at a desk packing his notebook, glances across the room at LEA: a woman in her early thirties, straight blonde bob, freckles, red scarf, navy coat, warm open smile, who laughs with a classmate. He opens his mouth as if to speak, hesitates, then looks down and zips his bag. Quiet, tender, no dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.6
+    },
+    {
+      "id": "omni-tram-stop",
+      "source": "veo",
+      "file": "veo/expected/tram-stop.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, cold blue night, a Berlin tram stop with a yellow tram arriving, wet pavement reflecting lights. Same JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater under a dark green parka, gentle shy face. Jonas stands alone at the stop, hands in his parka pockets, replaying a moment in his head, winces and shakes his head at himself. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-jonas"
+    },
+    {
+      "id": "omni-jonas-aylin",
+      "source": "veo",
+      "file": "veo/expected/jonas-aylin.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm lamp light, a cosy shared flat living room with plants and a bookshelf. Same JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater under a dark green parka, gentle shy face walks in and drops his bag. His flatmate AYLIN: a woman in her early thirties, long black hair in a high ponytail, oversized lilac hoodie, lively practical face looks up from the sofa, reads his face and raises an eyebrow knowingly; he sighs and sits down next to her. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-jonas"
+    },
+    {
+      "id": "omni-kitchen-maths",
+      "source": "veo",
+      "file": "veo/expected/kitchen-maths.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, a small flat kitchen with a wooden table and two mugs of tea. Same JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater under a dark green parka, gentle shy face sits across from AYLIN: a woman in her early thirties, long black hair in a high ponytail, oversized lilac hoodie, lively practical face. Aylin grabs an envelope and a pen, draws a quick little tree diagram and taps it with the pen, explaining; Jonas leans in, slowly starts to smile. No readable text. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-jonas"
+    },
+    {
+      "id": "omni-bike-mirror",
+      "source": "veo",
+      "file": "veo/expected/bike-mirror.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, grey winter afternoon, a Berlin street with old apartment buildings and parked cars. A cyclist in a beanie rides past too close and clips the side mirror of a parked car; the mirror folds with a snap; the cyclist stops, looks back, puts a hand to their mouth in shock. Light, not dramatic, nobody hurt.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.5
+    },
+    {
+      "id": "omni-checkout",
+      "source": "veo",
+      "file": "veo/expected/checkout.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, bright generic electronics shop with plain white shelves of unbranded headphones and plain grey boxes. Absolutely no logos, no brand names, no letters or text anywhere: plain blank shirts, blank signs, blank leaflet. A friendly cashier in a plain blue shirt holds up a colourful leaflet with only simple shapes on it and smiles hopefully at a customer in a green jacket, who holds a plain grey box and looks at the leaflet with a sceptical, amused face. No dialogue.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65
+    },
+    {
+      "id": "omni-jonas-asks",
+      "source": "veo",
+      "file": "veo/expected/jonas-asks.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm evening light, the doorway of the same small classroom after class. Same JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater under a dark green parka, gentle shy face, a little nervous, rubs the back of his neck and speaks to LEA: a woman in her early thirties, straight blonde bob, freckles, red scarf, navy coat, warm open smile; she tilts her head, then laughs warmly and nods. No dialogue audible.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-jonas"
+    },
+    {
+      "id": "omni-ending",
+      "source": "veo",
+      "file": "veo/expected/ending.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination, warm golden afternoon light, a small cosy Berlin cafe, two cups of coffee and a slice of cake on a round table. Same JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater under a dark green parka, gentle shy face and LEA: a woman in her early thirties, straight blonde bob, freckles, red scarf, navy coat, warm open smile sit across from each other, laughing together, relaxed and happy; she points at something in his notebook and he laughs harder. Joyful and light.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "omni-hook-jonas"
+    },
+    {
+      "id": "ev-calculator",
+      "source": "pixabay",
+      "pixabayId": 5438,
+      "start": 0,
+      "seconds": 10,
+      "speed": 0.8,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-5438/"
+    },
+    {
+      "id": "ev-surprised",
+      "source": "pixabay",
+      "pixabayId": 209854,
+      "start": 0,
+      "seconds": 12,
+      "speed": 0.8,
+      "credit": "Video by conte_public from Pixabay: https://pixabay.com/videos/id-209854/"
+    },
+    {
+      "id": "ev-money",
+      "source": "pixabay",
+      "pixabayId": 5372,
+      "start": 0,
+      "seconds": 12,
+      "speed": 0.8,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-5372/"
+    },
+    {
+      "id": "ev-train",
+      "source": "pixabay",
+      "pixabayId": 36663,
+      "start": 0,
+      "seconds": 10,
+      "speed": 0.8,
+      "credit": "Video by caelan from Pixabay: https://pixabay.com/videos/id-36663/"
+    },
+    {
+      "id": "ev-tram-night",
+      "source": "pixabay",
+      "pixabayId": 6131,
+      "start": 0,
+      "seconds": 15,
+      "speed": 0.75,
+      "credit": "Video by 3593622 from Pixabay: https://pixabay.com/videos/id-6131/"
+    },
+    {
+      "id": "ev-thinking",
+      "source": "pixabay",
+      "pixabayId": 126558,
+      "start": 0,
+      "seconds": 12,
+      "speed": 0.75,
+      "credit": "Video by SoyKhaler from Pixabay: https://pixabay.com/videos/id-126558/"
+    },
+    {
+      "id": "ev-runner",
+      "source": "pixabay",
+      "pixabayId": 8153,
+      "start": 0,
+      "seconds": 12,
+      "speed": 0.75,
+      "credit": "Video by glorydays2012pro from Pixabay: https://pixabay.com/videos/id-8153/"
+    },
+    {
+      "id": "ev-coffee",
+      "source": "pixabay",
+      "pixabayId": 243728,
+      "start": 0,
+      "seconds": 20,
+      "speed": 0.8,
+      "credit": "Video by 바다버스정류장 from Pixabay: https://pixabay.com/videos/id-243728/"
+    },
+    {
+      "id": "ev-study",
+      "source": "pixabay",
+      "pixabayId": 22515,
+      "start": 0,
+      "seconds": 20,
+      "speed": 0.8,
+      "credit": "Video by cirmula from Pixabay: https://pixabay.com/videos/id-22515/"
+    }
+  ]
+}

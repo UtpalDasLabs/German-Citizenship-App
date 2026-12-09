@@ -27,6 +27,9 @@ const runs = (bin) => {
 };
 
 export function ffbin(name) {
+  // A full ffmpeg on the PATH wins: Remotion's bundled Linux build lacks
+  // filters such as setpts, which clip speed needs (cloud renders, 9 Dec 2026).
+  if (runs(name)) return name;
   const bundled = PACKAGE && path.join(VIDEO, 'node_modules', '@remotion', PACKAGE, name);
   return bundled && existsSync(bundled) && runs(bundled) ? bundled : name;
 }
