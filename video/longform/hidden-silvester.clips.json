@@ -1,0 +1,506 @@
+{
+  "topic": "hidden-silvester",
+  "note": "Omni clips (private repo clips/veo/silvester/), Pixabay stock (Content License), Commons photos in hidden-silvester.images.json.",
+  "clips": [
+    {
+      "id": "ana-empty-shelf",
+      "source": "veo",
+      "file": "veo/silvester/ana-empty-shelf.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. A German supermarket aisle in late December. a woman about thirty with dark curly shoulder-length hair, a mustard scarf and a teal winter coat stands at a long metal shelf that is completely empty except for bare price-tag rails. She holds her purse, looks at the bare shelf, then tilts her head, puzzled and half amused. Slow camera push-in towards her face. No readable text anywhere. Curious, light mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni"
+    },
+    {
+      "id": "becker-dog",
+      "source": "veo",
+      "file": "veo/silvester/becker-dog.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. Night in a cosy old German flat. An old grey-muzzled beagle lies under a bed, only its nose and worried eyes showing. an elderly man about seventy with white hair and a brown cardigan kneels beside the bed and gently strokes the dog's head. Through the window, faint coloured flashes in the night sky. Slow sideways camera move. Gentle, tender mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni"
+    },
+    {
+      "id": "ana-knocks",
+      "source": "veo",
+      "file": "veo/silvester/ana-knocks.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. Daytime stairwell of an old German apartment building. The same woman with dark curly hair and mustard scarf stands at an open wooden flat door, holding a small cardboard box. an elderly man about seventy with white hair and a brown cardigan stands in the doorway, an old grey-muzzled beagle peeking past his legs. They talk, then both smile and nod. Warm window light. Friendly mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni",
+      "referenceFrom": "ana-empty-shelf"
+    },
+    {
+      "id": "tv-evening",
+      "source": "veo",
+      "file": "veo/silvester/tv-evening.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. Evening in a warm living room. Three friends sit on a sofa: the same woman with dark curly hair and mustard scarf in the middle, a tall man about thirty with a short blond beard and a grey jumper on one side, a woman about thirty with a red bob and round glasses in a green cardigan on the other. Their faces are lit by the bluish glow of a television that is out of frame. The two friends burst out laughing, the woman in the middle looks from one to the other and starts laughing too. Candles and a dinner table behind them. Slow push-in.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni",
+      "referenceFrom": "ana-empty-shelf"
+    },
+    {
+      "id": "blob-argument",
+      "source": "veo",
+      "file": "veo/silvester/blob-argument.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. Night, a wooden table with a lit candle, a spoon, and a glass bowl of water. The woman with the red bob and round glasses holds up a small lumpy silver metal blob between two fingers; the blond bearded man points at it, arguing playfully; the woman with dark curly hair laughs with her hand over her mouth. Close, warm candlelight. Playful mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni",
+      "referenceFrom": "tv-evening"
+    },
+    {
+      "id": "marzipan-pig",
+      "source": "veo",
+      "file": "veo/silvester/marzipan-pig.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. Close-up of two hands passing a small pink marzipan pig with a tiny green four-leaf clover on its back across a festive table with glasses of sparkling wine, a few streamers and candlelight. Shallow focus, soft sparkle. No faces. Warm, joyful mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni"
+    },
+    {
+      "id": "ana-slide-thought",
+      "source": "veo",
+      "file": "veo/silvester/ana-slide-thought.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. A narrow hallway with coats on hooks. The same woman with dark curly hair, mustard scarf and teal coat stops and looks down at her shoes with a puzzled smile, as if imagining slipping on ice. Snow visible through a glass front door. Slow push-in. Playful mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni",
+      "referenceFrom": "ana-empty-shelf"
+    },
+    {
+      "id": "midnight-park",
+      "source": "veo",
+      "file": "veo/silvester/midnight-park.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. All people are adults. A snowy German city park at midnight. The three friends from the reference image hold lit sparklers; the sky above is full of gold and red fireworks; a church tower stands in silhouette. They cheer and hug. Wide shot, slow camera rise. Joyful mood.",
+      "seconds": 8,
+      "credit": "Made with Google Gemini Omni",
+      "referenceFrom": "tv-evening"
+    },
+    {
+      "id": "shelf",
+      "source": "file",
+      "file": "veo/silvester/ana-empty-shelf.mp4",
+      "start": 0.04,
+      "seconds": 5.5,
+      "speed": 0.8
+    },
+    {
+      "id": "shelf-b",
+      "source": "file",
+      "file": "veo/silvester/ana-empty-shelf.mp4",
+      "start": 5.5,
+      "seconds": 2.5,
+      "speed": 0.47
+    },
+    {
+      "id": "dog",
+      "source": "file",
+      "file": "veo/silvester/becker-dog.mp4",
+      "start": 0.04,
+      "seconds": 5.5,
+      "speed": 0.85
+    },
+    {
+      "id": "dog-b",
+      "source": "file",
+      "file": "veo/silvester/becker-dog.mp4",
+      "start": 5.5,
+      "seconds": 2.5,
+      "speed": 0.5
+    },
+    {
+      "id": "knock-a",
+      "source": "file",
+      "file": "veo/silvester/ana-knocks.mp4",
+      "start": 0.04,
+      "seconds": 3.4,
+      "speed": 0.8
+    },
+    {
+      "id": "knock-m",
+      "source": "file",
+      "file": "veo/silvester/ana-knocks.mp4",
+      "start": 3.4,
+      "seconds": 2.2,
+      "speed": 0.4
+    },
+    {
+      "id": "knock-b",
+      "source": "file",
+      "file": "veo/silvester/ana-knocks.mp4",
+      "start": 5.6,
+      "seconds": 2.4,
+      "speed": 0.5
+    },
+    {
+      "id": "tv-a",
+      "source": "file",
+      "file": "veo/silvester/tv-evening.mp4",
+      "start": 0.04,
+      "seconds": 3.5,
+      "speed": 0.45
+    },
+    {
+      "id": "tv-b",
+      "source": "file",
+      "file": "veo/silvester/tv-evening.mp4",
+      "start": 3.5,
+      "seconds": 2.5,
+      "speed": 0.8
+    },
+    {
+      "id": "tv-c",
+      "source": "file",
+      "file": "veo/silvester/tv-evening.mp4",
+      "start": 6,
+      "seconds": 2,
+      "speed": 0.5
+    },
+    {
+      "id": "blob-a",
+      "source": "file",
+      "file": "veo/silvester/blob-argument.mp4",
+      "start": 0.04,
+      "seconds": 4,
+      "speed": 0.46
+    },
+    {
+      "id": "blob-b",
+      "source": "file",
+      "file": "veo/silvester/blob-argument.mp4",
+      "start": 4,
+      "seconds": 4,
+      "speed": 0.6
+    },
+    {
+      "id": "pig",
+      "source": "file",
+      "file": "veo/silvester/marzipan-pig.mp4",
+      "start": 0.04,
+      "seconds": 8,
+      "speed": 0.85
+    },
+    {
+      "id": "slide",
+      "source": "file",
+      "file": "veo/silvester/ana-slide-thought.mp4",
+      "start": 0.04,
+      "seconds": 8,
+      "speed": 0.85
+    },
+    {
+      "id": "park-a",
+      "source": "file",
+      "file": "veo/silvester/midnight-park.mp4",
+      "start": 0.04,
+      "seconds": 4.5,
+      "speed": 0.85
+    },
+    {
+      "id": "park-b",
+      "source": "file",
+      "file": "veo/silvester/midnight-park.mp4",
+      "start": 4.5,
+      "seconds": 3.5,
+      "speed": 0.8
+    },
+    {
+      "id": "charite",
+      "source": "file",
+      "file": "silvester/photos/px-4711926.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by falco from Pixabay (Content License): https://pixabay.com/photos/charite-berlin-charit%C3%A9-hospital-4711926/"
+    },
+    {
+      "id": "church",
+      "source": "file",
+      "file": "silvester/photos/px-7691753.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by fietzfotos from Pixabay (Content License): https://pixabay.com/photos/fields-ways-village-church-heaven-7691753/"
+    },
+    {
+      "id": "thatch",
+      "source": "file",
+      "file": "silvester/photos/px-2482686.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by Pauline_17 from Pixabay (Content License): https://pixabay.com/photos/friesian-house-house-2482686/"
+    },
+    {
+      "id": "thatch2",
+      "source": "file",
+      "file": "silvester/photos/px-3628032.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by StephanieAlbert from Pixabay (Content License): https://pixabay.com/photos/thatched-cottage-l%C3%BCneburg-heath-3628032/"
+    },
+    {
+      "id": "alex",
+      "source": "file",
+      "file": "silvester/photos/px-5289802.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by WagnerAnne from Pixabay (Content License): https://pixabay.com/photos/berlin-world-clock-alexanderplatz-5289802/",
+      "speed": 0.8
+    },
+    {
+      "id": "berlin-nye",
+      "source": "file",
+      "file": "silvester/photos/px-3372188.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by cozmicphotos from Pixabay (Content License): https://pixabay.com/photos/city-travel-cityscape-reflection-3372188/"
+    },
+    {
+      "id": "blei-set",
+      "source": "file",
+      "file": "silvester/photos/px-1926340.mp4",
+      "start": 0,
+      "seconds": 4.5,
+      "credit": "Photo by anncapictures from Pixabay (Content License): https://pixabay.com/photos/lead-pouring-tradition-prediction-1926340/"
+    },
+    {
+      "id": "pig-photo",
+      "source": "file",
+      "file": "silvester/photos/px-1457311.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by cocoparisienne from Pixabay (Content License): https://pixabay.com/photos/pig-marzipan-pig-animal-lucky-charm-1457311/",
+      "speed": 0.9
+    },
+    {
+      "id": "pig2",
+      "source": "file",
+      "file": "silvester/photos/px-7679674.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by Bru-nO from Pixabay (Content License): https://pixabay.com/photos/pig-marzipan-lucky-pig-pink-7679674/"
+    },
+    {
+      "id": "sweep",
+      "source": "file",
+      "file": "silvester/photos/px-6472673.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by Andreas1967 from Pixabay (Content License): https://pixabay.com/photos/chimney-sweep-chimney-roof-cleaning-6472673/"
+    },
+    {
+      "id": "charms",
+      "source": "file",
+      "file": "silvester/photos/px-7679699.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by Bru-nO from Pixabay (Content License): https://pixabay.com/photos/happiness-horseshoe-chimney-sweeper-7679699/",
+      "speed": 0.95
+    },
+    {
+      "id": "blei-spoon",
+      "source": "file",
+      "file": "silvester/photos/px-4528142.mp4",
+      "start": 0,
+      "seconds": 4.5,
+      "credit": "Photo by oberaichwald from Pixabay (Content License): https://pixabay.com/photos/silvester-party-new-year-fun-4528142/"
+    },
+    {
+      "id": "blei-spoon2",
+      "source": "file",
+      "file": "silvester/photos/px-4528142.mp4",
+      "start": 4.5,
+      "seconds": 4.5,
+      "speed": 0.4
+    },
+    {
+      "id": "fw-spoot",
+      "source": "pixabay",
+      "pixabayId": 32005,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by spoot from Pixabay: https://pixabay.com/videos/id-32005/"
+    },
+    {
+      "id": "fw-newarta",
+      "source": "pixabay",
+      "pixabayId": 32826,
+      "start": 5,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by newarta from Pixabay: https://pixabay.com/videos/id-32826/"
+    },
+    {
+      "id": "fw-hans",
+      "source": "pixabay",
+      "pixabayId": 7122,
+      "start": 10,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by Hans from Pixabay: https://pixabay.com/videos/id-7122/"
+    },
+    {
+      "id": "cart",
+      "source": "pixabay",
+      "pixabayId": 47600,
+      "start": 10,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-47600/"
+    },
+    {
+      "id": "sparkler-np",
+      "source": "pixabay",
+      "pixabayId": 144735,
+      "start": 2,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by NickyPe from Pixabay: https://pixabay.com/videos/id-144735/"
+    },
+    {
+      "id": "sparkler-match",
+      "source": "pixabay",
+      "pixabayId": 1652,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-1652/"
+    },
+    {
+      "id": "snow-walk",
+      "source": "pixabay",
+      "pixabayId": 188778,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by NickyPe from Pixabay: https://pixabay.com/videos/id-188778/"
+    },
+    {
+      "id": "sekt",
+      "source": "pixabay",
+      "pixabayId": 14627,
+      "start": 0,
+      "seconds": 6,
+      "speed": 1,
+      "credit": "Video by torstensimon from Pixabay: https://pixabay.com/videos/id-14627/"
+    },
+    {
+      "id": "bells",
+      "source": "pixabay",
+      "pixabayId": 42183,
+      "start": 0,
+      "seconds": 6,
+      "speed": 1,
+      "credit": "Video by caelan from Pixabay: https://pixabay.com/videos/id-42183/"
+    },
+    {
+      "id": "fire",
+      "source": "pixabay",
+      "pixabayId": 12205,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Joshua_Willson from Pixabay: https://pixabay.com/videos/id-12205/"
+    },
+    {
+      "id": "bonfire",
+      "source": "pixabay",
+      "pixabayId": 41348,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by xat-ch from Pixabay: https://pixabay.com/videos/id-41348/"
+    },
+    {
+      "id": "mushroom",
+      "source": "pixabay",
+      "pixabayId": 28056,
+      "start": 0,
+      "seconds": 8,
+      "speed": 0.9,
+      "credit": "Video by TheMarcKnight from Pixabay: https://pixabay.com/videos/id-28056/"
+    },
+    {
+      "id": "candle",
+      "source": "pixabay",
+      "pixabayId": 56285,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by sunbeamphoto from Pixabay: https://pixabay.com/videos/id-56285/"
+    },
+    {
+      "id": "candle-b",
+      "source": "pixabay",
+      "pixabayId": 21537,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-21537/"
+    },
+    {
+      "id": "wax",
+      "source": "pixabay",
+      "pixabayId": 245978,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-245978/"
+    },
+    {
+      "id": "blob-c",
+      "source": "pixabay",
+      "pixabayId": 99243,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by AttilaPergel from Pixabay: https://pixabay.com/videos/id-99243/"
+    },
+    {
+      "id": "snow-road",
+      "source": "pixabay",
+      "pixabayId": 142334,
+      "start": 0,
+      "seconds": 5,
+      "speed": 1,
+      "credit": "Video by Wazlaw from Pixabay: https://pixabay.com/videos/id-142334/"
+    },
+    {
+      "id": "snow-road2",
+      "source": "pixabay",
+      "pixabayId": 381755,
+      "start": 2,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by gmnick from Pixabay: https://pixabay.com/videos/id-381755/"
+    },
+    {
+      "id": "blei-set2",
+      "source": "file",
+      "file": "silvester/photos/px-1926340.mp4",
+      "start": 4.5,
+      "seconds": 4.5,
+      "speed": 0.6
+    },
+    {
+      "id": "fw-park",
+      "source": "pixabay",
+      "pixabayId": 59757,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by AndersonCampos from Pixabay: https://pixabay.com/videos/id-59757/"
+    },
+    {
+      "id": "sparkler-woman",
+      "source": "pixabay",
+      "pixabayId": 7817,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Qamar-Iqbal76 from Pixabay: https://pixabay.com/videos/id-7817/"
+    },
+    {
+      "id": "pig3",
+      "source": "file",
+      "file": "silvester/photos/px-4705666.mp4",
+      "start": 0,
+      "seconds": 9,
+      "credit": "Photo by NickyPe from Pixabay (Content License): https://pixabay.com/photos/sylvester-lucky-charm-new-years-day-4705666/"
+    }
+  ]
+}
