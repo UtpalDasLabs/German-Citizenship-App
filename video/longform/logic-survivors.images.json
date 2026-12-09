@@ -5,12 +5,31 @@
     {
       "id": "b17-1943",
       "file": "B-17F formation over Schweinfurt, Germany, August 17, 1943.jpg",
-      "scene": "B-17 bombers, 1943"
+      "scene": "B-17 bombers, 1943",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "U.S. Army Air Force",
+      "date": "1943-08-17",
+      "source": "https://commons.wikimedia.org/wiki/File:B-17F_formation_over_Schweinfurt,_Germany,_August_17,_1943.jpg",
+      "size": "1800x1435",
+      "sha1": "802aecca5ff246b17d324be7f02283735478e5ed"
     },
     {
       "id": "columbia-low",
       "file": "Low Memorial Library Columbia University NYC retouched.jpg",
-      "scene": "Columbia University, New York"
+      "scene": "Columbia University, New York",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "unknown",
+      "date": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Low_Memorial_Library_Columbia_University_NYC_retouched.jpg",
+      "size": "1024x768",
+      "sha1": "82afad6b0f9311717dd23ae9b17c36e22ae4cc19"
+    },
+    {
+      "id": "b17-1943b",
+      "file": "Boeing B-17 Flying Fortresses of the 91st BG in flight on 28 July 1943 (IWM FRE3561).jpg",
+      "scene": "B-17s of the 91st Bomb Group, 28 July 1943"
     }
   ]
 }

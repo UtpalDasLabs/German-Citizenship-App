@@ -53,18 +53,26 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): Mira and Daniel in their small Leipzig kitchen, both talking at once, a pile of dishes in the sink between them.
 > omni-hook-fight | Again. | color key
+> px-dishes |  | color @ It's about the dishes
 
 [calm] Mira and Daniel moved in together six months ago. And every week, they have the same fight. Or it feels like the same fight. It's about the dishes. Or about being late. Or about the heating. Or, somehow, about everything.
 
 > SCENE (photo): Daniel alone on the balcony at night, Mira on the sofa inside, both quiet, a glass door between them.
 > omni-balcony | "Is it always going to be like this?" | color key
+> px-man-window |  | color @ Is it always
 
 [calm] After the fight on Sunday, they sit in different rooms, and both think the same thing. Is it always going to be like this? Are we just not good together?
 
 > SCENE (line): The question.
 > Why do we always fight about the same thing? @ Why do we
 
-[curious] Maybe you know this feeling. With a partner, a flatmate, a colleague, your family. A long list of little problems, and no idea where to start.
+[curious] Maybe you know this feeling.
+
+> SCENE (photo): Two colleagues talking at work; a family at a garden table.
+> px-women-talk | A partner, a flatmate, a colleague | color key
+> px-family-table |  | color @ your family
+
+[curious] With a partner, a flatmate, a colleague, your family. A long list of little problems, and no idea where to start.
 
 > SCENE (photo): Mira pinning a sheet of paper to the fridge with a magnet, Daniel watching, curious.
 > omni-fridge-list | A list on the fridge. | color key
@@ -91,6 +99,7 @@ Facts and where they come from (all read 9 Dec 2026):
 > SCENE (stat): The tally after a month.
 > 17 | fights in a month, say
 > 13 | about just two things
+> bg | px-writing
 
 [calm] Say after a month there are seventeen lines. And when they read them, something strange shows up. Thirteen of the seventeen are about just two things.
 
@@ -98,13 +107,20 @@ Facts and where they come from (all read 9 Dec 2026):
 > Dishes | left overnight @ dishes
 > Late | without a message @ without a message
 > Everything else | heating, music, the bathroom @ everything else
+> bg | px-woman-night
 
 [calm] Dishes left in the sink overnight. And being late without sending a message. Everything else, the heating, the music, the bathroom, together, is four fights in a month.
 
 > SCENE (line): The turn.
 > Not everything. Two things. @ Not everything
 
-[curious] So it wasn't everything. It was two things. And two things you can fix. A rule for the dishes: whoever cooks doesn't wash. And a rule for being late: one message, before you're late, not after.
+[curious] So it wasn't everything. It was two things.
+
+> SCENE (photo): Washing up at a sink; a hand typing a short message.
+> px-kitchen | Whoever cooks doesn't wash. | color key
+> px-phone-hand | One message, before you're late. | color @ And a rule for being late
+
+[curious] And two things you can fix. A rule for the dishes: whoever cooks doesn't wash. And a rule for being late: one message, before you're late, not after.
 
 > SCENE (pareto): The seventeen fights sorted by cause, tallest first.
 
@@ -115,24 +131,40 @@ Facts and where they come from (all read 9 Dec 2026):
 > SCENE (photo): Western Electric's Hawthorne Works near Chicago, 1925 (archive photo).
 > hawthorne-1925 | A factory in the 1920s | color key
 
-[calm] The idea has a strange story. In the nineteen twenties, a young engineer called Joseph Juran was checking factory products for faults. He noticed that when you list the faults by how often they happen, a few kinds of fault make up most of the problems.
+[calm] The idea has a strange story. In the nineteen twenties, a young engineer called Joseph Juran was checking factory products for faults.
+
+> SCENE (photo): An old rotary telephone.
+> px-old-phone | A few kinds of fault, most of the problems | color key
+
+[calm] He noticed that when you list the faults by how often they happen, a few kinds of fault make up most of the problems.
+
+> SCENE (photo): A pen writing on paper with ink.
+> px-pen-ink | Named in the late 1940s by Joseph Juran | color key
+
+[calm] Later he saw it everywhere. In absences at work, in the causes of car accidents. When he wrote it down in the late nineteen forties, he needed a name. He remembered that an Italian economist, Vilfredo Pareto, had studied how unevenly wealth was shared.
 
 > SCENE (term): The name.
 > Pareto principle
 > named in the late 1940s by Joseph Juran
 
-[calm] Later he saw it everywhere. In absences at work, in the causes of car accidents. When he wrote it down in the late nineteen forties, he needed a name. He remembered that an Italian economist, Vilfredo Pareto, had studied how unevenly wealth was shared. So he called it the Pareto principle.
+[calm] So he called it the Pareto principle.
+
+> SCENE (photo): A man thinking hard over a laptop.
+> px-woman-thinking | Here's the twist. | color key
+
+[curious] Here's the twist. Years later, Juran admitted it. Pareto had only studied wealth. The general rule, a few things cause most of the effect, everywhere, was Juran's own idea.
 
 > SCENE (quote): Juran, 1974.
 > "I had mistakenly applied the wrong name to the principle."
 > Joseph M. Juran, 1974
 
-[curious] Here's the twist. Years later, Juran admitted it. Pareto had only studied wealth. The general rule, a few things cause most of the effect, everywhere, was Juran's own idea. In nineteen seventy-four he wrote that he had given it the wrong name. Too late. The name had stuck, and it's still Pareto's.
+[curious] In nineteen seventy-four he wrote that he had given it the wrong name. Too late. The name had stuck, and it's still Pareto's.
 
 ## Does it really work
 
 > SCENE (photo): A laptop showing a frozen screen with a crash dialog, an office at night.
 > px-crash-screen | Crash reports | color key
+> px-server |  | color @ Microsoft looked
 
 [calm] Does it really work outside a fridge? Here's a famous test. In two thousand and two, Microsoft looked at the error reports that Windows and Office sent back when they crashed. Crash reports from computers all over the world.
 
@@ -146,7 +178,12 @@ Facts and where they come from (all read 9 Dec 2026):
 > 1% | of the bugs caused
 > 50% | of all errors
 
-[curious] And it got more extreme. Just one percent of the bugs caused half of all the errors. So you don't fix everything. You fix the few things that keep coming back, and most of the trouble goes away.
+[curious] And it got more extreme. Just one percent of the bugs caused half of all the errors.
+
+> SCENE (photo): A developer at a laptop, thinking.
+> px-dev | Fix the few that keep coming back. | color key
+
+[curious] So you don't fix everything. You fix the few things that keep coming back, and most of the trouble goes away.
 
 [calm] That's what Mira and Daniel did. And within a few weeks, the sheet on the fridge had almost nothing new on it.
 
@@ -159,11 +196,17 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): Daniel bringing Mira a cup of coffee in bed on a Saturday morning, a small sleepy smile.
 > omni-coffee | The small things | color key
+> px-breakfast |  | color @ A coffee in the morning
+> px-phone-suit |  | color @ a message when the train
+> omni-ending-pareto |  | color @ Together, they're
 
 [warmly] Juran called the rest "the trivial many". Later he changed it. He called them "the useful many", because people were treating everything outside the top twenty percent as worthless. In a relationship, that's especially wrong. A coffee in the morning, a message when the train is late, a "how was your day" that waits for the answer. None of them is the big cause of anything. Together, they're most of what it feels like to live with someone.
 
-> SCENE (line): Long goals.
-> Some goals have no shortcut. @ no shortcut
+> SCENE (photo): Runners on a beach; students studying together.
+> px-runners | Some goals have no shortcut. | color key
+> px-study-group |  | color @ passing an exam
+> px-beach-run |  | color @ the "eighty percent"
+> px-colleagues |  | color @ And the numbers
 
 [calm] It also breaks on slow, long goals. Getting fit, passing an exam a year from now, building a friendship in a new city. There, the "eighty percent" is often just showing up, again and again. You can't find the vital few and skip the rest. And the numbers are a rule of thumb, not a law of nature. Sometimes it's ninety-ten, sometimes it's seventy-thirty, sometimes there's no pattern at all.
 
@@ -171,12 +214,14 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): A notebook with German vocabulary next to a coffee cup on a tram seat.
 > px-vocab-notebook | 1. Learning German | color key
+> px-pastry |  | color @ But a study
 
 [calm] By the way, this works on more than fights. One. Learning German. German has hundreds of thousands of words. But a study of the Leipzig language corpus found that the two thousand most common words make up about ninety percent of the words in spoken German.
 
 > SCENE (stat): The words you actually hear.
 > 2,000 | most common words
 > ~90% | of spoken German
+> bg | px-library
 
 [calm] Two thousand words. Ninety percent of everyday talk. Newspapers and books need more, but for the bakery, the doctor and your neighbour, the common words come first. Learn those before the rare ones.
 
@@ -187,6 +232,7 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): A tidy living room, a hand putting cushions back on a sofa, guests ringing the bell.
 > px-tidy-room | 3. Guests in ten minutes | color key
+> px-table-set |  | color @ Clean what they'll see
 
 [calm] Three. Guests arrive in ten minutes and the flat is a mess. Don't clean everything. Clean what they'll see: the hallway, the table, the bathroom sink. Ten minutes on the right twenty percent beats an hour on the rest.
 
@@ -195,7 +241,12 @@ Facts and where they come from (all read 9 Dec 2026):
 > SCENE (line): The one question.
 > Which few things keep coming back? @ Which few
 
-[calm] So. When everything feels wrong at once, don't try to fix everything. Write it down for a while. Then ask: which few things keep coming back? Fix those. And keep the small kind things, because they were never the problem.
+[calm] So. When everything feels wrong at once, don't try to fix everything.
+
+> SCENE (photo): A city street, people passing.
+> px-street | Write it down for a while. | color key
+
+[calm] Write it down for a while. Then ask: which few things keep coming back? Fix those. And keep the small kind things, because they were never the problem.
 
 > SCENE (photo): A month later: Mira and Daniel washing up together, laughing, music playing, the fridge sheet nearly empty.
 > omni-ending-pareto | A month later. | color key
@@ -206,6 +257,11 @@ Facts and where they come from (all read 9 Dec 2026):
 > Fix the few. Keep the many. @ Fix the few
 
 [calm] Fix the few. Keep the many.
+
+[calm]
+
+> SCENE (photo): People crossing a busy street.
+> px-crowd | Next time: one-way and two-way doors | color key
 
 [calm] Next time on Logic to Live By: some decisions you can undo, and some you can't. Why you should decide the first kind fast, and the second kind slowly. One-way and two-way doors.
 

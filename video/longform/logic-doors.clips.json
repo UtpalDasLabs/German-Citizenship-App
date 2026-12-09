@@ -91,7 +91,7 @@
       "pixabayId": 12513,
       "start": 0,
       "seconds": 10,
-      "speed": 1,
+      "speed": 0.85,
       "credit": "Video by SaigonJoe from Pixabay: https://pixabay.com/videos/id-12513/"
     },
     {
@@ -99,7 +99,7 @@
       "source": "pixabay",
       "pixabayId": 91,
       "start": 0,
-      "seconds": 12,
+      "seconds": 15,
       "speed": 1,
       "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-91/"
     },
@@ -109,7 +109,7 @@
       "pixabayId": 388479,
       "start": 0,
       "seconds": 10,
-      "speed": 1,
+      "speed": 0.9,
       "credit": "Video by Suraajm20 from Pixabay: https://pixabay.com/videos/id-388479/"
     },
     {
@@ -120,6 +120,231 @@
       "seconds": 13,
       "speed": 1,
       "credit": "Video by laiaduran from Pixabay: https://pixabay.com/videos/id-159243/"
+    },
+    {
+      "id": "px-reading",
+      "source": "pixabay",
+      "pixabayId": 43459,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by Nicolas_Garay from Pixabay: https://pixabay.com/videos/id-43459/"
+    },
+    {
+      "id": "px-old-couple-walk",
+      "source": "pixabay",
+      "pixabayId": 6096,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by 3593622 from Pixabay: https://pixabay.com/videos/id-6096/"
+    },
+    {
+      "id": "px-padlock",
+      "source": "pixabay",
+      "pixabayId": 20459,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by Matthias_Groeneveld from Pixabay: https://pixabay.com/videos/id-20459/"
+    },
+    {
+      "id": "px-haircut",
+      "source": "pixabay",
+      "pixabayId": 39763,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by mostafa_meraji from Pixabay: https://pixabay.com/videos/id-39763/"
+    },
+    {
+      "id": "px-woman-phone",
+      "source": "pixabay",
+      "pixabayId": 38084,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by mephala1980 from Pixabay: https://pixabay.com/videos/id-38084/"
+    },
+    {
+      "id": "px-hamburg-port",
+      "source": "pixabay",
+      "pixabayId": 264433,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by conghuynh8 from Pixabay: https://pixabay.com/videos/id-264433/"
+    },
+    {
+      "id": "px-restaurant",
+      "source": "pixabay",
+      "pixabayId": 13533,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by tiburi from Pixabay: https://pixabay.com/videos/id-13533/"
+    },
+    {
+      "id": "px-tram",
+      "source": "pixabay",
+      "pixabayId": 206637,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by ThomaLutfpv from Pixabay: https://pixabay.com/videos/id-206637/"
+    },
+    {
+      "id": "px-gym",
+      "source": "pixabay",
+      "pixabayId": 148204,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-148204/"
+    },
+    {
+      "id": "px-man-phone-tense",
+      "source": "pixabay",
+      "pixabayId": 61298,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-61298/"
+    },
+    {
+      "id": "px-bed-phone",
+      "source": "pixabay",
+      "pixabayId": 272619,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by DespiertaYa from Pixabay: https://pixabay.com/videos/id-272619/"
+    },
+    {
+      "id": "px-hamburg",
+      "source": "pixabay",
+      "pixabayId": 218404,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by 43485955 from Pixabay: https://pixabay.com/videos/id-218404/"
+    },
+    {
+      "id": "px-boardroom",
+      "source": "pixabay",
+      "pixabayId": 1191,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by Vimeo-Free-Videos from Pixabay: https://pixabay.com/videos/id-1191/"
+    },
+    {
+      "id": "px-meeting",
+      "source": "pixabay",
+      "pixabayId": 137265,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-137265/"
+    },
+    {
+      "id": "px-two-study",
+      "source": "pixabay",
+      "pixabayId": 215471,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by Vacampbe from Pixabay: https://pixabay.com/videos/id-215471/"
+    },
+    {
+      "id": "px-warehouse",
+      "source": "pixabay",
+      "pixabayId": 208160,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by fokus_media from Pixabay: https://pixabay.com/videos/id-208160/"
+    },
+    {
+      "id": "px-office",
+      "source": "pixabay",
+      "pixabayId": 27091,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by chuduyen215 from Pixabay: https://pixabay.com/videos/id-27091/"
+    },
+    {
+      "id": "px-man-thinking",
+      "source": "pixabay",
+      "pixabayId": 126557,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by SoyKhaler from Pixabay: https://pixabay.com/videos/id-126557/"
+    },
+    {
+      "id": "px-man-call",
+      "source": "pixabay",
+      "pixabayId": 86866,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by atiqurrahman0047 from Pixabay: https://pixabay.com/videos/id-86866/"
+    },
+    {
+      "id": "px-walk-sunset",
+      "source": "pixabay",
+      "pixabayId": 202753,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Matthias_Groeneveld from Pixabay: https://pixabay.com/videos/id-202753/"
+    },
+    {
+      "id": "px-laptop-shop",
+      "source": "pixabay",
+      "pixabayId": 39892,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-39892/"
+    },
+    {
+      "id": "px-pro-woman",
+      "source": "pixabay",
+      "pixabayId": 316977,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by TheDigitalChronicles from Pixabay: https://pixabay.com/videos/id-316977/"
+    },
+    {
+      "id": "px-propeller",
+      "source": "pixabay",
+      "pixabayId": 953,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by Vimeo-Free-Videos from Pixabay: https://pixabay.com/videos/id-953/"
+    },
+    {
+      "id": "px-couple-alley",
+      "source": "pixabay",
+      "pixabayId": 3974,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by sferrario1968 from Pixabay: https://pixabay.com/videos/id-3974/"
+    },
+    {
+      "id": "px-sky",
+      "source": "pixabay",
+      "pixabayId": 276392,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by solidkim from Pixabay: https://pixabay.com/videos/id-276392/"
     }
   ]
 }

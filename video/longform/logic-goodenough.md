@@ -82,12 +82,23 @@ Facts and where they come from (all read 9 Dec 2026):
 > Maximising vs satisficing
 > satisficing = satisfy + suffice
 
-[calm] Psychologists describe two ways of choosing. Maximisers want the best. They look at every option before they decide. Satisficers want good enough. They decide what they need, and take the first option that meets it.
+[calm] Psychologists describe two ways of choosing.
+
+> SCENE (photo): Supermarket checkout; a man frowning at his phone.
+> px-checkout | Maximisers want the best. | color key
+> px-man-phone-frown |  | color @ Satisficers want
+
+[calm] Maximisers want the best. They look at every option before they decide. Satisficers want good enough. They decide what they need, and take the first option that meets it.
 
 > SCENE (photo): A black-and-white portrait-style photograph of a 1950s academic office with books and a typewriter.
 > px-office-1950s | 1956 | color key
 
-[calm] The word satisficing is a mix of satisfy and suffice. It comes from Herbert Simon, an economist and psychologist, in nineteen fifty-six. His point was simple. Real people don't have endless time and information to find the best. A smart person doesn't pretend they do. They set a bar that's good enough, and they stop when they reach it.
+[calm] The word satisficing is a mix of satisfy and suffice. It comes from Herbert Simon, an economist and psychologist, in nineteen fifty-six.
+
+> SCENE (photo): A desk with a laptop and a map.
+> px-trip-laptop | Nobody has endless time. | color key
+
+[calm] His point was simple. Real people don't have endless time and information to find the best. A smart person doesn't pretend they do. They set a bar that's good enough, and they stop when they reach it.
 
 > SCENE (satisfice): The bar is drawn first; options rise one by one; the first over it wins.
 
@@ -99,28 +110,40 @@ Facts and where they come from (all read 9 Dec 2026):
 > 548 | graduating students
 > 11 | universities in the USA
 
-[calm] Does it really matter? Here's the study. In two thousand and one, three researchers, Sheena Iyengar, Rachel Wells and Barry Schwartz, followed five hundred and forty-eight students in their last year at eleven American universities, all looking for their first job.
+[calm] Does it really matter? Here's the study.
+
+> SCENE (photo): A young woman looking at her laptop, worried.
+> px-woman-worried | 2001-2002: the job search | color key
+
+[calm] In two thousand and one, three researchers, Sheena Iyengar, Rachel Wells and Barry Schwartz, followed five hundred and forty-eight students in their last year at eleven American universities, all looking for their first job.
 
 > SCENE (list): The test.
 > First | a questionnaire: maximiser or satisficer? @ a questionnaire
 > Then | surveys through the job search @ through the job search
 > At the end | which job, what salary, how do you feel? @ how do you feel
+> bg | px-blur-talk
 
 [calm] First, they measured who was a maximiser and who was a satisficer. Then they asked them, again and again through the job search, how it was going. And at the end: which job did you take, how much does it pay, and how do you feel about it?
 
 > SCENE (stat): Who earned more.
 > $44,515 | maximisers' average starting salary
 > $37,085 | satisficers'
+> bg | px-euro
 
 [curious] The maximisers did better. Their starting salaries were about twenty percent higher. Forty-four and a half thousand dollars, against thirty-seven thousand.
 
 > SCENE (words): How the maximisers felt.
 > pessimistic, stressed, tired, anxious, worried, overwhelmed, depressed
 
-[calm] And they felt worse. At every stage, the maximisers said they felt more pessimistic, more stressed, more anxious, more overwhelmed. And at the end, they were less satisfied with the job they took, even though it paid more. The researchers called the paper: doing better, but feeling worse.
+[calm] And they felt worse. At every stage, the maximisers said they felt more pessimistic, more stressed, more anxious, more overwhelmed.
+
+> SCENE (photo): A stressed woman at her desk.
+> px-stress | Less satisfied with a better-paid job | color key
+
+[calm] And at the end, they were less satisfied with the job they took, even though it paid more. The researchers called the paper: doing better, but feeling worse.
 
 > SCENE (line): Why.
-> The best is always somewhere else. @ The best
+> px-hotel | The best is always somewhere else. @ The best
 
 [curious] Why? Because when you search for the best, every option you didn't take keeps whispering. Maybe the other one was better. When you search for good enough, you know when you've arrived.
 
@@ -136,11 +159,13 @@ Facts and where they come from (all read 9 Dec 2026):
 > Something without meat | yes @ without meat
 > Kitchen open after nine | yes @ after nine
 > Decision time | 4 minutes @ four minutes
+> bg | px-restaurant-table
 
 [calm] The third place she looks at clears all three. Four minutes. Done. She doesn't look at the fourth.
 
 > SCENE (photo): Elif and Max at a small busy Vietnamese restaurant table, steaming bowls, both laughing.
 > omni-dinner | Good enough. Very good. | color key
+> px-noodle-plate |  | color @ the soup is great
 
 [warmly] Is it the best restaurant in Munich? Who knows. It's warm, it's loud, the soup is great, and they're eating at twenty past eight instead of eating crisps at nine.
 
@@ -153,7 +178,17 @@ Facts and where they come from (all read 9 Dec 2026):
 
 [curious] So should you never search hard? No. Here is where the rule breaks.
 
+[calm]
+
+> SCENE (photo): A mouldy strawberry.
+> px-mould | Too low a bar: a flat with mould | color key
+
 [calm] Good enough only works if your bar is right. Set it too low, and you'll settle for a flat with mould or a job that makes you miserable. For one-way doors, like we saw two episodes ago, the big decisions you can't undo, search longer and set the bar higher. For the flat search, remember episode one: look at the first thirty-seven percent to learn what's out there, then take the first one that's better than all of those.
+
+[calm]
+
+> SCENE (photo): Pastries in a bakery display.
+> px-pastry-display | "Good enough" German: fine for the bakery | color key
 
 [calm] And it breaks on slow, long goals. "Good enough" German is a fine bar for the bakery. It's not the bar for a job interview in German. Let the bar rise as you go.
 
@@ -161,6 +196,7 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): A row of smartphones on a shop table, a hand hovering, unsure.
 > px-phones-shop | 1. A new phone | color key
+> px-phone-tap |  | color @ say a good camera
 
 [calm] By the way, this works on shopping too. One. A new phone. Write down the three things you need, say a good camera, a battery that lasts a day, under four hundred euros. The first one that meets all three, buy it. Stop reading reviews.
 

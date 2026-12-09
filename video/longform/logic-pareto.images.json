@@ -5,7 +5,14 @@
     {
       "id": "hawthorne-1925",
       "file": "Hawthorne, Illinois Works of the Western Electric Company, 1925.jpg",
-      "scene": "A factory in the 1920s"
+      "scene": "A factory in the 1920s",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Western Electric Company",
+      "date": "1925",
+      "source": "https://commons.wikimedia.org/wiki/File:Hawthorne,_Illinois_Works_of_the_Western_Electric_Company,_1925.jpg",
+      "size": "2698x994",
+      "sha1": "314985a7370ef280561ec2ee5a0d1278010c50dd"
     }
   ]
 }

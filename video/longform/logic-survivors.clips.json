@@ -70,7 +70,7 @@
       "pixabayId": 5435,
       "start": 0,
       "seconds": 12,
-      "speed": 1,
+      "speed": 0.8,
       "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-5435/"
     },
     {
@@ -79,7 +79,7 @@
       "pixabayId": 296169,
       "start": 0,
       "seconds": 7,
-      "speed": 1,
+      "speed": 0.8,
       "credit": "Video by padmajatutorials40 from Pixabay: https://pixabay.com/videos/id-296169/"
     },
     {
@@ -87,7 +87,7 @@
       "source": "pixabay",
       "pixabayId": 34458,
       "start": 0,
-      "seconds": 14,
+      "seconds": 20,
       "speed": 1,
       "credit": "Video by photoscene from Pixabay: https://pixabay.com/videos/id-34458/"
     },
@@ -99,6 +99,195 @@
       "seconds": 14,
       "speed": 1,
       "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-130647/"
+    },
+    {
+      "id": "px-beach-dinner",
+      "source": "pixabay",
+      "pixabayId": 30905,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Peggy_Marco from Pixabay: https://pixabay.com/videos/id-30905/"
+    },
+    {
+      "id": "px-tech-drawing",
+      "source": "pixabay",
+      "pixabayId": 5373,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-5373/"
+    },
+    {
+      "id": "px-cologne",
+      "source": "pixabay",
+      "pixabayId": 107772,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by Matthias_koll_leverkusen from Pixabay: https://pixabay.com/videos/id-107772/"
+    },
+    {
+      "id": "px-cologne-river",
+      "source": "pixabay",
+      "pixabayId": 8820,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by KlausHausmann from Pixabay: https://pixabay.com/videos/id-8820/"
+    },
+    {
+      "id": "px-old-map",
+      "source": "pixabay",
+      "pixabayId": 30088,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by caelan from Pixabay: https://pixabay.com/videos/id-30088/"
+    },
+    {
+      "id": "px-demolition",
+      "source": "pixabay",
+      "pixabayId": 213450,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by LadislavBur from Pixabay: https://pixabay.com/videos/id-213450/"
+    },
+    {
+      "id": "px-espresso",
+      "source": "pixabay",
+      "pixabayId": 15484,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by ThorstenF from Pixabay: https://pixabay.com/videos/id-15484/"
+    },
+    {
+      "id": "px-wine-candle",
+      "source": "pixabay",
+      "pixabayId": 3152,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Life-Of-Vids from Pixabay: https://pixabay.com/videos/id-3152/"
+    },
+    {
+      "id": "px-couple-car",
+      "source": "pixabay",
+      "pixabayId": 536,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Vimeo-Free-Videos from Pixabay: https://pixabay.com/videos/id-536/"
+    },
+    {
+      "id": "px-yacht",
+      "source": "pixabay",
+      "pixabayId": 119436,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-119436/"
+    },
+    {
+      "id": "px-night-windows",
+      "source": "pixabay",
+      "pixabayId": 50352,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by meztravel from Pixabay: https://pixabay.com/videos/id-50352/"
+    },
+    {
+      "id": "px-woman-phone-smile",
+      "source": "pixabay",
+      "pixabayId": 130652,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-130652/"
+    },
+    {
+      "id": "px-ledger",
+      "source": "pixabay",
+      "pixabayId": 5441,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-5441/"
+    },
+    {
+      "id": "px-teacher",
+      "source": "pixabay",
+      "pixabayId": 11851,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by chayka1270 from Pixabay: https://pixabay.com/videos/id-11851/"
+    },
+    {
+      "id": "px-barista",
+      "source": "pixabay",
+      "pixabayId": 69546,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by MahmurMarganti from Pixabay: https://pixabay.com/videos/id-69546/"
+    },
+    {
+      "id": "px-chalk-graph",
+      "source": "pixabay",
+      "pixabayId": 18442,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by athree23 from Pixabay: https://pixabay.com/videos/id-18442/"
+    },
+    {
+      "id": "px-rubble",
+      "source": "pixabay",
+      "pixabayId": 213447,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by LadislavBur from Pixabay: https://pixabay.com/videos/id-213447/"
+    },
+    {
+      "id": "px-handshake",
+      "source": "pixabay",
+      "pixabayId": 46284,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by huchideng0769 from Pixabay: https://pixabay.com/videos/id-46284/"
+    },
+    {
+      "id": "px-laptop-listing",
+      "source": "pixabay",
+      "pixabayId": 29886,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by conolan from Pixabay: https://pixabay.com/videos/id-29886/"
+    },
+    {
+      "id": "px-office-talk",
+      "source": "pixabay",
+      "pixabayId": 137264,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-137264/"
+    },
+    {
+      "id": "px-pasta",
+      "source": "pixabay",
+      "pixabayId": 250276,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by haruudu from Pixabay: https://pixabay.com/videos/id-250276/"
     }
   ]
 }

@@ -73,7 +73,7 @@
       "pixabayId": 38626,
       "start": 0,
       "seconds": 10,
-      "speed": 1,
+      "speed": 0.85,
       "credit": "Video by marksalner from Pixabay: https://pixabay.com/videos/id-38626/"
     },
     {
@@ -91,7 +91,7 @@
       "pixabayId": 388457,
       "start": 0,
       "seconds": 10,
-      "speed": 1,
+      "speed": 0.78,
       "credit": "Video by Suraajm20 from Pixabay: https://pixabay.com/videos/id-388457/"
     },
     {
@@ -99,9 +99,126 @@
       "source": "pixabay",
       "pixabayId": 52823,
       "start": 0,
+      "seconds": 18,
+      "speed": 0.85,
+      "credit": "Video by dayanandgarg from Pixabay: https://pixabay.com/videos/id-52823/"
+    },
+    {
+      "id": "px-checkout",
+      "source": "pixabay",
+      "pixabayId": 159164,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by DocumentaciónAudiovisual from Pixabay: https://pixabay.com/videos/id-159164/"
+    },
+    {
+      "id": "px-man-phone-frown",
+      "source": "pixabay",
+      "pixabayId": 42408,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by SamuelFJohanns from Pixabay: https://pixabay.com/videos/id-42408/"
+    },
+    {
+      "id": "px-trip-laptop",
+      "source": "pixabay",
+      "pixabayId": 29879,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by conolan from Pixabay: https://pixabay.com/videos/id-29879/"
+    },
+    {
+      "id": "px-woman-worried",
+      "source": "pixabay",
+      "pixabayId": 130645,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-130645/"
+    },
+    {
+      "id": "px-blur-talk",
+      "source": "pixabay",
+      "pixabayId": 1035,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-1035/"
+    },
+    {
+      "id": "px-euro",
+      "source": "pixabay",
+      "pixabayId": 9728,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by frycyk01 from Pixabay: https://pixabay.com/videos/id-9728/"
+    },
+    {
+      "id": "px-stress",
+      "source": "pixabay",
+      "pixabayId": 83875,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-83875/"
+    },
+    {
+      "id": "px-hotel",
+      "source": "pixabay",
+      "pixabayId": 135169,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-135169/"
+    },
+    {
+      "id": "px-restaurant-table",
+      "source": "pixabay",
+      "pixabayId": 2339,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Life-Of-Vids from Pixabay: https://pixabay.com/videos/id-2339/"
+    },
+    {
+      "id": "px-noodle-plate",
+      "source": "pixabay",
+      "pixabayId": 37816,
+      "start": 0,
       "seconds": 14,
       "speed": 1,
-      "credit": "Video by dayanandgarg from Pixabay: https://pixabay.com/videos/id-52823/"
+      "credit": "Video by duwanz from Pixabay: https://pixabay.com/videos/id-37816/"
+    },
+    {
+      "id": "px-mould",
+      "source": "pixabay",
+      "pixabayId": 42166,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by adege from Pixabay: https://pixabay.com/videos/id-42166/"
+    },
+    {
+      "id": "px-pastry-display",
+      "source": "pixabay",
+      "pixabayId": 26865,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by kdv888 from Pixabay: https://pixabay.com/videos/id-26865/"
+    },
+    {
+      "id": "px-phone-tap",
+      "source": "pixabay",
+      "pixabayId": 103,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-103/"
     }
   ]
 }

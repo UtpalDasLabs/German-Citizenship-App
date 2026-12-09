@@ -53,21 +53,25 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): Karim on a sofa in a furniture showroom, bouncing slightly to test it, a phone full of open tabs in his hand.
 > omni-hook-sofa | Week three. | color key
+> px-man-phone-tense |  | color @ Forty-two tabs
 
 [calm] Karim has been choosing a sofa for three weeks. Grey or green. Two seats or three. Forty-two tabs open on his phone. He's read every review. He still can't decide.
 
 > SCENE (photo): Karim on a tram at night, typing fast on his phone with a tense face, thumb over the send button.
 > omni-send | 30 seconds. | color key
+> px-tram |  | color @ Something sharp
 
 [calm] Then on Friday, after a fight with his partner Jule about the weekend, it takes him thirty seconds to type a message. Something sharp. Something he doesn't fully mean. He presses send.
 
-> SCENE (line): The question.
-> Why are we slow on small things and fast on big ones? @ Why are we
+> SCENE (photo): A woman reading a message on her phone; a woman lying in bed with her phone.
+> px-woman-phone | Why are we slow on small things and fast on big ones? | color key
+> px-bed-phone |  | color @ Maybe you know
 
 [curious] Three weeks for a sofa. Thirty seconds for the message he can't take back. Maybe you know this. We agonise over things that don't matter, and rush the things that do.
 
 > SCENE (photo): Jule at home reading the message on her phone, her face falling, a cup of tea going cold beside her.
 > omni-jule-reads | Delivered. Read. | color key
+> px-boardroom |  | color @ a letter to the owners
 
 [calm] There's one question that fixes this. It comes from, of all places, a letter to the owners of a big company. And it's about doors.
 
@@ -85,11 +89,14 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): A heavy old wooden door in a stairwell swinging shut with a clunk.
 > px-door-closing | One-way door | color key
+> px-padlock |  | color @ Quitting a job
 
 [calm] Some decisions are one-way doors. You walk through, the door closes behind you, and you can't come back. Quitting a job you can't get back. Moving out of a flat you'll never find again in this city. Saying something cruel to someone you love.
 
 > SCENE (photo): A light glass door to a café swinging open and back, people walking in and out.
 > px-door-swing | Two-way door | color key
+> px-haircut |  | color @ A haircut
+> px-restaurant |  | color @ A restaurant
 
 [calm] But most decisions are two-way doors. You walk through, you don't like it, you walk back. A sofa you can return. A new route to work. A haircut. A restaurant.
 
@@ -97,14 +104,25 @@ Facts and where they come from (all read 9 Dec 2026):
 
 [curious] And here's the rule. For a two-way door, decide quickly. Being wrong is cheap. For a one-way door, slow down. Sleep on it, ask someone, get more information. Being wrong is expensive.
 
+> SCENE (photo): Shelves in a big warehouse; a meeting at a whiteboard.
+> px-warehouse | Type 1 and Type 2 decisions | color key
+
+[calm] Jeff Bezos, who founded Amazon, wrote about this in his letter to shareholders in two thousand sixteen.
+
 > SCENE (term): Where it comes from.
 > Type 1 and Type 2 decisions
 > Jeff Bezos, letter to Amazon shareholders, 2016
 
-[calm] Jeff Bezos, who founded Amazon, wrote about this in his letter to shareholders in two thousand sixteen. He called them Type 1 and Type 2 decisions. His worry was that as a company grows, it starts treating every small, reversible decision like an irreversible one. Slow, heavy, careful, for things that didn't need it.
+[calm] He called them Type 1 and Type 2 decisions.
+
+> SCENE (photo): Colleagues at a whiteboard.
+> px-meeting | Heavy process for light decisions | color key
+
+[calm] His worry was that as a company grows, it starts treating every small, reversible decision like an irreversible one. Slow, heavy, careful, for things that didn't need it.
 
 > SCENE (stat): How much to know first.
 > ~70% | of the information you wish you had
+> bg | px-office
 
 [calm] A year later he added a number. Most decisions, he wrote, should be made with about seventy percent of the information you wish you had. If you wait for ninety, you're probably too slow.
 
@@ -112,6 +130,7 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): Karim at a café counter, staring at his phone, the sent message on screen, regret on his face.
 > omni-regret | Which door was that? | color key
+> px-hamburg |  | color @ The message?
 
 [warmly] So picture Karim, Saturday morning, looking at what he sent. The sofa? A two-way door. He can return it. Three weeks of research for a door that swings both ways. The message? That one was much closer to a one-way door. You can apologise, but you can't make someone un-read it.
 
@@ -131,6 +150,7 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): A student photographer taking pictures.
 > px-camera-woman | Harvard, 2002 | color key
+> px-reading |  | color @ Each student printed
 
 [curious] Do people naturally like two-way doors? Too much, it turns out. Two psychologists at Harvard, Daniel Gilbert and Jane Ebert, tested this with students in a photography course. Each student printed two favourite photos and had to give one of them away.
 
@@ -138,25 +158,34 @@ Facts and where they come from (all read 9 Dec 2026):
 > Group A | could swap within a few days @ could swap
 > Group B | final: no swapping @ final
 > Who liked their photo more? | Group B @ who liked
+> bg | px-two-study
 
 [calm] Some were told they could swap within a few days. Others were told the choice was final. Over the following days, the students who could not change their minds came to like their photo more. The ones who could swap didn't. They kept wondering. And only one of them actually swapped.
 
 > SCENE (stat): What people choose anyway.
 > 66% | still chose to be able to change their mind
+> bg | px-sky
 
 [curious] Then the twist. In a second study, the researchers asked students which version they'd rather be in. Sixty-six percent chose the one where they could change their mind. The one that made people less happy.
+
+[calm]
+
+> SCENE (photo): A man thinking, then a couple walking down an old street.
+> px-man-thinking | Decide fast. Then close the door yourself. | color key
+> px-couple-alley |  | color @ Stop reading sofa
 
 [calm] So a two-way door is great for deciding fast. But once you've decided, close it yourself. Stop reading sofa reviews after you've bought the sofa.
 
 ## Where the rule breaks
 
-> SCENE (line): Careful.
-> Some doors only look like two-way doors. @ only look
+> SCENE (photo): Container ships in Hamburg's port.
+> px-hamburg-port | Some doors only look like two-way doors. | color key
 
 [curious] Here is where the rule breaks. Some doors look like two-way doors, and aren't. "Let's just try living together for a while" sounds reversible. But if you give up your flat in a city where flats are hard to find, the door behind you might be locked.
 
 > SCENE (photo): Train doors closing.
 > px-door-train | Check the lock. | color key
+> px-gym |  | color @ And the rule doesn't help
 
 [calm] So before you call something reversible, check the price of coming back. Money, time, trust. And the rule doesn't help much with slow, long goals, like learning a language or getting fit. Those aren't one door. They're a thousand small two-way doors, and the hard part isn't deciding. It's walking through again tomorrow.
 
@@ -164,6 +193,7 @@ Facts and where they come from (all read 9 Dec 2026):
 
 > SCENE (photo): A parcel on a doormat, a hand peeling off a return label.
 > px-parcel-return | 1. Buying online | color key
+> px-laptop-shop |  | color @ you have fourteen days
 
 [calm] By the way, Germany has two-way doors built into its law. One. Buying online. For most things you buy online from a business, you have fourteen days to change your mind and send it back. In a shop, there's no such right. So for an online purchase you can be quick. Just check that the shop isn't one of the exceptions.
 
@@ -171,17 +201,24 @@ Facts and where they come from (all read 9 Dec 2026):
 > 14 days | to withdraw from an online purchase
 > 2 weeks | notice in a probation period of up to 6 months
 
-[calm] Two. A new job. Most jobs here start with a probation period, the Probezeit, of up to six months. During it, either side can end the job with two weeks' notice. That makes a new job less of a one-way door than it feels. Quitting your old one, though, is usually the real one-way door. Slow down there.
+[calm] Two. A new job. Most jobs here start with a probation period, the Probezeit, of up to six months. During it, either side can end the job with two weeks' notice.
+
+> SCENE (photo): A woman on her first day in a new job.
+> px-pro-woman | Probezeit: up to 6 months | color key
+
+[calm] That makes a new job less of a one-way door than it feels. Quitting your old one, though, is usually the real one-way door. Slow down there.
 
 > SCENE (photo): Two friends hugging on a hill above a city.
 > px-friends-hug | 3. The hard talk | color key
+> px-man-call |  | color @ Calling isn't
+> px-old-couple-walk |  | color @ Never calling
 
 [calm] Three. The hard talk. Picture two old friends who haven't spoken since an argument. Calling isn't the risky door. Calling can go well, or awkward, and you can try again. Never calling, year after year, that's the door that quietly closes.
 
 ## The takeaway
 
 > SCENE (line): The one question.
-> Can I walk back through this door? @ Can I walk back
+> px-walk-sunset | Can I walk back through this door? @ Can I walk back
 
 [calm] So. Before any decision, ask one question: if this goes wrong, can I walk back through this door? If yes, decide fast and stop looking. If no, slow down, and if you're angry, wait one night.
 
@@ -194,6 +231,11 @@ Facts and where they come from (all read 9 Dec 2026):
 > Fast through the swinging doors. Slow through the heavy ones. @ Fast through
 
 [calm] Fast through the swinging doors. Slow through the heavy ones.
+
+[calm]
+
+> SCENE (photo): An old propeller plane.
+> px-propeller | Next time: the planes that didn't come back | color key
 
 [calm] Next time on Logic to Live By: why every success story you hear is a little bit misleading. The planes that didn't come back.
 

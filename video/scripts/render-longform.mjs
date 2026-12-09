@@ -246,6 +246,7 @@ if (silent) for (const s of plan.shots) s.paras = s.paras.map((p) => ({ ...p, sr
 // row (the player loops it). Timing as in screenLines() in src/longform/plan.ts.
 // Give the scene a second clip (`> id2 |  | color @ cue`) or a longer one.
 // Override with --allow-loop.
+if (process.env.SHOT_TABLE) for (const sh of plan.shots) console.log(`${(sh.from / FPS).toFixed(0).padStart(4)}s ${(sh.frames / FPS).toFixed(1).padStart(5)}s ${sh.key.padEnd(9)} ${sh.scene.slice(0, 70)}`);
 if (!args.includes('--allow-loop')) {
   const cueAt = (sh, phrase) => {
     const needle = phrase.toLowerCase();
