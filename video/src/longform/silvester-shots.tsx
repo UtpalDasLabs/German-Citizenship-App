@@ -82,6 +82,7 @@ export function Blob() {
   const shape = rise(frame, read.at, 16);
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      <div style={{ position: 'absolute', inset: 0, transform: 'translate(-60px, 60px) scale(1.3)', transformOrigin: '50% 50%' }}>
       {/* candle */}
       <div style={{ position: 'absolute', left: 560, top: 560, width: 70, height: 200, borderRadius: 10, background: '#F3E9D2' }} />
       <div style={{ position: 'absolute', left: 575, top: 470 + 6 * glow, width: 40, height: 80, borderRadius: '50% 50% 50% 50% / 60% 60% 40% 40%', background: `radial-gradient(circle at 50% 70%, #FFF3B0, ${accent})`, opacity: 0.9 }} />
@@ -101,8 +102,9 @@ export function Blob() {
         <path d="M60 220 C 40 140, 120 80, 180 120 C 210 40, 320 50, 330 130 C 400 150, 390 260, 300 260 C 260 320, 150 320, 130 270 C 70 300, 30 260, 60 220 Z" fill="#C9D3E0" stroke="#8A94A6" strokeWidth="6" />
       </svg>
       <div style={{ position: 'absolute', left: 1300, top: 720, width: 500, textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: 50, color: accent, opacity: shape }}>a ship? a dragon?</div>
+      </div>
       {[melt, pour, read].map((l, i) => (
-        <div key={i} style={{ position: 'absolute', top: 90, left: 160 + i * 560, width: 520, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 56, color: i === 2 ? accent : C.text, opacity: rise(frame, l.at, 12) }}>
+        <div key={i} style={{ position: 'absolute', top: 150, left: 160 + i * 560, width: 520, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 56, color: i === 2 ? accent : C.text, opacity: rise(frame, l.at, 12) }}>
           {i + 1}. {l.fields[0]}
         </div>
       ))}

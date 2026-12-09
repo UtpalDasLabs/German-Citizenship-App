@@ -50,9 +50,9 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 
 [calm] In Germany, the fireworks you feel in your chest, rockets and bangers, may only be sold from the twenty-ninth to the thirty-first of December. If one of those days is a Sunday, shops may start on the twenty-eighth. This year, that's Tuesday to Thursday.
 
-> SCENE (list): Two categories.
-> Rockets and bangers | 18 and over; set off only on 31 Dec and 1 Jan @ eighteen
-> Sparklers, party poppers | on sale all year, from age 12 @ small stuff
+> SCENE (stat): Two categories.
+> 18+ | rockets and bangers: lit only on 31 Dec and 1 Jan @ eighteen
+> 12+ | sparklers, party poppers: on sale all year @ small stuff
 
 [calm] You must be eighteen to buy them, and you may only set them off on two days: the thirty-first of December and the first of January. The small stuff, sparklers and party poppers, is a different category: on sale all year, for anyone twelve and over.
 
@@ -98,9 +98,8 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 
 ## Why all the noise?
 
-> SCENE (bignums): The name.
-> Pope Silvester the First
-> 31.12.335 | the day he died @ thirty-first
+> SCENE (stat): The name.
+> 335 | Pope Silvester the First dies, on 31 December
 
 [curious] But why does a whole country get this loud on one night? Start with the name. Silvester is named after Pope Silvester the First, who died on the thirty-first of December, three thirty-five.
 
@@ -123,29 +122,26 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 
 [warmly] Back to Ana. On the thirty-first, at Jonas and Lea's flat, the TV goes on before dinner. A black-and-white sketch, in English.
 
-> SCENE (list): The sketch.
-> Miss Sophie turns 90 | four friends at the table @ ninetieth
-> All four have died | so the butler, James, plays them @ have all died
-> Every toast | James drinks it himself @ drinks every toast
+> SCENE (stat): The sketch.
+> 90 | Miss Sophie's birthday
+> 4 | friends, all dead: James plays them, and drinks every toast @ four friends
 
 [amused] Miss Sophie celebrates her ninetieth birthday with four friends who have all died, so her butler James plays all four, and drinks every toast himself.
 
 > SCENE (stat): Dinner for One.
-> 1963 | recorded in Hamburg for NDR, 18 minutes @ Hamburg
+> 1963 | recorded in Hamburg for NDR, 18 minutes
 > 1972 | on German TV every New Year's Eve since @ since
 
 [calm] It's called Dinner for One. Eighteen minutes, recorded in Hamburg in nineteen sixty-three for the broadcaster N D R, and shown on German TV every New Year's Eve since nineteen seventy-two.
 
 > SCENE (stat): And in Britain?
-> Most repeated | programme on German TV, said Guinness @ Guinness
+> No. 1 | most repeated programme on German TV, said Guinness
 > 2018 | its first national airing in Britain @ twenty eighteen
 
 [curious] The Guinness Book of Records once listed it as the most repeated programme on German television. In Britain, where it is set, almost nobody knows it. Its first national airing there was in twenty eighteen.
 
-> SCENE (receipt): The line.
-> bg | candle-b
-> Dinner for One | Every year
-> ==The same procedure as every year, James.== | Miss Sophie's answer @ every year
+> SCENE (photo): The line.
+> candle-b | "The same procedure as every year, James." | color key
 
 [warmly] Ana notices something odd. Jonas and Lea laugh before the jokes. They know every line. "The same procedure as last year, Miss Sophie?" "The same procedure as every year, James." In Germany, that line is now simply how you describe a tradition.
 
@@ -164,10 +160,9 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 
 [calm] You melt a piece on the spoon over the candle, tip it into the water, and it hardens. The leaflet in the box tells you what your shape means for the year.
 
-> SCENE (list): Not lead any more.
-> Old kits | more than 70% lead @ seventy
-> EU limit since April 2018 | 0.3% lead in products @ point three
-> Today | tin or wax @ tin or wax
+> SCENE (stat): Not lead any more.
+> 0.3% | EU limit on lead in products, since April 2018
+> 70%+ | lead in the old kits @ seventy
 
 [calm] Except it isn't lead any more. Since April twenty eighteen, an EU rule limits lead in products to zero point three percent. The old kits were more than seventy percent lead, so they left the shops. Today people pour tin or wax.
 
@@ -214,8 +209,8 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 [curious] At a quarter to twelve, everyone starts saying [[Guten Rutsch]]. Literally: a good slide. Ana pictures ice on the pavement. Wrong. There are two stories.
 
 > SCENE (rutsch): Two signposts.
-> Rosh | Hebrew: head, beginning @ Rosh Hashanah
-> Rutsch | 19th-century dialect: a short trip @ North German
+> Rosh | Hebrew: beginning @ Rosh Hashanah
+> Rutsch | old dialect: a trip @ North German
 > Most likely: have a good trip into the new year @ most likely
 
 [calm] One says Rutsch comes from Rosh, as in Rosh Hashanah, the Jewish New Year: rosh means head, or beginning. The other says Rutsch was a nineteenth-century North German dialect word for a short trip. Newer research, and the months between the two New Years, speak against the first. So [[Guten Rutsch]] most likely means: have a good trip into the new year.

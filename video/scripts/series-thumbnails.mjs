@@ -36,6 +36,7 @@ const THUMBS = [
   { topic: 'logic-scheduling', series: 'logic', photo: 'thumb-ana', side: true, pos: '42%', narrow: true, lines: ['The talk you', 'keep postponing'], accent: 'postponing', tag: 'Which task first? The rule that fixes it' },
   { topic: 'logic-sunkcost', series: 'logic', photo: 'thumb-lena', side: true, pos: '55%', narrow: true, lines: ['Four years.', 'Stay?'], accent: 'Stay?', tag: 'The logic of money and time already spent' },
   // Martinstag A/B test (YouTube "Test & compare", from 3 Nov 2026): B and C against the lantern thumbnail.
+  { topic: 'hidden-silvester', series: 'hidden', photo: 'thumb-shelf', side: true, pos: '30%', narrow: true, lines: ['27 Dec.', 'Empty shelf?'], accent: 'Empty shelf?', tag: 'Your first Silvester in Germany' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-b-cloak', series: 'hidden', photo: 'thumb-cloak', side: true, pos: '75%', narrow: true, lines: ['He cut his', 'coat in half'], accent: 'half', tag: 'Why Germany walks with lanterns on 11 Nov' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-c-geese', series: 'hidden', photo: 'thumb-geese', side: true, pos: '72%', narrow: true, lines: ['Betrayed by', 'geese'], accent: 'geese', tag: 'Martinstag: lanterns, geese, a cloak' },
   { topic: 'food-pretzel-v4', series: 'hidden', photo: 'thumb-pretzel', side: true, pos: '40%', narrow: true, lines: ['Dipped in', 'drain cleaner?'], accent: 'drain cleaner?', tag: 'Why it is fine, and what is not' },

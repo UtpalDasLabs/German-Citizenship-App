@@ -77,7 +77,8 @@
       "file": "veo/silvester/ana-empty-shelf.mp4",
       "start": 0.04,
       "seconds": 5.5,
-      "speed": 0.8
+      "speed": 0.8,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "shelf-b",
@@ -93,7 +94,8 @@
       "file": "veo/silvester/becker-dog.mp4",
       "start": 0.04,
       "seconds": 5.5,
-      "speed": 0.85
+      "speed": 0.85,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "dog-b",
@@ -109,7 +111,8 @@
       "file": "veo/silvester/ana-knocks.mp4",
       "start": 0.04,
       "seconds": 3.4,
-      "speed": 0.8
+      "speed": 0.8,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "knock-m",
@@ -133,7 +136,8 @@
       "file": "veo/silvester/tv-evening.mp4",
       "start": 0.04,
       "seconds": 3.5,
-      "speed": 0.45
+      "speed": 0.45,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "tv-b",
@@ -157,7 +161,8 @@
       "file": "veo/silvester/blob-argument.mp4",
       "start": 0.04,
       "seconds": 4,
-      "speed": 0.46
+      "speed": 0.46,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "blob-b",
@@ -173,7 +178,8 @@
       "file": "veo/silvester/marzipan-pig.mp4",
       "start": 0.04,
       "seconds": 8,
-      "speed": 0.85
+      "speed": 0.85,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "slide",
@@ -181,7 +187,8 @@
       "file": "veo/silvester/ana-slide-thought.mp4",
       "start": 0.04,
       "seconds": 8,
-      "speed": 0.85
+      "speed": 0.85,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "park-a",
@@ -189,7 +196,8 @@
       "file": "veo/silvester/midnight-park.mp4",
       "start": 0.04,
       "seconds": 4.5,
-      "speed": 0.85
+      "speed": 0.85,
+      "credit": "Scene made with Google Gemini Omni (Ana, Jonas, Lea and Herr Becker are made-up characters)"
     },
     {
       "id": "park-b",
@@ -328,7 +336,7 @@
       "id": "fw-hans",
       "source": "pixabay",
       "pixabayId": 7122,
-      "start": 10,
+      "start": 14,
       "seconds": 8,
       "speed": 1,
       "credit": "Video by Hans from Pixabay: https://pixabay.com/videos/id-7122/"
