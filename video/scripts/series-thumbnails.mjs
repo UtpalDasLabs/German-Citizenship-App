@@ -35,6 +35,9 @@ const THUMBS = [
   { topic: 'logic-caching', series: 'logic', photo: 'thumb-maya', side: true, pos: '22%', narrow: true, lines: ['Why friendships', 'fade without', 'a fight'], accent: 'fade', tag: 'What computers know about keeping things close' },
   { topic: 'logic-scheduling', series: 'logic', photo: 'thumb-ana', side: true, pos: '42%', narrow: true, lines: ['The talk you', 'keep postponing'], accent: 'postponing', tag: 'Which task first? The rule that fixes it' },
   { topic: 'logic-sunkcost', series: 'logic', photo: 'thumb-lena', side: true, pos: '55%', narrow: true, lines: ['Four years.', 'Stay?'], accent: 'Stay?', tag: 'The logic of money and time already spent' },
+  // Logic #9 hook test (YouTube "Test & compare", creator 9 Dec 2026): A life, B Lotto.
+  { topic: 'logic-expected', series: 'logic', photo: 'thumb-jonas', side: true, pos: '70%', narrow: true, lines: ['What if she', 'says no?'], accent: 'no?', tag: 'The logic of a small risk for something big' },
+  { topic: 'logic-expected', name: 'logic-expected-b-lotto', series: 'logic', photo: 'thumb-coins', side: true, pos: '40%', narrow: true, lines: ['Rich with', 'Lotto?'], accent: 'Lotto?', tag: '1 in 139,838,160: what one number says' },
   // Martinstag A/B test (YouTube "Test & compare", from 3 Nov 2026): B and C against the lantern thumbnail.
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-b-cloak', series: 'hidden', photo: 'thumb-cloak', side: true, pos: '75%', narrow: true, lines: ['He cut his', 'coat in half'], accent: 'half', tag: 'Why Germany walks with lanterns on 11 Nov' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-c-geese', series: 'hidden', photo: 'thumb-geese', side: true, pos: '72%', narrow: true, lines: ['Betrayed by', 'geese'], accent: 'geese', tag: 'Martinstag: lanterns, geese, a cloak' },
