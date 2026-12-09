@@ -1,0 +1,280 @@
+{
+  "topic": "food-potato",
+  "note": "Higgsfield (Seedance) clips made 1 Dec 2026 under the unlimited plan, Omni (storybook) for the two friends and the legend, Pixabay stock (Content License).",
+  "clips": [
+    {
+      "id": "hf-hook",
+      "source": "file",
+      "file": "higgsfield/07-potato/07_c01-hook.mp4",
+      "start": 0,
+      "seconds": 8,
+      "credit": "A potato from the soil: made with Higgsfield (Seedance)",
+      "speed": 0.8
+    },
+    {
+      "id": "hf-king",
+      "source": "file",
+      "file": "higgsfield/07-potato/07_c02-king.mp4",
+      "start": 0,
+      "seconds": 8,
+      "credit": "The king's desk: made with Higgsfield (Seedance)",
+      "speed": 0.75
+    },
+    {
+      "id": "hf-village",
+      "source": "file",
+      "file": "higgsfield/07-potato/07_c03-village.mp4",
+      "start": 0,
+      "seconds": 8,
+      "credit": "Villagers and the cart: made with Higgsfield (Seedance)",
+      "speed": 0.7
+    },
+    {
+      "id": "hf-archive",
+      "source": "file",
+      "file": "higgsfield/07-potato/07_c04-archive.mp4",
+      "start": 0,
+      "seconds": 8,
+      "credit": "The archive: made with Higgsfield (Seedance)",
+      "speed": 0.7
+    },
+    {
+      "id": "hf-finale",
+      "source": "file",
+      "file": "higgsfield/07-potato/07_c05-finale.mp4",
+      "start": 0,
+      "seconds": 8,
+      "credit": "A bowl of potatoes: made with Higgsfield (Seedance)",
+      "speed": 0.7
+    },
+    {
+      "id": "pd-terrace",
+      "source": "veo",
+      "file": "veo/pd-terrace.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. Ben (tall, short dark hair, dark wool jacket) and Lena (shorter, short brown bob, red scarf, olive-green coat), seen only from behind, faces never visible. They walk up wide stone vineyard terraces in a baroque palace park towards a yellow palace on a hill, autumn afternoon light; Ben holds a single potato in one hand. Slow tracking shot from behind. No text.",
+      "seconds": 8,
+      "credit": "Two friends at Sanssouci: made with Gemini Omni",
+      "speed": 0.7
+    },
+    {
+      "id": "pd-guards",
+      "source": "veo",
+      "file": "veo/pd-guards.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. At night, two 18th-century Prussian soldiers in blue coats and tricorn hats stand at the edge of a moonlit potato field, seen from behind; in the foreground a peasant in a simple smock creeps between the rows with a sack, seen from behind. Playful, legend-like mood, slow push-in. No text.",
+      "seconds": 8,
+      "credit": "The legend of the guarded field: made with Gemini Omni",
+      "speed": 0.7
+    },
+    {
+      "id": "pd-truffle",
+      "source": "veo",
+      "file": "veo/pd-truffle.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. Close view of hands brushing dark forest earth away from a knobbly tuber, a truffle-like lump next to a small potato, moss and leaves around, warm light, slow push-in. No face. No text.",
+      "seconds": 8,
+      "credit": "Truffle or potato: made with Gemini Omni",
+      "speed": 0.7
+    },
+    {
+      "id": "pd-peel",
+      "source": "veo",
+      "file": "veo/pd-peel.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. Ben (tall, short dark hair, dark wool jacket) and Lena (shorter, short brown bob, red scarf, olive-green coat), seen only from behind, faces never visible. They stand at a wooden kitchen counter peeling potatoes; Lena holds up one potato with a clear green patch on its skin towards Ben; a pot steams on the stove; warm evening light. Over-the-shoulder view from behind. No text.",
+      "seconds": 8,
+      "credit": "Two friends cooking: made with Gemini Omni",
+      "speed": 0.7
+    },
+    {
+      "id": "pd-grave",
+      "source": "veo",
+      "file": "veo/pd-grave.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. Ben (tall, short dark hair, dark wool jacket) and Lena (shorter, short brown bob, red scarf, olive-green coat), seen only from behind, faces never visible. At dusk they stand before a simple flat stone grave slab on a terrace with raw potatoes laid on it; Lena hands a potato to Ben and he places it on the slab with the others; lanterns glowing in the park behind. Gentle, warm mood, slow push-in from behind. No text.",
+      "seconds": 8,
+      "credit": "Back at the grave: made with Gemini Omni",
+      "speed": 0.7
+    },
+    {
+      "id": "px-sanssouci",
+      "source": "pixabay",
+      "pixabayId": 3278,
+      "start": 0,
+      "seconds": 7,
+      "credit": "Video by MilanWulf from Pixabay: https://pixabay.com/videos/id-3278/"
+    },
+    {
+      "id": "px-book17",
+      "source": "pixabay",
+      "pixabayId": 111281,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by AttilaPergel from Pixabay: https://pixabay.com/videos/id-111281/"
+    },
+    {
+      "id": "px-grey-field",
+      "source": "pixabay",
+      "pixabayId": 26370,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by Hans from Pixabay: https://pixabay.com/videos/id-26370/"
+    },
+    {
+      "id": "px-parchment",
+      "source": "pixabay",
+      "pixabayId": 55607,
+      "start": 0,
+      "seconds": 13,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-55607/"
+    },
+    {
+      "id": "px-seedling",
+      "source": "pixabay",
+      "pixabayId": 260395,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by adege from Pixabay: https://pixabay.com/videos/id-260395/"
+    },
+    {
+      "id": "px-horse",
+      "source": "pixabay",
+      "pixabayId": 62474,
+      "start": 0,
+      "seconds": 22,
+      "credit": "Video by Zethian from Pixabay: https://pixabay.com/videos/id-62474/"
+    },
+    {
+      "id": "px-desk",
+      "source": "pixabay",
+      "pixabayId": 130878,
+      "start": 0,
+      "seconds": 8,
+      "credit": "Video by Joe_hackney from Pixabay: https://pixabay.com/videos/id-130878/"
+    },
+    {
+      "id": "px-flowers",
+      "source": "pixabay",
+      "pixabayId": 6986,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by Thomas-Ritter from Pixabay: https://pixabay.com/videos/id-6986/"
+    },
+    {
+      "id": "px-blossom",
+      "source": "pixabay",
+      "pixabayId": 122852,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by NickyPe from Pixabay: https://pixabay.com/videos/id-122852/"
+    },
+    {
+      "id": "px-soil",
+      "source": "pixabay",
+      "pixabayId": 62437,
+      "start": 0,
+      "seconds": 9,
+      "credit": "Video by Ingfoto from Pixabay: https://pixabay.com/videos/id-62437/"
+    },
+    {
+      "id": "px-andes",
+      "source": "pixabay",
+      "pixabayId": 31000,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by TRAPHITHO from Pixabay: https://pixabay.com/videos/id-31000/"
+    },
+    {
+      "id": "px-archive",
+      "source": "pixabay",
+      "pixabayId": 164603,
+      "start": 0,
+      "seconds": 11,
+      "credit": "Video by luciusfelix from Pixabay: https://pixabay.com/videos/id-164603/"
+    },
+    {
+      "id": "px-cutting",
+      "source": "pixabay",
+      "pixabayId": 14421,
+      "start": 5,
+      "seconds": 20,
+      "credit": "Video by AlekseiyPovar from Pixabay: https://pixabay.com/videos/id-14421/"
+    },
+    {
+      "id": "px-peel",
+      "source": "pixabay",
+      "pixabayId": 22687,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by Joyvideo123 from Pixabay: https://pixabay.com/videos/id-22687/"
+    },
+    {
+      "id": "px-pot",
+      "source": "pixabay",
+      "pixabayId": 2641,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by krzys16 from Pixabay: https://pixabay.com/videos/id-2641/"
+    },
+    {
+      "id": "px-fries",
+      "source": "pixabay",
+      "pixabayId": 72025,
+      "start": 0,
+      "seconds": 16,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-72025/"
+    },
+    {
+      "id": "px-harvester",
+      "source": "pixabay",
+      "pixabayId": 86122,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by Thomas-Ritter from Pixabay: https://pixabay.com/videos/id-86122/"
+    },
+    {
+      "id": "px-townhall",
+      "source": "pixabay",
+      "pixabayId": 167088,
+      "start": 0,
+      "seconds": 11,
+      "credit": "Video by WN79 from Pixabay: https://pixabay.com/videos/id-167088/"
+    },
+    {
+      "id": "px-peel2",
+      "source": "pixabay",
+      "pixabayId": 10045,
+      "start": 0,
+      "seconds": 7,
+      "credit": "Video by chayka1270 from Pixabay: https://pixabay.com/videos/id-10045/"
+    },
+    {
+      "id": "px-candle",
+      "source": "pixabay",
+      "pixabayId": 220477,
+      "start": 0,
+      "seconds": 11,
+      "credit": "Video by 19168820 from Pixabay: https://pixabay.com/videos/id-220477/"
+    },
+    {
+      "id": "px-dog",
+      "source": "pixabay",
+      "pixabayId": 45144,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by AndyFaeth from Pixabay: https://pixabay.com/videos/id-45144/"
+    },
+    {
+      "id": "px-ireland",
+      "source": "pixabay",
+      "pixabayId": 36013,
+      "start": 0,
+      "seconds": 12,
+      "credit": "Video by Miguelito_Garcia from Pixabay: https://pixabay.com/videos/id-36013/"
+    },
+    {
+      "id": "px-quill",
+      "source": "pixabay",
+      "pixabayId": 185092,
+      "start": 0,
+      "seconds": 14,
+      "credit": "Video by stefaniejockschat from Pixabay: https://pixabay.com/videos/id-185092/"
+    }
+  ]
+}

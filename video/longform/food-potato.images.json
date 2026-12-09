@@ -1,0 +1,54 @@
+{
+  "topic": "food-potato",
+  "note": "Every picture, where it came from and under what licence.",
+  "images": [
+    {
+      "id": "cm-grave",
+      "file": "Germany-00452 - Potato King's Grave (29703795953).jpg",
+      "scene": "The grave of Frederick the Great at Sanssouci, with potatoes",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Dennis G. Jarvis",
+      "date": "Taken on 20 September 2016, 10:21",
+      "source": "https://commons.wikimedia.org/wiki/File:Germany-00452_-_Potato_King%27s_Grave_(29703795953).jpg",
+      "size": "4000x6000",
+      "sha1": "97594474374af38a35fbb443d460c54ec1910b6e"
+    },
+    {
+      "id": "cm-warthmueller",
+      "file": "Robert Warthmüller - Der König überall (1886).jpg",
+      "scene": "Robert Warthmüller, Der König überall, 1886",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Robert Warthmüller",
+      "date": "1886",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Warthm%C3%BCller_-_Der_K%C3%B6nig_%C3%BCberall_(1886).jpg",
+      "size": "12686x7314",
+      "sha1": "d8cf1f451c4aa6e93e7f3a8bea05faddd3a86548"
+    },
+    {
+      "id": "cm-sanssouci",
+      "file": "Schloss Sanssouci November 2013.jpg",
+      "scene": "Sanssouci palace",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Arild Vågen",
+      "date": "2013-11-28 13:44:00",
+      "source": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_November_2013.jpg",
+      "size": "5018x2823",
+      "sha1": "63bd533316adb26d85400ec22aa547e58640e463"
+    },
+    {
+      "id": "cm-sanssouci-air",
+      "file": "Aerial image of Sanssouci (view from the south).jpg",
+      "scene": "Sanssouci from the air, with the vineyard terraces",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Carsten Steger",
+      "date": "2023-05-27 12:56:31",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Sanssouci_(view_from_the_south).jpg",
+      "size": "3600x3400",
+      "sha1": "19ab44439e02c5225dabb0838f336883ffdfb385"
+    }
+  ]
+}
