@@ -13,10 +13,10 @@ questions: []
 
 ## Short
 
-> SCENE (list): The warranty test.
-> In Germany you already get | 2 years legal guarantee @ two years
-> Finanztip's verdict on extended warranties for electronics | usually not worth it @ advises against
-> Costs 20% of the price or more | "definitely too expensive" @ twenty percent
+> SCENE (photo): A checkout in an electronics shop, the cashier pointing at a warranty leaflet.
+> omni-checkout | "Three more years for just…" | color key
+> ev-calculator | You already have 2 years | color @ two years
+> ev-money | 20% of the price or more: too expensive | color @ twenty percent
 
 [calm] The cashier offers three more years of warranty. Should you say yes?
 

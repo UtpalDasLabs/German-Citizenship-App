@@ -20,22 +20,13 @@ questions: []
 
 [calm] For three months, every Thursday after German class, Jonas has wanted to ask Lea for a coffee. And for three months, every Thursday, he has said "Tschüss" and walked to the tram.
 
-> SCENE (photo): Jonas alone at the tram stop at night, replaying it in his head.
-> omni-tram-stop | "What if she says no?" | color key
-
-[calm] It's always the same thought. What if she says no? Then every Thursday gets awkward, in a class he can't leave.
-
-> SCENE (list): If he asks.
-> She says yes | say 1 in 3: a coffee, maybe more @ one in three
-> She says no | say 2 in 3: one awkward minute, maybe a strange week @ awkward minute
-> He never asks | for sure: nothing, every Thursday @ nothing
+> SCENE (photo): Jonas and Aylin at the kitchen table, Aylin drawing on the back of an envelope.
+> omni-kitchen-maths | Say 1 in 3 she says yes | color key
+> ev-coffee | Yes: a coffee, maybe more | color @ coffee with
+> ev-thinking | No: one awkward minute | color @ awkward minute
+> ev-tram-night | Never asking: nothing, for sure | color @ For sure
 
 [calm] "Say there's a one in three chance she says yes. Then you get a coffee with someone you like, maybe more. Say two in three she says no. Then you get one awkward minute, maybe a strange week in class. And if you never ask? You get nothing. For sure. Every Thursday."
-
-> SCENE (line): The weighing.
-> A small chance of something big vs a sure nothing. @ Look at it
-
-[curious] Look at it like that, and it's not close. A one-in-three chance of something wonderful, against a cost that fades in a week. Not asking feels safe. But on average, it's the worst deal on the table.
 
 > SCENE (photo): Thursday evening after class: Jonas, a little nervous, talking to Lea at the classroom door.
 > omni-jonas-asks | Thursday. | color key
