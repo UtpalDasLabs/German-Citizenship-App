@@ -322,6 +322,7 @@ function seriesCredits() {
   const plain = (f) => f.replace(/\.[a-z0-9]+$/i, '');
   const pixabay = clips.filter((c) => c.source === 'pixabay');
   const users = [...new Set(pixabay.map((c) => (c.credit ?? '').match(/^Video by (.+?) from Pixabay/)?.[1]).filter(Boolean))];
+  const photoUsers = [...new Set(clips.map((c) => (c.credit ?? '').match(/^Photo by (.+?) from Pixabay/)?.[1]).filter(Boolean))];
   const made = [...new Set(clips.filter((c) => /made with|Kling|Veo|Omni/i.test(c.credit ?? '')).map((c) => (/Omni/i.test(c.credit) ? 'Gemini Omni' : /Veo/i.test(c.credit) ? 'Google Veo' : 'Kling AI')))];
   const ccClips = clips.filter((c) => c.source === 'file' && /CC BY/.test(c.credit ?? ''));
   const short = [
@@ -329,6 +330,7 @@ function seriesCredits() {
     ...images.map((im) => `• ${plain(im.file)}: ${im.author.replace(/\s*\(talk\).*$/, '')}, ${im.licence}`),
     ...ccClips.map((c) => `• ${c.credit.split(': http')[0]}`),
     ...(users.length ? [`• Stock video from Pixabay (Content License): ${users.join(', ')}`] : []),
+    ...(photoUsers.length ? [`• Photos from Pixabay (Content License): ${photoUsers.join(', ')}`] : []),
     ...(clips.some((c) => c.source === 'vecteezy') ? ['• Stock video from Vecteezy (www.vecteezy.com); each clip is listed below'] : []),
     ...(made.length ? [`• Some scenes made with ${made.join(' and ')}`] : []),
     `Full credits with links: ${CREDITS_URL}`,
@@ -337,15 +339,18 @@ function seriesCredits() {
     `# Credits: ${script.meta.title}`,
     '',
     ...(images.length ? ['## Pictures (Wikimedia Commons)', '', ...images.map((im) => `- [${plain(im.file)}](${im.source}): ${im.author.replace(/\s*\(talk\).*$/, '')}, ${im.licence}${im.licenceUrl ? ` ([licence](${im.licenceUrl}))` : ''}`), ''] : []),
-    ...(clips.length ? ['## Video', '', ...clips.filter((c) => c.credit).map((c) => `- ${c.credit}`), ''] : []),
+    ...(clips.length ? ['## Video', '', ...[...new Set(clips.filter((c) => c.credit).map((c) => `- ${c.credit}`))], ''] : []),
     '## Voice and music',
     '',
     "- Narrated by Utpal, using a voice model trained on his own recordings (ElevenLabs).",
     '- Music: made with ElevenLabs.',
     '',
   ];
-  mkdirSync(join(VIDEO, 'credits'), { recursive: true });
-  writeFileSync(join(VIDEO, 'credits', `${topic}.md`), full.join('\n'));
+  // A cut of some chapters shows only some media: keep the full page.
+  if (!spec) {
+    mkdirSync(join(VIDEO, 'credits'), { recursive: true });
+    writeFileSync(join(VIDEO, 'credits', `${topic}.md`), full.join('\n'));
+  }
   return short;
 }
 
@@ -501,6 +506,9 @@ if (flags.has('--stills')) {
     inputProps,
     browserExecutable,
     muted: silent,
+    // Cloud sessions (16 GB, 4 cores): RENDER_CONCURRENCY=2 and a 1 GB video cache kept a 7-minute render from failing (9 Dec 2026).
+    ...(process.env.RENDER_CONCURRENCY ? { concurrency: Number(process.env.RENDER_CONCURRENCY) } : {}),
+    ...(process.env.RENDER_VIDEO_CACHE_MB ? { offthreadVideoCacheSizeInBytes: Number(process.env.RENDER_VIDEO_CACHE_MB) * 1024 * 1024 } : {}),
     onProgress: ({ progress }) => process.stdout.write(`\r  ${Math.round(progress * 100)}%`),
   });
   console.log(`\r  → ${file}  (${(cursor / FPS).toFixed(1)}s, rendered in ${((Date.now() - started) / 1000).toFixed(0)}s)`);

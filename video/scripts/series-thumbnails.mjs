@@ -39,6 +39,7 @@ const THUMBS = [
   { topic: 'logic-expected', series: 'logic', photo: 'thumb-jonas', side: true, pos: '70%', narrow: true, lines: ['What if she', 'says no?'], accent: 'no?', tag: 'The logic of a small risk for something big' },
   { topic: 'logic-expected', name: 'logic-expected-b-lotto', series: 'logic', photo: 'thumb-coins', side: true, pos: '40%', narrow: true, lines: ['Rich with', 'Lotto?'], accent: 'Lotto?', tag: '1 in 139,838,160: what one number says' },
   // Martinstag A/B test (YouTube "Test & compare", from 3 Nov 2026): B and C against the lantern thumbnail.
+  { topic: 'hidden-silvester', series: 'hidden', photo: 'thumb-shelf', side: true, pos: '30%', narrow: true, lines: ['27 Dec.', 'Empty shelf?'], accent: 'Empty shelf?', tag: 'Your first Silvester in Germany' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-b-cloak', series: 'hidden', photo: 'thumb-cloak', side: true, pos: '75%', narrow: true, lines: ['He cut his', 'coat in half'], accent: 'half', tag: 'Why Germany walks with lanterns on 11 Nov' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-c-geese', series: 'hidden', photo: 'thumb-geese', side: true, pos: '72%', narrow: true, lines: ['Betrayed by', 'geese'], accent: 'geese', tag: 'Martinstag: lanterns, geese, a cloak' },
   { topic: 'hidden-nikolaus', series: 'hidden', photo: 'thumb-boot', side: true, pos: '70%', narrow: true, lines: ['Why clean', 'boots out?'], accent: 'boots out?', tag: '5 December · Nikolaus, explained' },

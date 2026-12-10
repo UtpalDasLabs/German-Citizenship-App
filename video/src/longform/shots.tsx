@@ -10,6 +10,7 @@ import { useAccent, useSeries } from './series';
 import { KitScene } from '../kit/Kit';
 import { RigScene } from '../kit/Rig';
 import { Backoff, Bandit, Collide, Curve, Horizon, Jam, Lru, DeskLoft, RulesRace, FutureRule, Noguchi, SortCost, Line, Place, Stopping, Waits, WallTimeline, Edf, Spt, Inversion, Loops, Sessions, Sunk, Theatre, TheatreBars, Spent, Forward, TheatreFade, AdventWheel, Rivals, Receipt, Figure, Stamp, BigNums, ChildGauge, Bars, AluBars, SaltGauge, Notebook } from './series-shots';
+import { Blob, FireCalendar, Rutsch } from './silvester-shots';
 import { alpha, APP_NAME, C, FONT, GOLD } from '../lib/brand';
 import { load } from '../lib/data';
 import { Archive, CrossIn, FactCard, Grain, INK, PAPER, Photo, PhotoCaption, rise, SERIF, SpokenText } from './look';
@@ -1112,6 +1113,12 @@ export function shotFor(key: string | null, topic: string, title: string, questi
       return <Forward />;
     case 'theatre3':
       return <TheatreFade />;
+    case 'firecal':
+      return <FireCalendar />;
+    case 'blob':
+      return <Blob />;
+    case 'rutsch':
+      return <Rutsch />;
     default:
       return null;
   }
