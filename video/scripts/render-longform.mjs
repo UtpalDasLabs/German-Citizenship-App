@@ -488,9 +488,15 @@ if (flags.has('--stills')) {
     console.log(`  ${file}`);
   }
 } else {
-  const file = join(OUT, SHORT ? `short-${topic}.mp4` : `lesson-${label}${silent ? '-silent' : ''}.mp4`);
+  // FRAME_RANGE=a-b renders one part (cloud sessions: Chrome's blob storage
+  // grows ~1 GB a minute and fills the disk on a long video). Join the parts
+  // with scripts/join-parts.sh, which also brings the mix to -14 LUFS.
+  const range = process.env.FRAME_RANGE?.split('-').map(Number);
+  const part = range ? `.part-${range[0]}` : '';
+  const file = join(OUT, SHORT ? `short-${topic}${part}.mp4` : `lesson-${label}${silent ? '-silent' : ''}${part}.mp4`);
   const started = Date.now();
   await renderMedia({
+    ...(range ? { frameRange: [range[0], Math.min(range[1], composition.durationInFrames - 1)] } : {}),
     composition,
     serveUrl,
     codec: 'h264',
@@ -506,7 +512,7 @@ if (flags.has('--stills')) {
     onProgress: ({ progress }) => process.stdout.write(`\r  ${Math.round(progress * 100)}%`),
   });
   console.log(`\r  → ${file}  (${(cursor / FPS).toFixed(1)}s, rendered in ${((Date.now() - started) / 1000).toFixed(0)}s)`);
-  if (SERIES && !silent) loudnorm(file);
+  if (SERIES && !silent && !range) loudnorm(file);
 }
 
 /**

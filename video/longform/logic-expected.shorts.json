@@ -1,0 +1,22 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "What if she says no?",
+      "spoken": "Three months. Every Thursday. He never asks. Here is the maths.",
+      "paragraphs": [0, 11, 33, 34]
+    },
+    {
+      "id": "2",
+      "hook": "Rich with Lotto?",
+      "spoken": "One Lotto field costs one euro twenty. What does it really buy you?",
+      "paragraphs": [26, 27]
+    },
+    {
+      "id": "3",
+      "hook": "Three more years of warranty?",
+      "spoken": "The cashier offers three more years of warranty. Should you say yes?",
+      "paragraphs": [29, 23]
+    }
+  ]
+}
