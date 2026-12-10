@@ -9,7 +9,7 @@ import { End, Fact, List, Outro, PhotoScene, Quote, Stat, Term, Words } from './
 import { useAccent, useSeries } from './series';
 import { KitScene } from '../kit/Kit';
 import { RigScene } from '../kit/Rig';
-import { Backoff, Bandit, Collide, Curve, Horizon, Jam, Lru, DeskLoft, RulesRace, FutureRule, Noguchi, SortCost, Line, Place, Stopping, Waits, WallTimeline, Edf, Spt, Inversion, Loops, Sessions, Sunk, Theatre, TheatreBars, Spent, Forward, TheatreFade } from './series-shots';
+import { Backoff, Bandit, Collide, Curve, Horizon, Jam, Lru, DeskLoft, RulesRace, FutureRule, Noguchi, SortCost, Line, Place, Stopping, Waits, WallTimeline, Edf, Spt, Inversion, Loops, Sessions, Sunk, Theatre, TheatreBars, Spent, Forward, TheatreFade, AdventWheel, Rivals, Receipt, Figure, Stamp, BigNums, ChildGauge, Bars, AluBars, SaltGauge, Notebook } from './series-shots';
 import { Blob, FireCalendar, Rutsch } from './silvester-shots';
 import { alpha, APP_NAME, C, FONT, GOLD } from '../lib/brand';
 import { load } from '../lib/data';
@@ -1000,7 +1000,7 @@ export function shotFor(key: string | null, topic: string, title: string, questi
     case 'question':
       return <Question />;
     case 'term':
-      return <Term />;
+      return <Term topic={topic} />;
     case 'list':
       return <List topic={topic} />;
     case 'stat':
@@ -1057,6 +1057,32 @@ export function shotFor(key: string | null, topic: string, title: string, questi
       return <Noguchi />;
     case 'noguchi2':
       return <Noguchi archive />;
+    case 'adventwheel':
+      return <AdventWheel mode="wheel" />;
+    case 'adventwreath':
+      return <AdventWheel mode="wreath" />;
+    case 'adventsundays':
+      return <AdventWheel mode="sundays" />;
+    case 'rivals':
+      return <Rivals />;
+    case 'receipt':
+      return <Receipt topic={topic} />;
+    case 'figure':
+      return <Figure topic={topic} />;
+    case 'stamp':
+      return <Stamp topic={topic} />;
+    case 'bignums':
+      return <BigNums topic={topic} />;
+    case 'childgauge':
+      return <ChildGauge />;
+    case 'bars':
+      return <Bars topic={topic} />;
+    case 'alubars':
+      return <AluBars />;
+    case 'saltgauge':
+      return <SaltGauge />;
+    case 'notebook':
+      return <Notebook topic={topic} />;
     case 'sortcost':
       return <SortCost />;
     case 'collide':

@@ -42,6 +42,7 @@ const THUMBS = [
   { topic: 'hidden-silvester', series: 'hidden', photo: 'thumb-shelf', side: true, pos: '30%', narrow: true, lines: ['27 Dec.', 'Empty shelf?'], accent: 'Empty shelf?', tag: 'Your first Silvester in Germany' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-b-cloak', series: 'hidden', photo: 'thumb-cloak', side: true, pos: '75%', narrow: true, lines: ['He cut his', 'coat in half'], accent: 'half', tag: 'Why Germany walks with lanterns on 11 Nov' },
   { topic: 'hidden-martinstag', name: 'hidden-martinstag-c-geese', series: 'hidden', photo: 'thumb-geese', side: true, pos: '72%', narrow: true, lines: ['Betrayed by', 'geese'], accent: 'geese', tag: 'Martinstag: lanterns, geese, a cloak' },
+  { topic: 'hidden-nikolaus', series: 'hidden', photo: 'thumb-boot', side: true, pos: '70%', narrow: true, lines: ['Why clean', 'boots out?'], accent: 'boots out?', tag: '5 December · Nikolaus, explained' },
   { topic: 'food-pretzel-v4', series: 'hidden', photo: 'thumb-pretzel', side: true, pos: '40%', narrow: true, lines: ['Dipped in', 'drain cleaner?'], accent: 'drain cleaner?', tag: 'Why it is fine, and what is not' },
   { topic: 'food-sour', series: 'hidden', photo: 'thumb-ship', side: true, pos: '60%', narrow: true, lines: ['Did sauerkraut', 'save Cook?'], accent: 'save Cook?', tag: 'And why rye bread needs sour' },
   { topic: 'food-gluehwein', series: 'hidden', photo: 'thumb-glu', side: true, pos: '50%', narrow: true, lines: ['No water in', 'Glühwein?'], accent: 'Glühwein?', tag: 'What European law says is in the cup' },
