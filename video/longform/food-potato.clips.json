@@ -90,7 +90,7 @@
       "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. Ben (tall, short dark hair, dark wool jacket) and Lena (shorter, short brown bob, red scarf, olive-green coat), seen only from behind, faces never visible. At dusk they stand before a simple flat stone grave slab on a terrace with raw potatoes laid on it; Lena hands a potato to Ben and he places it on the slab with the others; lanterns glowing in the park behind. Gentle, warm mood, slow push-in from behind. No text.",
       "seconds": 8,
       "credit": "Back at the grave: made with Gemini Omni",
-      "speed": 0.7
+      "speed": 0.6
     },
     {
       "id": "px-sanssouci",
@@ -121,15 +121,15 @@
       "source": "pixabay",
       "pixabayId": 55607,
       "start": 0,
-      "seconds": 13,
+      "seconds": 19.5,
       "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-55607/"
     },
     {
       "id": "px-seedling",
       "source": "pixabay",
       "pixabayId": 260395,
-      "start": 0,
-      "seconds": 12,
+      "start": 20,
+      "seconds": 18,
       "credit": "Video by adege from Pixabay: https://pixabay.com/videos/id-260395/"
     },
     {
@@ -167,10 +167,10 @@
     {
       "id": "px-soil",
       "source": "pixabay",
-      "pixabayId": 62437,
+      "pixabayId": 22983,
       "start": 0,
-      "seconds": 9,
-      "credit": "Video by Ingfoto from Pixabay: https://pixabay.com/videos/id-62437/"
+      "seconds": 20,
+      "credit": "Video by adege from Pixabay: https://pixabay.com/videos/id-22983/"
     },
     {
       "id": "px-andes",
@@ -255,10 +255,10 @@
     {
       "id": "px-dog",
       "source": "pixabay",
-      "pixabayId": 45144,
+      "pixabayId": 37130,
       "start": 0,
-      "seconds": 12,
-      "credit": "Video by AndyFaeth from Pixabay: https://pixabay.com/videos/id-45144/"
+      "seconds": 11,
+      "credit": "Video by dmclausen from Pixabay: https://pixabay.com/videos/id-37130/"
     },
     {
       "id": "px-ireland",
@@ -271,10 +271,10 @@
     {
       "id": "px-quill",
       "source": "pixabay",
-      "pixabayId": 185092,
+      "pixabayId": 107240,
       "start": 0,
-      "seconds": 14,
-      "credit": "Video by stefaniejockschat from Pixabay: https://pixabay.com/videos/id-185092/"
+      "seconds": 16,
+      "credit": "Video by mootlak from Pixabay: https://pixabay.com/videos/id-107240/"
     }
   ]
 }

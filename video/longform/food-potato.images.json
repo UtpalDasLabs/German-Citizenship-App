@@ -4,15 +4,15 @@
   "images": [
     {
       "id": "cm-grave",
-      "file": "Germany-00452 - Potato King's Grave (29703795953).jpg",
-      "scene": "The grave of Frederick the Great at Sanssouci, with potatoes",
-      "licence": "CC BY-SA 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "author": "Dennis G. Jarvis",
-      "date": "Taken on 20 September 2016, 10:21",
-      "source": "https://commons.wikimedia.org/wiki/File:Germany-00452_-_Potato_King%27s_Grave_(29703795953).jpg",
-      "size": "4000x6000",
-      "sha1": "97594474374af38a35fbb443d460c54ec1910b6e"
+      "scene": "The grave slab of Frederick the Great at Sanssouci, covered in potatoes",
+      "file": "Grabplatte Friedrich II. Schuschke.jpg",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "SK49",
+      "date": "2010-08-22",
+      "source": "https://commons.wikimedia.org/wiki/File:Grabplatte_Friedrich_II._Schuschke.jpg",
+      "size": "1599x739",
+      "sha1": "b0f4be05d36d0dc8ce75ae1492cd47769e4997a1"
     },
     {
       "id": "cm-warthmueller",

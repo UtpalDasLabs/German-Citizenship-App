@@ -20,7 +20,7 @@ status: v1 (9 Dec 2026), from series/german-food-labs/07-potato-beatsheet.md; ev
 [curious] People leave potatoes on a king's grave. The palace historian says the king never ate one.
 
 > SCENE (photo): The grave at Sanssouci.
-> cm-grave | Sanssouci, Potsdam | color key from 0.5 0.5 1.0 to 0.5 0.55 1.12
+> cm-grave | Sanssouci, Potsdam | color key from 0.5 0.5 1.0 to 0.45 0.5 1.15
 
 [calm] This is the grave of Frederick the Second of Prussia, Frederick the Great, in the park of Sanssouci in Potsdam. Raw potatoes on the stone.
 
