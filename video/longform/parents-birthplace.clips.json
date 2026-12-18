@@ -26,7 +26,7 @@
       "pixabayId": 185888,
       "start": 0,
       "seconds": 6,
-      "speed": 1,
+      "speed": 0.9,
       "credit": "Video by fvonderaa from Pixabay: https://pixabay.com/videos/id-185888/"
     },
     {
@@ -50,11 +50,11 @@
     {
       "id": "p5-gohome",
       "source": "pixabay",
-      "pixabayId": 364287,
+      "pixabayId": 66730,
       "start": 0,
-      "seconds": 5,
+      "seconds": 20,
       "speed": 1,
-      "credit": "Video by flutie8211 from Pixabay: https://pixabay.com/videos/id-364287/"
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-66730/"
     },
     {
       "id": "p5-hospital",
@@ -149,11 +149,11 @@
     {
       "id": "p5-road",
       "source": "pixabay",
-      "pixabayId": 188016,
+      "pixabayId": 10213,
       "start": 0,
-      "seconds": 5,
+      "seconds": 20,
       "speed": 1,
-      "credit": "Video by Matias_Luge from Pixabay: https://pixabay.com/videos/id-188016/"
+      "credit": "Video by Rick_Coyle from Pixabay: https://pixabay.com/videos/id-10213/"
     },
     {
       "id": "p5-rural",
@@ -203,11 +203,11 @@
     {
       "id": "p5-sofa",
       "source": "pixabay",
-      "pixabayId": 134812,
+      "pixabayId": 11722,
       "start": 0,
-      "seconds": 5,
+      "seconds": 20,
       "speed": 1,
-      "credit": "Video by ManishKapoor from Pixabay: https://pixabay.com/videos/id-134812/"
+      "credit": "Video by Iconikmg from Pixabay: https://pixabay.com/videos/id-11722/"
     },
     {
       "id": "p5-talk",
@@ -269,7 +269,7 @@
       "pixabayId": 144003,
       "start": 0,
       "seconds": 7,
-      "speed": 1,
+      "speed": 0.68,
       "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144003/"
     },
     {
@@ -287,7 +287,7 @@
       "pixabayId": 137263,
       "start": 0,
       "seconds": 7,
-      "speed": 1,
+      "speed": 0.88,
       "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-137263/"
     },
     {

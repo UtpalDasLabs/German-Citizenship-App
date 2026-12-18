@@ -78,7 +78,7 @@
       "id": "p1-midwife",
       "source": "pixabay",
       "pixabayId": 144011,
-      "start": 0,
+      "start": 0.0,
       "seconds": 11,
       "speed": 0.85,
       "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144011/"
@@ -159,7 +159,7 @@
       "id": "p1-cert",
       "source": "pixabay",
       "pixabayId": 210573,
-      "start": 0,
+      "start": 0.0,
       "seconds": 5,
       "speed": 0.85,
       "credit": "Video by u_xhp5h45w73 from Pixabay: https://pixabay.com/videos/id-210573/"
@@ -321,7 +321,7 @@
       "id": "p1-paed",
       "source": "pixabay",
       "pixabayId": 144001,
-      "start": 0,
+      "start": 0.0,
       "seconds": 5,
       "speed": 0.65,
       "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144001/"
@@ -393,7 +393,7 @@
       "id": "p1-hands",
       "source": "pixabay",
       "pixabayId": 245204,
-      "start": 0,
+      "start": 0.0,
       "seconds": 7,
       "speed": 0.78,
       "credit": "Video by holy_ff from Pixabay: https://pixabay.com/videos/id-245204/"

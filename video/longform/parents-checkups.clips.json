@@ -69,7 +69,7 @@
       "id": "p3-pressure",
       "source": "pixabay",
       "pixabayId": 144006,
-      "start": 0,
+      "start": 0.0,
       "seconds": 6,
       "speed": 0.8,
       "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144006/"
@@ -303,7 +303,7 @@
       "id": "p3-3d",
       "source": "pixabay",
       "pixabayId": 142513,
-      "start": 0,
+      "start": 0.0,
       "seconds": 5,
       "speed": 0.8,
       "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-142513/"
@@ -321,7 +321,7 @@
       "id": "p3-office",
       "source": "pixabay",
       "pixabayId": 170068,
-      "start": 3,
+      "start": 3.0,
       "seconds": 5,
       "speed": 0.75,
       "credit": "Video by ugotronic74 from Pixabay: https://pixabay.com/videos/id-170068/"
