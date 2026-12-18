@@ -10,5 +10,11 @@
     "tagline": "The stories behind Germany's places and traditions",
     "accent": "#F59E3B",
     "credit": "Every fact is checked against the sources listed below."
+  },
+  "parents": {
+    "name": "Parents in Germany",
+    "tagline": "Pregnancy, birth, Kita and school in Germany, explained in English",
+    "accent": "#E8836B",
+    "credit": "Every fact is checked against the official sources listed below. Information, not medical or legal advice."
   }
 }

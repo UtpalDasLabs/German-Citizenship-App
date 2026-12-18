@@ -1,0 +1,339 @@
+{
+  "topic": "parents-checkups",
+  "note": "Pixabay stock (Content License); no AI footage; the couple is made up.",
+  "clips": [
+    {
+      "id": "p3-form",
+      "source": "pixabay",
+      "pixabayId": 3928,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by albsworks from Pixabay: https://pixabay.com/videos/id-3928/"
+    },
+    {
+      "id": "p3-cologne",
+      "source": "pixabay",
+      "pixabayId": 107772,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by Matthias_koll_leverkusen from Pixabay: https://pixabay.com/videos/id-107772/"
+    },
+    {
+      "id": "p3-waiting",
+      "source": "pixabay",
+      "pixabayId": 19706,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Hans from Pixabay: https://pixabay.com/videos/id-19706/"
+    },
+    {
+      "id": "p3-mutterpass",
+      "source": "pixabay",
+      "pixabayId": 87050,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by mootlak from Pixabay: https://pixabay.com/videos/id-87050/"
+    },
+    {
+      "id": "p3-booklet",
+      "source": "pixabay",
+      "pixabayId": 215477,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Vacampbe from Pixabay: https://pixabay.com/videos/id-215477/"
+    },
+    {
+      "id": "p3-calendar",
+      "source": "pixabay",
+      "pixabayId": 50803,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by asabovebelowloa from Pixabay: https://pixabay.com/videos/id-50803/"
+    },
+    {
+      "id": "p3-midwife",
+      "source": "pixabay",
+      "pixabayId": 143381,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-143381/"
+    },
+    {
+      "id": "p3-pressure",
+      "source": "pixabay",
+      "pixabayId": 144006,
+      "start": 0.0,
+      "seconds": 6,
+      "speed": 0.8,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144006/"
+    },
+    {
+      "id": "p3-history",
+      "source": "pixabay",
+      "pixabayId": 142528,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-142528/"
+    },
+    {
+      "id": "p3-scan1",
+      "source": "pixabay",
+      "pixabayId": 144035,
+      "start": 0,
+      "seconds": 5,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144035/"
+    },
+    {
+      "id": "p3-scan2",
+      "source": "pixabay",
+      "pixabayId": 6016,
+      "start": 0,
+      "seconds": 5,
+      "speed": 1,
+      "credit": "Video by AleksAndrC from Pixabay: https://pixabay.com/videos/id-6016/"
+    },
+    {
+      "id": "p3-scan3",
+      "source": "pixabay",
+      "pixabayId": 144037,
+      "start": 0,
+      "seconds": 5,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144037/"
+    },
+    {
+      "id": "p3-tk",
+      "source": "pixabay",
+      "pixabayId": 268230,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by isuruzampa from Pixabay: https://pixabay.com/videos/id-268230/"
+    },
+    {
+      "id": "p3-extended",
+      "source": "pixabay",
+      "pixabayId": 143993,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-143993/"
+    },
+    {
+      "id": "p3-sugar",
+      "source": "pixabay",
+      "pixabayId": 39117,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by Josh_Malic from Pixabay: https://pixabay.com/videos/id-39117/"
+    },
+    {
+      "id": "p3-drink",
+      "source": "pixabay",
+      "pixabayId": 4315,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by bottlein from Pixabay: https://pixabay.com/videos/id-4315/"
+    },
+    {
+      "id": "p3-blood",
+      "source": "pixabay",
+      "pixabayId": 144018,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144018/"
+    },
+    {
+      "id": "p3-lab",
+      "source": "pixabay",
+      "pixabayId": 143379,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-143379/"
+    },
+    {
+      "id": "p3-tube",
+      "source": "pixabay",
+      "pixabayId": 74255,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by PolishSights from Pixabay: https://pixabay.com/videos/id-74255/"
+    },
+    {
+      "id": "p3-consult",
+      "source": "pixabay",
+      "pixabayId": 26732,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by lUQZ707 from Pixabay: https://pixabay.com/videos/id-26732/"
+    },
+    {
+      "id": "p3-talk",
+      "source": "pixabay",
+      "pixabayId": 143990,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-143990/"
+    },
+    {
+      "id": "p3-result",
+      "source": "pixabay",
+      "pixabayId": 144023,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144023/"
+    },
+    {
+      "id": "p3-confirm",
+      "source": "pixabay",
+      "pixabayId": 69527,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by mrpixel000 from Pixabay: https://pixabay.com/videos/id-69527/"
+    },
+    {
+      "id": "p3-choice",
+      "source": "pixabay",
+      "pixabayId": 184131,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by u_fdatqgli9y from Pixabay: https://pixabay.com/videos/id-184131/"
+    },
+    {
+      "id": "p3-toxo",
+      "source": "pixabay",
+      "pixabayId": 144016,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144016/"
+    },
+    {
+      "id": "p3-cat",
+      "source": "pixabay",
+      "pixabayId": 129543,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by chris_muschard from Pixabay: https://pixabay.com/videos/id-129543/"
+    },
+    {
+      "id": "p3-papers",
+      "source": "pixabay",
+      "pixabayId": 4737,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-4737/"
+    },
+    {
+      "id": "p3-folder",
+      "source": "pixabay",
+      "pixabayId": 148867,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by ImageCircle from Pixabay: https://pixabay.com/videos/id-148867/"
+    },
+    {
+      "id": "p3-kitchen",
+      "source": "pixabay",
+      "pixabayId": 149665,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by muzammil7865 from Pixabay: https://pixabay.com/videos/id-149665/"
+    },
+    {
+      "id": "p3-ask",
+      "source": "pixabay",
+      "pixabayId": 43459,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by Nicolas_Garay from Pixabay: https://pixabay.com/videos/id-43459/"
+    },
+    {
+      "id": "p3-doctor",
+      "source": "pixabay",
+      "pixabayId": 143382,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-143382/"
+    },
+    {
+      "id": "p3-screen",
+      "source": "pixabay",
+      "pixabayId": 123221,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by runningwaters from Pixabay: https://pixabay.com/videos/id-123221/"
+    },
+    {
+      "id": "p3-3dold",
+      "source": "pixabay",
+      "pixabayId": 144038,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144038/"
+    },
+    {
+      "id": "p3-3d",
+      "source": "pixabay",
+      "pixabayId": 142513,
+      "start": 0.0,
+      "seconds": 5,
+      "speed": 0.8,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-142513/"
+    },
+    {
+      "id": "p3-monitor",
+      "source": "pixabay",
+      "pixabayId": 142527,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-142527/"
+    },
+    {
+      "id": "p3-office",
+      "source": "pixabay",
+      "pixabayId": 170068,
+      "start": 3.0,
+      "seconds": 5,
+      "speed": 0.75,
+      "credit": "Video by ugotronic74 from Pixabay: https://pixabay.com/videos/id-170068/"
+    },
+    {
+      "id": "p3-hands",
+      "source": "pixabay",
+      "pixabayId": 73613,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by ravinems from Pixabay: https://pixabay.com/videos/id-73613/"
+    }
+  ]
+}

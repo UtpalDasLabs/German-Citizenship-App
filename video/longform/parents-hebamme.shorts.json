@@ -1,0 +1,37 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "Eleven midwives said no",
+      "spoken": "Why is it so hard to find a midwife in Germany?",
+      "paragraphs": [
+        0,
+        7,
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "One email, not 11 calls",
+      "spoken": "No midwife in Germany yet? Try this instead of more calls.",
+      "paragraphs": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Not just for the birth",
+      "spoken": "In Germany, a midwife isn't only there for the birth.",
+      "paragraphs": [
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

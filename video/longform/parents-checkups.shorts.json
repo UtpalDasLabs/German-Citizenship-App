@@ -1,0 +1,35 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "Would you pay 20 euros?",
+      "spoken": "Your doctor offers a test for twenty euros. Do you take it?",
+      "paragraphs": [
+        0,
+        1,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "Three scans, all paid",
+      "spoken": "Pregnant in Germany? Insurance pays for three scans. Here's when.",
+      "paragraphs": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Banned since 2021",
+      "spoken": "Since 2021, one kind of ultrasound is banned in Germany.",
+      "paragraphs": [
+        18,
+        19
+      ]
+    }
+  ]
+}
