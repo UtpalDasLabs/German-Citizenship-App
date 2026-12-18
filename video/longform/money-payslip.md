@@ -4,10 +4,10 @@ series: money
 voice: Rr3HT8xllxaRdjMZxGBa
 stability: 1.0
 questions: []
-summary: "Ana's first payslip in Germany says 4,000 euros. About 2,600 reach the bank. We go through the payslip line by line, with the official 2027 rates: the four social insurances (pension, unemployment, health, long-term care), which your employer pays a second time on top; wage tax and what decides it; why most people no longer pay the Soli; and church tax, which only church members pay.\n\nAna is a made-up example: single, tax class I, no children, no church, 4,000 euros gross a month, a health fund at the 2027 average extra rate. Your own payslip depends on your tax class, your fund, children and church. This is an explainer, not tax advice.\n\nLab notebook: what may still change\n• The 2027 income tax reform (higher basic allowance) was still before parliament when we made this; the wage tax shown is from the finance ministry's official calculator.\n• The planned rise of the care surcharge for people without children (0.6 to 0.9 percent).\nIf something on your payslip looks different, tell us in the comments."
+summary: "Ana's first payslip in Germany says 4,000 euros. About 2,600 reach the bank. We go through the payslip line by line, with the official 2027 rates: the four social insurances (pension, unemployment, health, long-term care), which your employer pays a second time on top; wage tax and what decides it; why most people no longer pay the Soli; and church tax, which only church members pay.\n\nAna is a made-up example: single, tax class I, no children, no church, 4,000 euros gross a month, a health fund at the 2027 average extra rate. Your own payslip depends on your tax class, your fund, children and church. This is an explainer, not tax advice.\n\nLab notebook: what may still change\n• The 2027 income tax reform (higher basic allowance) was still before parliament when we made this; the wage tax shown is from the finance ministry's official calculator.\n• The care surcharge for people without children rises from 0.6 to 0.9 percent on 1 January 2027 (Bundestag 11 Dec, Bundesrat 18 Dec 2026); Ana's care line uses the new rate.\nIf something on your payslip looks different, tell us in the comments."
 sources: ["Die Änderungen in der gesetzlichen Rentenversicherung zum 1. Januar 2027, Deutsche Rentenversicherung, 14 Dec 2026", "Rechengrößen in der Sozialversicherung 2027, Deutsche Rentenversicherung, 20 Nov 2026", "BMG legt durchschnittlichen Zusatzbeitragssatz auf 2,9 Prozent fest, Bundesministerium für Gesundheit, 30 Oct 2026", "§ 241 SGB V (general health insurance rate, 14.6%): https://www.gesetze-im-internet.de/sgb_5/__241.html", "§ 341 SGB III (unemployment insurance rate, 2.6%): https://www.gesetze-im-internet.de/sgb_3/__341.html", "Pflegeversicherungsbeitrag 2027, Haufe, 3 Dec 2026", "Lohn- und Einkommensteuerrechner, Bundesministerium der Finanzen: https://www.bmf-steuerrechner.de", "Solidaritätszuschlag, Techniker Krankenkasse (Freigrenze 2026; about 90% no longer pay since 2021)", "FAQ Kirchensteuer, Stiftung Warentest (8% in Bavaria and Baden-Württemberg, 9% elsewhere)"]
 target: 4-5 minutes
-status: draft 1 (17 Dec 2026). Wage tax and the care surcharge are re-checked before voicing (series/money-in-germany/2027-figures-claim-sheet.md in the private repo).
+status: final (18 Dec 2026). Care surcharge 0.9 from 1 Jan 2027 confirmed (Bundesrat 18 Dec). Wage tax from the BMF calculator on 2026 rules (the 2027 income tax reform had not passed).
 ---
 
 <!-- Money in Germany #1. Every amount is in the claim sheet. Ana is made up and is said to be made up in the description and once on screen. -->
@@ -70,16 +70,16 @@ status: draft 1 (17 Dec 2026). Wage tax and the care surcharge are re-checked be
 
 > SCENE (photo): Care.
 > px-care | Care: 3.6% + a surcharge without children | color
-> px-care2 | Ana pays 96 € | color @ ninety-six
+> px-care2 | Ana pays 108 € (childless rate from 2027) | color @ hundred and eight
 
-[calm] Long-term care insurance pays if someone needs care when old or ill. Three point six percent, split, and people without children pay a little extra on their side. For Ana, ninety-six euros.
+[calm] Long-term care insurance pays if someone needs care when old or ill. Three point six percent, split, and people without children pay a little extra on their side, more from twenty twenty-seven. For Ana, a hundred and eight euros.
 
 > SCENE (bignums): The total.
 > bg | px-coins-pile
 > Ana's four insurances, per month
-> 870 € | about 22% of gross @ eight hundred and seventy
+> 882 € | about 22% of gross @ eight hundred and eighty
 
-[calm] Together, about eight hundred and seventy euros. Roughly a fifth of the payslip.
+[calm] Together, about eight hundred and eighty euros. Roughly a fifth of the payslip.
 
 > SCENE (photo): The ceilings.
 > px-highrise | Only up to a ceiling (2027) | color
@@ -171,10 +171,10 @@ status: draft 1 (17 Dec 2026). Wage tax and the care surcharge are re-checked be
 [calm] The tax class matters most. If the employer doesn't get your tax ID, the law says wage tax runs in class six, the most expensive, after three months at the latest.
 
 > SCENE (photo): The call again.
-> px-videocall2 | 870 € insurance + 525 € tax | color
+> px-videocall2 | 882 € insurance + 525 € tax | color
 > px-doctor3 | A doctor without a bill | color @ doctor
 
-[warmly] Ana's mother does the sum. Eight hundred and seventy for insurance, five hundred and twenty-five in tax. That's the fourteen hundred. And what do you get? A doctor without a bill, money if the job goes, a pension. Fair enough, she says.
+[warmly] Ana's mother does the sum. Eight hundred and eighty for insurance, five hundred and twenty-five in tax. That's the fourteen hundred. And what do you get? A doctor without a bill, money if the job goes, a pension. Fair enough, she says.
 
 > SCENE (photo): One limit.
 > px-calendar | The payslip is a monthly estimate | color
