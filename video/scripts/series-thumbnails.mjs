@@ -49,6 +49,11 @@ const THUMBS = [
   { topic: 'food-beer', series: 'hidden', photo: 'thumb-beer', side: true, pos: '50%', narrow: true, lines: ['The beer law', 'never said yeast'], accent: 'yeast', tag: 'What 1516 really said' },
   { topic: 'food-fastfood', series: 'hidden', photo: 'thumb-doener', side: true, pos: '45%', narrow: true, lines: ['Döner vs', 'Currywurst'], accent: 'Currywurst', tag: 'What the paperwork says' },
   { topic: 'blackfriday', series: 'hidden', photo: 'thumb-neon', side: true, pos: '40%', narrow: true, lines: ['Minus 40%?', 'Real or fake?'], accent: '40%?', tag: 'What Black Friday deals really save' },
+  { topic: 'parents-first-steps', series: 'parents', photo: 'thumb-test', side: true, pos: '45%', narrow: true, lines: ['Pregnant in', 'Germany?'], accent: 'Germany?', tag: 'Your first 10 steps, the official list' },
+  { topic: 'parents-hebamme', series: 'parents', photo: 'thumb-phone', side: true, pos: '50%', narrow: true, lines: ['Call eleven.', 'Still no', 'midwife?'], accent: 'midwife?', tag: 'How to find a Hebamme in Germany' },
+  { topic: 'parents-checkups', series: 'parents', photo: 'thumb-scan', side: true, pos: '50%', narrow: true, lines: ['Pay 20 €', 'for this test?'], accent: '20 €', tag: 'Prenatal checkups: what is free' },
+  { topic: 'parents-mutterschutz', series: 'parents', photo: 'thumb-lab', side: true, pos: '50%', narrow: true, lines: ['Pregnant on', 'the late shift?'], accent: 'late shift?', tag: 'Mutterschutz: your rights at work' },
+  { topic: 'parents-birthplace', series: 'parents', photo: 'thumb-choice', side: true, pos: '50%', narrow: true, lines: ['Hospital,', 'birth centre', 'or home?'], accent: 'home?', tag: 'Where to give birth in Germany' },
   { topic: 'hidden-halloween', series: 'hidden', photo: 'thumb-jack', side: true, lines: ['Halloween in', 'Germany?'], accent: 'Germany?', tag: 'Turnips, quiet holidays, giant pumpkins' },
 ];
 

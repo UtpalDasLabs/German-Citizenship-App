@@ -1,0 +1,366 @@
+{
+  "topic": "parents-hebamme",
+  "note": "Pixabay stock (Content License); no AI footage; the couple is made up.",
+  "clips": [
+    {
+      "id": "p2-phone",
+      "source": "pixabay",
+      "pixabayId": 61704,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-61704/"
+    },
+    {
+      "id": "p2-munich",
+      "source": "pixabay",
+      "pixabayId": 278524,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Felix-Mittermeier from Pixabay: https://pixabay.com/videos/id-278524/"
+    },
+    {
+      "id": "p2-list",
+      "source": "pixabay",
+      "pixabayId": 38084,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by mephala1980 from Pixabay: https://pixabay.com/videos/id-38084/"
+    },
+    {
+      "id": "p2-midwife",
+      "source": "pixabay",
+      "pixabayId": 66598,
+      "start": 0,
+      "seconds": 19,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-66598/"
+    },
+    {
+      "id": "p2-belly",
+      "source": "pixabay",
+      "pixabayId": 136699,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by E_S_Mayorga from Pixabay: https://pixabay.com/videos/id-136699/"
+    },
+    {
+      "id": "p2-insurance",
+      "source": "pixabay",
+      "pixabayId": 46282,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by huchideng0769 from Pixabay: https://pixabay.com/videos/id-46282/"
+    },
+    {
+      "id": "p2-check",
+      "source": "pixabay",
+      "pixabayId": 49815,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Hassas_Arts from Pixabay: https://pixabay.com/videos/id-49815/"
+    },
+    {
+      "id": "p2-ultra",
+      "source": "pixabay",
+      "pixabayId": 144036,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144036/"
+    },
+    {
+      "id": "p2-home",
+      "source": "pixabay",
+      "pixabayId": 304230,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Aryan821102 from Pixabay: https://pixabay.com/videos/id-304230/"
+    },
+    {
+      "id": "p2-baby",
+      "source": "pixabay",
+      "pixabayId": 170134,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by fernando_Batista35 from Pixabay: https://pixabay.com/videos/id-170134/"
+    },
+    {
+      "id": "p2-class",
+      "source": "pixabay",
+      "pixabayId": 27087,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by chuduyen215 from Pixabay: https://pixabay.com/videos/id-27087/"
+    },
+    {
+      "id": "p2-split",
+      "source": "pixabay",
+      "pixabayId": 143376,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-143376/"
+    },
+    {
+      "id": "p2-study",
+      "source": "pixabay",
+      "pixabayId": 38919,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-38919/"
+    },
+    {
+      "id": "p2-mothers",
+      "source": "pixabay",
+      "pixabayId": 66724,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-66724/"
+    },
+    {
+      "id": "p2-street",
+      "source": "pixabay",
+      "pixabayId": 85336,
+      "start": 0,
+      "seconds": 7,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-85336/"
+    },
+    {
+      "id": "p2-city",
+      "source": "pixabay",
+      "pixabayId": 63259,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-63259/"
+    },
+    {
+      "id": "p2-village",
+      "source": "pixabay",
+      "pixabayId": 238510,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Bergheimatfilm from Pixabay: https://pixabay.com/videos/id-238510/"
+    },
+    {
+      "id": "p2-busy",
+      "source": "pixabay",
+      "pixabayId": 133903,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-133903/"
+    },
+    {
+      "id": "p2-pram",
+      "source": "pixabay",
+      "pixabayId": 66727,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-66727/"
+    },
+    {
+      "id": "p2-tired",
+      "source": "pixabay",
+      "pixabayId": 49813,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Hassas_Arts from Pixabay: https://pixabay.com/videos/id-49813/"
+    },
+    {
+      "id": "p2-firsttime",
+      "source": "pixabay",
+      "pixabayId": 79155,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Kathanhero from Pixabay: https://pixabay.com/videos/id-79155/"
+    },
+    {
+      "id": "p2-language",
+      "source": "pixabay",
+      "pixabayId": 1980,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Elbo from Pixabay: https://pixabay.com/videos/id-1980/"
+    },
+    {
+      "id": "p2-stairs",
+      "source": "pixabay",
+      "pixabayId": 115100,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Kmeel_com from Pixabay: https://pixabay.com/videos/id-115100/"
+    },
+    {
+      "id": "p2-evening",
+      "source": "pixabay",
+      "pixabayId": 61702,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-61702/"
+    },
+    {
+      "id": "p2-test",
+      "source": "pixabay",
+      "pixabayId": 169589,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Eaktas06 from Pixabay: https://pixabay.com/videos/id-169589/"
+    },
+    {
+      "id": "p2-calendar",
+      "source": "pixabay",
+      "pixabayId": 15629,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by wastedgeneration from Pixabay: https://pixabay.com/videos/id-15629/"
+    },
+    {
+      "id": "p2-laptop",
+      "source": "pixabay",
+      "pixabayId": 92480,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by jamescheney82 from Pixabay: https://pixabay.com/videos/id-92480/"
+    },
+    {
+      "id": "p2-map",
+      "source": "pixabay",
+      "pixabayId": 29879,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by conolan from Pixabay: https://pixabay.com/videos/id-29879/"
+    },
+    {
+      "id": "p2-email",
+      "source": "pixabay",
+      "pixabayId": 273927,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by DespiertaYa from Pixabay: https://pixabay.com/videos/id-273927/"
+    },
+    {
+      "id": "p2-send",
+      "source": "pixabay",
+      "pixabayId": 52823,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by dayanandgarg from Pixabay: https://pixabay.com/videos/id-52823/"
+    },
+    {
+      "id": "p2-reply",
+      "source": "pixabay",
+      "pixabayId": 90,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-90/"
+    },
+    {
+      "id": "p2-yes",
+      "source": "pixabay",
+      "pixabayId": 204420,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by conte_public from Pixabay: https://pixabay.com/videos/id-204420/"
+    },
+    {
+      "id": "p2-office",
+      "source": "pixabay",
+      "pixabayId": 137265,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-137265/"
+    },
+    {
+      "id": "p2-insurer",
+      "source": "pixabay",
+      "pixabayId": 202135,
+      "start": 0,
+      "seconds": 19,
+      "speed": 1,
+      "credit": "Video by Samidurrakzai from Pixabay: https://pixabay.com/videos/id-202135/"
+    },
+    {
+      "id": "p2-doctor",
+      "source": "pixabay",
+      "pixabayId": 22704,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by RoyBuri from Pixabay: https://pixabay.com/videos/id-22704/"
+    },
+    {
+      "id": "p2-paed",
+      "source": "pixabay",
+      "pixabayId": 144005,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144005/"
+    },
+    {
+      "id": "p2-door",
+      "source": "pixabay",
+      "pixabayId": 375207,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by Openly from Pixabay: https://pixabay.com/videos/id-375207/"
+    },
+    {
+      "id": "p2-scale",
+      "source": "pixabay",
+      "pixabayId": 40354,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-40354/"
+    },
+    {
+      "id": "p2-mutterpass",
+      "source": "pixabay",
+      "pixabayId": 8256,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-8256/"
+    },
+    {
+      "id": "p2-hands",
+      "source": "pixabay",
+      "pixabayId": 115458,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by Randimaz from Pixabay: https://pixabay.com/videos/id-115458/"
+    }
+  ]
+}

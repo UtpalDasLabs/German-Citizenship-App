@@ -1,0 +1,402 @@
+{
+  "topic": "parents-first-steps",
+  "note": "Pixabay stock (Content License) and one Gemini Omni hero clip; the couple is made up.",
+  "clips": [
+    {
+      "id": "om-test",
+      "source": "veo",
+      "file": "veo/parents/om-test.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. Morning in an old Leipzig apartment with tall windows and stucco ceilings. A woman with dark curly hair in a mustard cardigan sits at a small wooden kitchen table, seen from behind over her shoulder; her face is never visible. She holds a white plastic pregnancy test in her hand and looks down at it. A man with short black hair in a navy sweater, also seen from behind, steps in beside her and puts a hand on her shoulder. Steam rises from two mugs. Slow push-in. No text, no logos, no letters.",
+      "seconds": 8,
+      "credit": "Mira and Arjun in Leipzig: made with Gemini Omni",
+      "speed": 0.8
+    },
+    {
+      "id": "p1-leipzig",
+      "source": "pixabay",
+      "pixabayId": 223544,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by Peggy_Marco from Pixabay: https://pixabay.com/videos/id-223544/"
+    },
+    {
+      "id": "p1-couple",
+      "source": "pixabay",
+      "pixabayId": 20454,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by ChristianBodhi from Pixabay: https://pixabay.com/videos/id-20454/"
+    },
+    {
+      "id": "p1-laptop",
+      "source": "pixabay",
+      "pixabayId": 3145,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Life-Of-Vids from Pixabay: https://pixabay.com/videos/id-3145/"
+    },
+    {
+      "id": "p1-gyn",
+      "source": "pixabay",
+      "pixabayId": 49816,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by Hassas_Arts from Pixabay: https://pixabay.com/videos/id-49816/"
+    },
+    {
+      "id": "p1-mutterpass",
+      "source": "pixabay",
+      "pixabayId": 377601,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by MuhammadAhmad10 from Pixabay: https://pixabay.com/videos/id-377601/"
+    },
+    {
+      "id": "p1-scan",
+      "source": "pixabay",
+      "pixabayId": 130780,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Jesehab from Pixabay: https://pixabay.com/videos/id-130780/"
+    },
+    {
+      "id": "p1-call",
+      "source": "pixabay",
+      "pixabayId": 34617,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by peterperhac from Pixabay: https://pixabay.com/videos/id-34617/"
+    },
+    {
+      "id": "p1-midwife",
+      "source": "pixabay",
+      "pixabayId": 144011,
+      "start": 0,
+      "seconds": 11,
+      "speed": 0.85,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144011/"
+    },
+    {
+      "id": "p1-weeks",
+      "source": "pixabay",
+      "pixabayId": 15252,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by sacharine from Pixabay: https://pixabay.com/videos/id-15252/"
+    },
+    {
+      "id": "p1-phone",
+      "source": "pixabay",
+      "pixabayId": 356889,
+      "start": 0,
+      "seconds": 5,
+      "speed": 1,
+      "credit": "Video by stephansigg from Pixabay: https://pixabay.com/videos/id-356889/"
+    },
+    {
+      "id": "p1-office",
+      "source": "pixabay",
+      "pixabayId": 27092,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by chuduyen215 from Pixabay: https://pixabay.com/videos/id-27092/"
+    },
+    {
+      "id": "p1-office2",
+      "source": "pixabay",
+      "pixabayId": 27091,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by chuduyen215 from Pixabay: https://pixabay.com/videos/id-27091/"
+    },
+    {
+      "id": "p1-desk",
+      "source": "pixabay",
+      "pixabayId": 27095,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by chuduyen215 from Pixabay: https://pixabay.com/videos/id-27095/"
+    },
+    {
+      "id": "p1-meeting",
+      "source": "pixabay",
+      "pixabayId": 273922,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by DespiertaYa from Pixabay: https://pixabay.com/videos/id-273922/"
+    },
+    {
+      "id": "p1-talk",
+      "source": "pixabay",
+      "pixabayId": 6409,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Life-Of-Vids from Pixabay: https://pixabay.com/videos/id-6409/"
+    },
+    {
+      "id": "p1-teamlead",
+      "source": "pixabay",
+      "pixabayId": 198898,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Roque_dg from Pixabay: https://pixabay.com/videos/id-198898/"
+    },
+    {
+      "id": "p1-cert",
+      "source": "pixabay",
+      "pixabayId": 210573,
+      "start": 0,
+      "seconds": 5,
+      "speed": 0.85,
+      "credit": "Video by u_xhp5h45w73 from Pixabay: https://pixabay.com/videos/id-210573/"
+    },
+    {
+      "id": "p1-class",
+      "source": "pixabay",
+      "pixabayId": 41724,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Peggy_Marco from Pixabay: https://pixabay.com/videos/id-41724/"
+    },
+    {
+      "id": "p1-breathe",
+      "source": "pixabay",
+      "pixabayId": 124251,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-124251/"
+    },
+    {
+      "id": "p1-partner",
+      "source": "pixabay",
+      "pixabayId": 27088,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by chuduyen215 from Pixabay: https://pixabay.com/videos/id-27088/"
+    },
+    {
+      "id": "p1-hospital",
+      "source": "pixabay",
+      "pixabayId": 66600,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-66600/"
+    },
+    {
+      "id": "p1-hallway",
+      "source": "pixabay",
+      "pixabayId": 85344,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-85344/"
+    },
+    {
+      "id": "p1-cash",
+      "source": "pixabay",
+      "pixabayId": 138315,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by NickyPe from Pixabay: https://pixabay.com/videos/id-138315/"
+    },
+    {
+      "id": "p1-calendar",
+      "source": "pixabay",
+      "pixabayId": 9085,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by padrinan from Pixabay: https://pixabay.com/videos/id-9085/"
+    },
+    {
+      "id": "p1-forms",
+      "source": "pixabay",
+      "pixabayId": 371018,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by ImageCircle from Pixabay: https://pixabay.com/videos/id-371018/"
+    },
+    {
+      "id": "p1-doc2",
+      "source": "pixabay",
+      "pixabayId": 49811,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Hassas_Arts from Pixabay: https://pixabay.com/videos/id-49811/"
+    },
+    {
+      "id": "p1-email",
+      "source": "pixabay",
+      "pixabayId": 44859,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by FlorenceCdeM from Pixabay: https://pixabay.com/videos/id-44859/"
+    },
+    {
+      "id": "p1-calc",
+      "source": "pixabay",
+      "pixabayId": 293084,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by RainMeditateHub from Pixabay: https://pixabay.com/videos/id-293084/"
+    },
+    {
+      "id": "p1-laptop2",
+      "source": "pixabay",
+      "pixabayId": 43559,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by PhotoDhaba from Pixabay: https://pixabay.com/videos/id-43559/"
+    },
+    {
+      "id": "p1-rings",
+      "source": "pixabay",
+      "pixabayId": 1330,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Vimeo-Free-Videos from Pixabay: https://pixabay.com/videos/id-1330/"
+    },
+    {
+      "id": "p1-papers",
+      "source": "pixabay",
+      "pixabayId": 87146,
+      "start": 0,
+      "seconds": 6,
+      "speed": 1,
+      "credit": "Video by tolomedia43 from Pixabay: https://pixabay.com/videos/id-87146/"
+    },
+    {
+      "id": "p1-sign",
+      "source": "pixabay",
+      "pixabayId": 198890,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by Roque_dg from Pixabay: https://pixabay.com/videos/id-198890/"
+    },
+    {
+      "id": "p1-cert2",
+      "source": "pixabay",
+      "pixabayId": 141435,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by muhammedguv from Pixabay: https://pixabay.com/videos/id-141435/"
+    },
+    {
+      "id": "p1-wait",
+      "source": "pixabay",
+      "pixabayId": 15604,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by maraexsoft from Pixabay: https://pixabay.com/videos/id-15604/"
+    },
+    {
+      "id": "p1-paed",
+      "source": "pixabay",
+      "pixabayId": 144001,
+      "start": 0,
+      "seconds": 5,
+      "speed": 0.65,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-144001/"
+    },
+    {
+      "id": "p1-checkup",
+      "source": "pixabay",
+      "pixabayId": 143988,
+      "start": 0,
+      "seconds": 5,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-143988/"
+    },
+    {
+      "id": "p1-kita",
+      "source": "pixabay",
+      "pixabayId": 185023,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by u_1hbl77nf3n from Pixabay: https://pixabay.com/videos/id-185023/"
+    },
+    {
+      "id": "p1-fridge",
+      "source": "pixabay",
+      "pixabayId": 113990,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by xenvipu from Pixabay: https://pixabay.com/videos/id-113990/"
+    },
+    {
+      "id": "p1-tick",
+      "source": "pixabay",
+      "pixabayId": 87975,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by CycleZyklusCiclo from Pixabay: https://pixabay.com/videos/id-87975/"
+    },
+    {
+      "id": "p1-month7",
+      "source": "pixabay",
+      "pixabayId": 245203,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by holy_ff from Pixabay: https://pixabay.com/videos/id-245203/"
+    },
+    {
+      "id": "p1-window",
+      "source": "pixabay",
+      "pixabayId": 128321,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by Leolo212 from Pixabay: https://pixabay.com/videos/id-128321/"
+    },
+    {
+      "id": "p1-next",
+      "source": "pixabay",
+      "pixabayId": 304083,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by u_zu0wjui8rt from Pixabay: https://pixabay.com/videos/id-304083/"
+    },
+    {
+      "id": "p1-hands",
+      "source": "pixabay",
+      "pixabayId": 245204,
+      "start": 0,
+      "seconds": 7,
+      "speed": 0.78,
+      "credit": "Video by holy_ff from Pixabay: https://pixabay.com/videos/id-245204/"
+    }
+  ]
+}
