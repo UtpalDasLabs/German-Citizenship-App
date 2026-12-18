@@ -1,10 +1,10 @@
 ---
-title: "Married? Same pay, 170 € more a month"
+title: "Married, same pay: 170 € more a month?"
 series: money
 voice: Rr3HT8xllxaRdjMZxGBa
 stability: 1.0
 media: money-taxclass
-hook: "Married? Same pay, 170 € more a month"
+hook: "Married, same pay: 170 € more a month?"
 parent: "Steuerklassen Explained: Which German Tax Class Are You, and Does It Matter? (2027)"
 questions: []
 ---
