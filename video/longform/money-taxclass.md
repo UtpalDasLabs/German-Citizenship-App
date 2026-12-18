@@ -50,7 +50,7 @@ status: draft 1 (17 Dec 2026). Wage tax amounts re-checked with the 2027 calcula
 [calm] Class six is for a second job. The basic allowance is already used by the first one, so six holds back the most.
 
 > SCENE (photo): The wedding.
-> om-couple-wed | At marriage: class IV for both, automatically | color
+> px-wedding | At marriage: class IV for both, automatically | color
 
 [warmly] And marriage? Once the registry office records it, both get class four automatically. No form.
 
