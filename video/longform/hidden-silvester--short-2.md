@@ -14,12 +14,12 @@ questions: []
 ## Short
 
 > SCENE (photo): Herr Becker's dog.
-> fw-newarta | Picture two neighbours | color key
+> fw-newarta | Ana upstairs, Herr Becker below | color key
 > dog |  | color @ Herr Becker
 
 [calm] New Year's Eve in Germany. Your rockets, and the old dog downstairs.
 
-[warmly] Now picture two neighbours. Ana, on the third floor, with her first box of rockets. And Herr Becker below her, whose old dog spends every Silvester shaking under the bed.
+[warmly] Ana, on the third floor, with her first box of rockets. And Herr Becker below her, whose old dog spends every Silvester shaking under the bed.
 
 > SCENE (photo): The knock.
 > knock-a |  | color

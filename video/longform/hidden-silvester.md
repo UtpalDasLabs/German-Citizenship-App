@@ -84,10 +84,10 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 [calm] Several districts only allowed them from six in the evening to seven in the morning. This year's zones were still not set in late November, so check your city's website the week before.
 
 > SCENE (photo): Herr Becker's dog.
-> fw-newarta | Picture two neighbours | color key
+> fw-newarta | Ana upstairs, Herr Becker below | color key
 > dog |  | color @ Herr Becker
 
-[warmly] Now picture two neighbours. Ana, on the third floor, with her first box of rockets. And Herr Becker below her, whose old dog spends every Silvester shaking under the bed.
+[warmly] Ana, on the third floor, with her first box of rockets. And Herr Becker below her, whose old dog spends every Silvester shaking under the bed.
 
 > SCENE (photo): The knock.
 > knock-a |  | color
@@ -172,11 +172,11 @@ Ana, Jonas, Lea, Herr Becker: made-up characters (Omni clips, painted storybook 
 [calm] The custom survived. The poison didn't.
 
 > SCENE (photo): The argument.
-> blob-a | Picture two friends | color key
+> blob-a | Ana, Jonas and Lea | color key
 > blob-b |  | color @ Lea says
 > blei-set2 |  | color @ check the leaflet
 
-[amused] Picture two friends at that table. Ana's blob comes out lumpy. Jonas says it's a ship: travel ahead. Lea says it's obviously a dragon. They argue for ten minutes, check the leaflet, and agree on nothing.
+[amused] Ana's blob comes out lumpy. Jonas says it's a ship: travel ahead. Lea says it's obviously a dragon. They argue for ten minutes, check the leaflet, and agree on nothing.
 
 > SCENE (line): The point.
 > blob-c | Nobody reads the future. They read each other.
