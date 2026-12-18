@@ -7,7 +7,7 @@ questions: []
 summary: "Every payslip in Germany shows a tax class, a Steuerklasse, from one to six. We go through all six, then follow a married couple choosing between IV/IV, III/V and IV with a factor. The short version: the tax class changes how much is held back each month, not the tax for the whole year. A joint tax return settles the rest. III/V means you must file a return, and the class can change benefits such as Elterngeld and unemployment benefit.\n\nPriya and Tomás are a made-up example: married, no children, 5,000 and 2,000 euros gross a month. The monthly amounts come from the finance ministry's official wage tax calculator. This is an explainer, not tax advice: for benefits, ask the office that pays them before you switch.\n\nLab notebook\n• The 2027 income tax reform was still before parliament when we made this; the wage tax amounts shown use the official calculator for the year named on screen.\n• Plans to abolish classes III and V have come up more than once; at the time of making, both still exist."
 sources: ["§ 38b EStG (the six tax classes): https://www.gesetze-im-internet.de/estg/__38b.html", "§ 39 (6) EStG (changing tax classes, by 30 November): https://www.gesetze-im-internet.de/estg/__39.html", "§ 39e (3) EStG (class IV for both at marriage): https://www.gesetze-im-internet.de/estg/__39e.html", "§ 39f EStG (factor method): https://www.gesetze-im-internet.de/estg/__39f.html", "§ 26b EStG (joint assessment): https://www.gesetze-im-internet.de/estg/__26b.html", "Abgabepflichten und -fristen, Finanzverwaltung NRW (III/V must file)", "Welche Folgen hat eine bestimmte Steuerklassenwahl?, Finanzämter Baden-Württemberg (benefits such as Elterngeld, Arbeitslosengeld I, Krankengeld)", "Informationsblatt bei Heirat, Hessisches Ministerium der Finanzen, 2025", "Lohn- und Einkommensteuerrechner, Bundesministerium der Finanzen: https://www.bmf-steuerrechner.de", "Werden die Steuerklassen 3 und 5 abgeschafft?, VLH, 23 Jan 2026"]
 target: 4-5 minutes
-status: draft 1 (17 Dec 2026). Wage tax amounts re-checked with the 2027 calculator before voicing.
+status: final (18 Dec 2026). Wage tax from the BMF calculator on 2026 rules: the 2027 reform was not passed in 2026 and the 2027 calculator is not out; labelled on screen.
 ---
 
 <!-- Money in Germany #2. Priya and Tomás are made up; their monthly amounts are in the claim sheet. -->
@@ -50,7 +50,7 @@ status: draft 1 (17 Dec 2026). Wage tax amounts re-checked with the 2027 calcula
 [calm] Class six is for a second job. The basic allowance is already used by the first one, so six holds back the most.
 
 > SCENE (photo): The wedding.
-> px-wedding | At marriage: class IV for both, automatically | color
+> px-wedding-ring | At marriage: class IV for both, automatically | color
 
 [warmly] And marriage? Once the registry office records it, both get class four automatically. No form.
 
@@ -77,7 +77,7 @@ status: draft 1 (17 Dec 2026). Wage tax amounts re-checked with the 2027 calcula
 
 > SCENE (bignums): Four and four, the amounts.
 > bg | px-calculator2
-> Wage tax per month, IV/IV (finance ministry's calculator)
+> Wage tax per month, IV/IV (finance ministry's calculator, 2026 rules)
 > 782 € | Priya @ seven hundred
 > 88 € | Tomás @ eighty-eight
 

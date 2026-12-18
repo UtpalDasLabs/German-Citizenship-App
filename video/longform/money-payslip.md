@@ -118,7 +118,7 @@ status: draft 1 (17 Dec 2026). Wage tax and the care surcharge are re-checked be
 
 > SCENE (bignums): Wage tax.
 > bg | px-calculator
-> Lohnsteuer, wage tax (finance ministry's calculator)
+> Lohnsteuer, wage tax (finance ministry's calculator, 2026 rules)
 > about 525 € | tax class I, 4,000 € gross @ five hundred
 
 [calm] Wage tax is the big one. Ana's employer sends about five hundred and twenty-five euros a month straight to the tax office.

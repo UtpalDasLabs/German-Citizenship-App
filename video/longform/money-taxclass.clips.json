@@ -66,13 +66,13 @@
       "credit": "Video by 32215527 from Pixabay: https://pixabay.com/videos/id-181546/"
     },
     {
-      "id": "px-wedding",
+      "id": "px-wedding-ring",
       "source": "pixabay",
-      "pixabayId": 189858,
+      "pixabayId": 11289,
       "start": 0,
       "seconds": 8,
       "speed": 0.8,
-      "credit": "Video by u_2hviek4h2p from Pixabay: https://pixabay.com/videos/id-189858/"
+      "credit": "Video by GreenCardShow from Pixabay: https://pixabay.com/videos/id-11289/"
     },
     {
       "id": "px-rings",
@@ -224,7 +224,7 @@
       "pixabayId": 174007,
       "start": 0,
       "seconds": 7,
-      "speed": 0.8,
+      "speed": 0.7,
       "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-174007/"
     },
     {
