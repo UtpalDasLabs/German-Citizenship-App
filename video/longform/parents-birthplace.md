@@ -67,7 +67,7 @@ status: v1 (18 Dec 2026)
 
 > SCENE (bignums): How many.
 > bg | p5-street
-> Births planned and completed at home or in a midwife-led place (QUAG, 2022)
+> Home and midwife-led births (QUAG, 2022)
 > 1.94 % | about 1 in 50 @ one in fifty
 
 [calm] Each is under one percent of births. Together, about one in fifty.
