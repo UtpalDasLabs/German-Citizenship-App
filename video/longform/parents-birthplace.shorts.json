@@ -1,0 +1,35 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "Birth centre or hospital?",
+      "spoken": "Birth centre or hospital? In Germany, it's your choice.",
+      "paragraphs": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "One birth in three",
+      "spoken": "In Germany, one hospital birth in three is now a caesarean.",
+      "paragraphs": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Home the same day",
+      "spoken": "In Germany, you can give birth and be home the same day.",
+      "paragraphs": [
+        3,
+        17
+      ]
+    }
+  ]
+}
