@@ -29,7 +29,8 @@ questions: []
 
 > SCENE (photo): Ask for less.
 > p2-reply | "Full care is booked. Aftercare?" | color
-> p2-yes | Ask for the Wochenbett alone | color @ yes
+> p2-home | Ask for the Wochenbett alone | color @ Wochenbett
+> p2-yes | One wrote back: yes | color @ Two days
 
 [calm] Fourth: if full care is booked, ask for the Wochenbett alone, the visits after the birth. Two days later, one wrote back: yes.
 
