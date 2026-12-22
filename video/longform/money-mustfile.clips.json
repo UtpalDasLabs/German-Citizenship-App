@@ -1,0 +1,339 @@
+{
+  "topic": "money-mustfile",
+  "note": "Pixabay stock (Content License) plus one Gemini Omni storybook clip (budget: max 1 per episode).",
+  "clips": [
+    {
+      "id": "om-kofi",
+      "source": "veo",
+      "file": "veo/money/om-kofi.mp4",
+      "prompt": "A painterly, warmly lit animated scene in the style of a modern illustrated storybook, soft brush textures. A young adult man sits by a rainy window in a Hamburg flat, harbour cranes far outside, looking at a single payslip on the table and thinking. Calm, slightly unsure mood. Simple features, no text on the paper.",
+      "seconds": 8,
+      "speed": 0.8,
+      "credit": "Kofi in Hamburg: made with Gemini Omni"
+    },
+    {
+      "id": "px-letter-tax",
+      "source": "pixabay",
+      "pixabayId": 371018,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by ImageCircle from Pixabay: https://pixabay.com/videos/id-371018/"
+    },
+    {
+      "id": "px-office-arrive",
+      "source": "pixabay",
+      "pixabayId": 73531,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Elf-Moondance from Pixabay: https://pixabay.com/videos/id-73531/"
+    },
+    {
+      "id": "px-coffee-two",
+      "source": "pixabay",
+      "pixabayId": 216597,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by conte_public from Pixabay: https://pixabay.com/videos/id-216597/"
+    },
+    {
+      "id": "px-break-room",
+      "source": "pixabay",
+      "pixabayId": 46989,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by NickyPe from Pixabay: https://pixabay.com/videos/id-46989/"
+    },
+    {
+      "id": "px-payslips-stack",
+      "source": "pixabay",
+      "pixabayId": 143683,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by AttilaPergel from Pixabay: https://pixabay.com/videos/id-143683/"
+    },
+    {
+      "id": "px-law-book",
+      "source": "pixabay",
+      "pixabayId": 54904,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by tommyvideo from Pixabay: https://pixabay.com/videos/id-54904/"
+    },
+    {
+      "id": "px-rings2",
+      "source": "pixabay",
+      "pixabayId": 212698,
+      "start": 0,
+      "seconds": 7,
+      "speed": 0.8,
+      "credit": "Video by u_3ockw2rhyb from Pixabay: https://pixabay.com/videos/id-212698/"
+    },
+    {
+      "id": "px-rent",
+      "source": "pixabay",
+      "pixabayId": 57922,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Jackie_diGriz from Pixabay: https://pixabay.com/videos/id-57922/"
+    },
+    {
+      "id": "px-baby-pram",
+      "source": "pixabay",
+      "pixabayId": 39838,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by AlexKopeykin from Pixabay: https://pixabay.com/videos/id-39838/"
+    },
+    {
+      "id": "px-second-job2",
+      "source": "pixabay",
+      "pixabayId": 133988,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by zubair9900 from Pixabay: https://pixabay.com/videos/id-133988/"
+    },
+    {
+      "id": "px-allowance-form",
+      "source": "pixabay",
+      "pixabayId": 131990,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Dx21 from Pixabay: https://pixabay.com/videos/id-131990/"
+    },
+    {
+      "id": "px-airport",
+      "source": "pixabay",
+      "pixabayId": 6414,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Life-Of-Vids from Pixabay: https://pixabay.com/videos/id-6414/"
+    },
+    {
+      "id": "px-accra",
+      "source": "pixabay",
+      "pixabayId": 282408,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Premium_flag from Pixabay: https://pixabay.com/videos/id-282408/"
+    },
+    {
+      "id": "px-coins-foreign",
+      "source": "pixabay",
+      "pixabayId": 3816,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Alexas_Fotos from Pixabay: https://pixabay.com/videos/id-3816/"
+    },
+    {
+      "id": "px-forms-intl",
+      "source": "pixabay",
+      "pixabayId": 88225,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Digital_Expert from Pixabay: https://pixabay.com/videos/id-88225/"
+    },
+    {
+      "id": "px-passport",
+      "source": "pixabay",
+      "pixabayId": 298732,
+      "start": 0,
+      "seconds": 6,
+      "speed": 0.8,
+      "credit": "Video by flutie8211 from Pixabay: https://pixabay.com/videos/id-298732/"
+    },
+    {
+      "id": "px-calendar-months",
+      "source": "pixabay",
+      "pixabayId": 197976,
+      "start": 0,
+      "seconds": 9,
+      "speed": 0.8,
+      "credit": "Video by EnchantedStudios from Pixabay: https://pixabay.com/videos/id-197976/"
+    },
+    {
+      "id": "px-refund2",
+      "source": "pixabay",
+      "pixabayId": 130584,
+      "start": 0,
+      "seconds": 7,
+      "speed": 0.8,
+      "credit": "Video by hamoodisohly from Pixabay: https://pixabay.com/videos/id-130584/"
+    },
+    {
+      "id": "px-scale-up",
+      "source": "pixabay",
+      "pixabayId": 148867,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by ImageCircle from Pixabay: https://pixabay.com/videos/id-148867/"
+    },
+    {
+      "id": "px-coins-small",
+      "source": "pixabay",
+      "pixabayId": 51722,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by AHAHase from Pixabay: https://pixabay.com/videos/id-51722/"
+    },
+    {
+      "id": "px-desk-argue",
+      "source": "pixabay",
+      "pixabayId": 69952,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by zameenaasman172 from Pixabay: https://pixabay.com/videos/id-69952/"
+    },
+    {
+      "id": "px-desk-argue2",
+      "source": "pixabay",
+      "pixabayId": 137253,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-137253/"
+    },
+    {
+      "id": "px-coins-return",
+      "source": "pixabay",
+      "pixabayId": 164013,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by Burhanbutt from Pixabay: https://pixabay.com/videos/id-164013/"
+    },
+    {
+      "id": "px-coins-return2",
+      "source": "pixabay",
+      "pixabayId": 48403,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by RoyBuri from Pixabay: https://pixabay.com/videos/id-48403/"
+    },
+    {
+      "id": "px-coins-pay",
+      "source": "pixabay",
+      "pixabayId": 184536,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-184536/"
+    },
+    {
+      "id": "px-commute",
+      "source": "pixabay",
+      "pixabayId": 9005,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by tiburi from Pixabay: https://pixabay.com/videos/id-9005/"
+    },
+    {
+      "id": "px-receipts",
+      "source": "pixabay",
+      "pixabayId": 292751,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by u_jykqsydyda from Pixabay: https://pixabay.com/videos/id-292751/"
+    },
+    {
+      "id": "px-calendar-years",
+      "source": "pixabay",
+      "pixabayId": 197993,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by DancingSky from Pixabay: https://pixabay.com/videos/id-197993/"
+    },
+    {
+      "id": "px-folder3",
+      "source": "pixabay",
+      "pixabayId": 128877,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Sang_Soi from Pixabay: https://pixabay.com/videos/id-128877/"
+    },
+    {
+      "id": "px-paper-cert",
+      "source": "pixabay",
+      "pixabayId": 197210,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by ListosParaRodar from Pixabay: https://pixabay.com/videos/id-197210/"
+    },
+    {
+      "id": "px-mailbox",
+      "source": "pixabay",
+      "pixabayId": 130212,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-130212/"
+    },
+    {
+      "id": "px-clock",
+      "source": "pixabay",
+      "pixabayId": 21222,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by ha11ok from Pixabay: https://pixabay.com/videos/id-21222/"
+    },
+    {
+      "id": "px-letter-late",
+      "source": "pixabay",
+      "pixabayId": 224421,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-224421/"
+    },
+    {
+      "id": "px-coins-25",
+      "source": "pixabay",
+      "pixabayId": 180728,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by E_S_Mayorga from Pixabay: https://pixabay.com/videos/id-180728/"
+    },
+    {
+      "id": "px-two-laptops",
+      "source": "pixabay",
+      "pixabayId": 215188,
+      "start": 0,
+      "seconds": 20,
+      "speed": 1,
+      "credit": "Video by conte_public from Pixabay: https://pixabay.com/videos/id-215188/"
+    },
+    {
+      "id": "px-laptop-elster",
+      "source": "pixabay",
+      "pixabayId": 1058,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-1058/"
+    }
+  ]
+}

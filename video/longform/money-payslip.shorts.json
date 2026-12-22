@@ -1,0 +1,39 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "4,000 € gross. Where did 1,400 € go?",
+      "spoken": "Where does a German salary go?",
+      "paragraphs": [
+        0,
+        1,
+        4,
+        9,
+        15,
+        23
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "Your job costs more than your salary",
+      "spoken": "Your salary isn't what your job costs.",
+      "paragraphs": [
+        1,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "4 lines to check on your German payslip",
+      "spoken": "Got your first German payslip?",
+      "paragraphs": [
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

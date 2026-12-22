@@ -1,0 +1,7 @@
+{
+  "shorts": [
+    { "id": "1", "hook": "ELSTER speaks English now. The forms don't", "spoken": "Germany's tax website can be switched to English.", "paragraphs": [2, 11, 12] },
+    { "id": "2", "hook": "Your ELSTER code goes to your old flat", "spoken": "Moved flats in Germany? Your tax login code may go to the old one.", "paragraphs": [5, 6, 7] },
+    { "id": "3", "hook": "Check this one line before you send", "spoken": "Before you send your German tax return, check one line.", "paragraphs": [14, 15, 17] }
+  ]
+}

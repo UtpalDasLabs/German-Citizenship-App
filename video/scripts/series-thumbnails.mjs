@@ -55,6 +55,11 @@ const THUMBS = [
   { topic: 'parents-mutterschutz', series: 'parents', photo: 'thumb-lab', side: true, pos: '50%', narrow: true, lines: ['Pregnant on', 'the late shift?'], accent: 'late shift?', tag: 'Mutterschutz: your rights at work' },
   { topic: 'parents-birthplace', series: 'parents', photo: 'thumb-choice', side: true, pos: '50%', narrow: true, lines: ['Hospital,', 'birth centre', 'or home?'], accent: 'home?', tag: 'Where to give birth in Germany' },
   { topic: 'hidden-halloween', series: 'hidden', photo: 'thumb-jack', side: true, lines: ['Halloween in', 'Germany?'], accent: 'Germany?', tag: 'Turnips, quiet holidays, giant pumpkins' },
+  // Money in Germany (Tuesdays 10:00 from 2 Feb 2027): Omni storybook stills.
+  { topic: 'money-payslip', series: 'money', photo: 'thumb-ana', side: true, pos: '60%', narrow: true, lines: ['4,000 €.', '1,400', 'gone?'], accent: '1,400', tag: 'Your first German payslip, line by line' },
+  { topic: 'money-taxclass', series: 'money', photo: 'thumb-couple', side: true, pos: '50%', narrow: true, lines: ['Same pay.', '170 € more?'], accent: '170 €', tag: 'Steuerklassen I to VI, explained' },
+  { topic: 'money-mustfile', series: 'money', photo: 'thumb-kofi', side: true, pos: '60%', narrow: true, lines: ['Must you', 'file a tax', 'return?'], accent: 'file', tag: 'Who must, and who gets money back' },
+  { topic: 'money-elster', series: 'money', photo: 'thumb-sina', side: true, pos: '45%', narrow: true, lines: ['ELSTER', 'in English'], accent: 'English', tag: 'Your first German tax return, step by step' },
 ];
 
 /** Look, then leap, as ten doors: four only looked at, the leap glowing. */

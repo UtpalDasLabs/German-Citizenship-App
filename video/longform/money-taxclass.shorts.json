@@ -1,0 +1,7 @@
+{
+  "shorts": [
+    { "id": "1", "hook": "Married, same pay: 170 € more a month?", "spoken": "A married couple in Germany can change one number and take home more each month.", "paragraphs": [7, 9, 10, 12, 14] },
+    { "id": "2", "hook": "Your tax class doesn't change your yearly tax", "spoken": "Your German tax class does not decide your tax for the year.", "paragraphs": [14, 15, 17, 18] },
+    { "id": "3", "hook": "Germany has six tax classes. Which is yours?", "spoken": "Every German payslip has a tax class, from one to six.", "paragraphs": [2, 4, 5, 6] }
+  ]
+}

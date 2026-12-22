@@ -1,0 +1,7 @@
+{
+  "shorts": [
+    { "id": "1", "hook": "Moved to Germany mid-year? You may have to file", "spoken": "Moved to Germany during the year? Your salary from before can make a tax return a must.", "paragraphs": [7, 8] },
+    { "id": "2", "hook": "13.2 million got tax money back", "spoken": "Most people in Germany who file a tax return get money back.", "paragraphs": [12, 13, 14, 16] },
+    { "id": "3", "hook": "Who must file a German tax return?", "spoken": "Most employees in Germany don't have to file a tax return. Some must.", "paragraphs": [3, 4, 5] }
+  ]
+}
