@@ -1,0 +1,35 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "Pregnant and on the late shift?",
+      "spoken": "Pregnant in Germany and still on the late shift? Listen to this.",
+      "paragraphs": [
+        0,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "Fired while pregnant?",
+      "spoken": "Pregnant in Germany and just lost your job? Check this first.",
+      "paragraphs": [
+        3,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Who pays your Mutterschutz?",
+      "spoken": "Mutterschutz in Germany: who actually pays you?",
+      "paragraphs": [
+        10,
+        12,
+        13
+      ]
+    }
+  ]
+}

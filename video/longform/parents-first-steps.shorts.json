@@ -1,0 +1,37 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "When do you tell your boss?",
+      "spoken": "Pregnant and working in Germany? When do you tell your boss?",
+      "paragraphs": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "Not married? Do this first",
+      "spoken": "Expecting a baby in Germany, and not married? Do this before the birth.",
+      "paragraphs": [
+        1,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Who pays your weeks off?",
+      "spoken": "Pregnant in Germany. Six weeks off before, eight after. Who pays?",
+      "paragraphs": [
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ]
+}

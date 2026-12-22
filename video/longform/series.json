@@ -16,5 +16,11 @@
     "tagline": "Pay, tax and pensions in Germany, explained",
     "accent": "#4CAF7D",
     "credit": "A sourced explainer, not financial or tax advice. Every amount is checked against the official sources below and labelled with its year."
+  },
+  "parents": {
+    "name": "Parents in Germany",
+    "tagline": "Pregnancy, birth, Kita and school in Germany, explained in English",
+    "accent": "#E8836B",
+    "credit": "Every fact is checked against the official sources listed below. Information, not medical or legal advice."
   }
 }
