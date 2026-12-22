@@ -5,7 +5,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Txt } from '@/components/ui';
 import { useTheme } from '@/theme/ThemeProvider';
 
+// The app stays free; Ko-fi is a voluntary thank-you (growth plan, Dec 2026).
 const links = [
+  { label: 'Support', a11y: 'Support this free app on Ko-fi', url: 'https://ko-fi.com/livingindeutschland' },
   { label: 'Privacy', url: 'https://utpaldas.com/privacy' },
   { label: 'Impressum', url: 'https://utpaldas.com/impressum' },
 ];
@@ -19,7 +21,7 @@ export function LegalFooter() {
         <Pressable
           key={link.label}
           accessibilityRole="link"
-          accessibilityLabel={link.label}
+          accessibilityLabel={link.a11y ?? link.label}
           onPress={() => void Linking.openURL(link.url)}
           style={{ minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.sm }}
         >
