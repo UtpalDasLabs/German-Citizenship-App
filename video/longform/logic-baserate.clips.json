@@ -1,0 +1,176 @@
+{
+  "topic": "logic-baserate",
+  "note": "Four Gemini Omni clips per episode (creator's yes, 23 Dec 2026), the rest Pixabay stock and drawn scenes.",
+  "clips": [
+    {
+      "id": "om-phone-smile",
+      "source": "veo",
+      "file": "veo/baserate/phone-smile.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A cosy Berlin flat in the evening, warm lamp light. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. He sits on the sofa smiling at his phone. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. Lea appears in the doorway behind; Jonas notices her and quickly turns the phone face down on the sofa cushion; Lea's smile fades a little. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "om-dana",
+      "source": "veo",
+      "file": "veo/baserate/dana.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A bright lunch café, daytime. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. She sits across a small table from DANA: a colleague with short silver-dyed cropped hair, dark skin, teal blazer. Lea speaks worriedly, Dana leans in, raises one eyebrow and nods knowingly. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "om-lea-asks",
+      "source": "veo",
+      "file": "veo/baserate/lea-asks.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A cosy Berlin flat in the evening. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. Lea sits down next to Jonas on the sofa and asks him something lightly with a curious smile; Jonas goes red, then bursts out laughing. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "om-surprise",
+      "source": "veo",
+      "file": "veo/baserate/surprise.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A cosy Berlin flat in the evening. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. Jonas shows Lea his phone with a photo of a snowy mountain village; Lea's eyes widen with delight and she hugs him. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "px-city",
+      "source": "pixabay",
+      "pixabayId": 384392,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by cami_snapshot from Pixabay: https://pixabay.com/videos/id-384392/"
+    },
+    {
+      "id": "px-notebook",
+      "source": "pixabay",
+      "pixabayId": 151255,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by JulioFeliz from Pixabay: https://pixabay.com/videos/id-151255/"
+    },
+    {
+      "id": "px-notebook-phone",
+      "source": "pixabay",
+      "pixabayId": 36888,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by studioelektra from Pixabay: https://pixabay.com/videos/id-36888/"
+    },
+    {
+      "id": "px-doctor",
+      "source": "pixabay",
+      "pixabayId": 49809,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by Hassas_Arts from Pixabay: https://pixabay.com/videos/id-49809/"
+    },
+    {
+      "id": "px-seminar",
+      "source": "pixabay",
+      "pixabayId": 339914,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by DjZeeno from Pixabay: https://pixabay.com/videos/id-339914/"
+    },
+    {
+      "id": "px-worried",
+      "source": "pixabay",
+      "pixabayId": 83875,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-83875/"
+    },
+    {
+      "id": "px-panel",
+      "source": "pixabay",
+      "pixabayId": 370569,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by u_ugm5y49j1g from Pixabay: https://pixabay.com/videos/id-370569/"
+    },
+    {
+      "id": "px-xray",
+      "source": "pixabay",
+      "pixabayId": 49814,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by Hassas_Arts from Pixabay: https://pixabay.com/videos/id-49814/"
+    },
+    {
+      "id": "px-flipchart",
+      "source": "pixabay",
+      "pixabayId": 137254,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by blackmarketmusic from Pixabay: https://pixabay.com/videos/id-137254/"
+    },
+    {
+      "id": "px-walks-past",
+      "source": "pixabay",
+      "pixabayId": 199623,
+      "start": 0,
+      "seconds": 12,
+      "speed": 1,
+      "credit": "Video by MujtabaAhemad from Pixabay: https://pixabay.com/videos/id-199623/"
+    },
+    {
+      "id": "px-tired",
+      "source": "pixabay",
+      "pixabayId": 272667,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by DespiertaYa from Pixabay: https://pixabay.com/videos/id-272667/"
+    },
+    {
+      "id": "px-spree",
+      "source": "pixabay",
+      "pixabayId": 80724,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by MagicTV from Pixabay: https://pixabay.com/videos/id-80724/"
+    },
+    {
+      "id": "px-chat-next",
+      "source": "pixabay",
+      "pixabayId": 169446,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by magicmore from Pixabay: https://pixabay.com/videos/id-169446/"
+    },
+    {
+      "id": "px-walk",
+      "source": "pixabay",
+      "pixabayId": 3974,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by sferrario1968 from Pixabay: https://pixabay.com/videos/id-3974/"
+    }
+  ]
+}

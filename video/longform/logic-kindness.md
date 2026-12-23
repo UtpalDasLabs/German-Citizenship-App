@@ -4,161 +4,115 @@ series: logic
 voice: Rr3HT8xllxaRdjMZxGBa
 stability: 1.0
 questions: []
-summary: "Christmas is in a week and Lea's family group chat has 47 messages and no plan. Everyone is being polite: 'whenever suits you', 'I'm flexible'. And Jonas's mother is still waiting for an answer. Computer scientists call the fix computational kindness: don't hand people a puzzle, hand them a proposal they can say yes to. How to ask so others don't have to think so hard, where it breaks, and three everyday uses."
+summary: "Lea's mum turns sixty in a week and the family group chat has 47 messages and no plan. Everyone is being polite: 'whenever suits you', 'I'm flexible'. And Jonas's mother is still waiting for an answer. Computer scientists call the fix computational kindness: don't hand people a puzzle, hand them a proposal they can say yes to, with an easy way out."
 sources: ["Brian Christian, Tom Griffiths: Algorithms to Live By (2016), conclusion 'Computational Kindness' (idea only; our own words)"]
-target: about 6 minutes
-status: draft 1 (9 Dec 2026), not yet narrated; public Thu 24 Dec 10:00
+target: about 3-4 minutes (draft 2)
+status: draft 2 (10 Dec 2026, after viewer feedback: shorter, one example, a picture for every sentence), not yet narrated; public Thu 14 Jan 2027 10:00 (moved 22 Dec; Christmas became a 60th birthday)
 ---
 
 <!--
 Logic to Live By, episode 11 (backlog row 12, computational kindness, from
-the book's conclusion; ends with the usual book credit).
-Teased at the end of #10: "why 'whenever suits you' is the hardest answer to
-give, and the kindest way to make a plan."
-Personal-life hook (PLAYBOOK): Christmas plans in a family group chat; the
-relationship scene: Jonas's mother waiting on an answer (someone waiting on
-you). Characters, all made up, told as "picture": JONAS and LEA (from #9,
-#10), LEA'S SISTER MARIE, JONAS'S MOTHER (on a video call). Never a true
-story, never the creator's. Happy ending: a proposal, a yes in two minutes.
-NO study numbers in this episode on purpose: the rule is logic, not a
-statistic. The choice-overload "jam study" is deliberately left out (the
-replication is contested and we have not read the 2010 meta-analysis in full). The "47
-messages" is part of the made-up scene.
-Delivery: [calm] base, [warmly] at human peaks, [curious] at turns.
+the book's conclusion; ends with the book credit).
+DRAFT 2 follows the 10 Dec viewer feedback on #9: ONE story (the birthday
+group chat), ONE rule, ONE everyday use; no list or line cards under
+narration; every sentence plays over a picture of what it says.
+Teased at the end of #10: "why 'whenever suits you' is the hardest answer".
+Characters, all made up, told as "picture": JONAS and LEA (from #9, #10),
+LEA'S SISTER MARIE, JONAS'S MOTHER (on a video call). Happy ending.
+NO study numbers on purpose; the jam study stays out (contested, not read
+in full). The "47 messages" is part of the made-up scene.
 -->
 
 ## Cold open
 
-> SCENE (photo): Lea on the sofa with her phone, a group chat scrolling endlessly; Jonas looking over her shoulder.
-> omni-group-chat | 47 messages. No plan. | color key
+> SCENE (photo): Lea scrolls the chat.
+> om-group-chat | 47 messages. No plan. | color key
 
-[calm] Christmas is in a week. Lea's family group chat has forty-seven new messages. And still no plan.
+[calm] Lea's mum turns sixty in a week. The family group chat has forty-seven new messages. And still no plan.
 
-> SCENE (list): The chat.
-> "Whenever suits everyone!" | Marie @ suits everyone
-> "I'm flexible :)" | Dad @ flexible
-> "Just tell me what works" | Mum @ what works
+> SCENE (photo): Thumbs typing.
+> px-thumbs | "Whenever suits everyone!" | color key
+> px-texting | "I'm flexible :)" | color key @ I'm flexible
 
-[calm] "Whenever suits everyone!" says her sister Marie. "I'm flexible," says her dad. "Just tell me what works," says her mum. Everyone is being kind. And nobody has decided anything.
+[calm] "Whenever suits everyone!" says her sister Marie. "I'm flexible," says her dad. Everyone is being kind. And nobody has decided anything.
 
-> SCENE (photo): Jonas on a video call with his mother, who looks patient but a little sad.
-> omni-mother-call | Someone is waiting. | color key
+> SCENE (photo): Jonas and his mum.
+> om-mother-call | Someone is waiting. | color key
 
-[curious] Meanwhile Jonas's mother is waiting too. She just wants to know: are you coming on the twenty-fifth or not? Sound familiar?
+[curious] And Jonas's mother is waiting too. She just wants to know: are you coming on Sunday or not?
 
-> SCENE (line): Series card.
-> Logic to Live By
+> SCENE (photo): Series card.
+> px-night-city | Logic to Live By | color key
 
-[warmly] I'm Utpal, and this is Logic to Live By: simple rules for better decisions.
+[warmly] I'm Utpal, and this is Logic to Live By.
 
-> SCENE (title): Title card.
-> LOGIC TO LIVE BY · EPISODE 11
+## The rule
 
-[calm] Today: computational kindness. The kindest way to ask.
+> SCENE (photo): Calendar, then puzzle.
+> px-calendar | "Whenever suits you" = a puzzle | color key
+> px-puzzle-pieces |  | color @ But it hands
+> px-puzzle-hands | Check every day. Guess for everyone. | color key @ check every day
 
-## The idea
+[calm] "Whenever suits you" sounds like the kindest answer in the world. But it hands the other person a puzzle: check every day, and guess what everyone else would prefer.
 
-> SCENE (line): The polite answer.
-> "Whenever suits you" hands someone a puzzle. @ hands someone
+> SCENE (photo): Lea, one message.
+> om-lea-proposal | Hand them a proposal. | color key
+> px-hands-typing |  | color @ Make the problem
 
-[calm] Here's the surprise. "Whenever suits you" sounds like the kindest answer in the world. But it hands the other person a puzzle.
-
-> SCENE (photo): A calendar on a wall, days crossed off.
-> kind-calendar | Every day. Every hour. Everyone. | color key
-
-[calm] Now they have to check every day, every hour, and guess what you'd prefer, and what everyone else would prefer. That's work. Polite work, but work. And when everyone is polite at once, nobody does it.
-
-> SCENE (line): The rule.
-> Don't hand people a puzzle. Hand them a proposal. @ hand them
-
-[curious] Computer scientists have a name for the fix: computational kindness. Make the problem smaller for the other person. Don't hand them a puzzle. Hand them a proposal they can say yes to.
-
-> SCENE (list): Compare.
-> "When suits you?" | a puzzle @ When suits you
-> "Tuesday, 7 pm?" | a yes or no @ Tuesday
-> "Tuesday or Thursday, 7 pm?" | a quick choice @ or Thursday
-
-[calm] "When suits you?" is a puzzle. "Tuesday, seven pm?" is a yes or a no. And "Tuesday or Thursday, seven pm?" is a choice you can make in two seconds.
+[curious] Computer scientists call the fix computational kindness. Make the problem smaller for the other person. Don't hand them a puzzle. Hand them a proposal they can say yes to.
 
 ## The scene
 
-> SCENE (photo): Lea at the kitchen table, typing one message, Jonas grinning beside her.
-> omni-lea-proposal | One message. | color key
+> SCENE (photo): Lea's message, line by line.
+> px-cake | Saturday 6 pm at Mum and Dad's. Marie brings dessert. | color key
+> px-train | Sunday: Jonas and I go to his mum's. | color key @ On Sunday
+> px-laptop | Doesn't work? Suggest one change. | color key @ If that
 
-[warmly] So picture Lea putting the phone down, thinking for one minute, and writing one message.
+[warmly] So Lea thinks for one minute and writes one message. "Proposal: Saturday at Mum and Dad's, six pm, Marie brings dessert. On Sunday, Jonas and I go to his mum's. If that doesn't work, suggest one change."
 
-> SCENE (list): Lea's message.
-> 24th: at Mum and Dad's, 18:00 | Marie brings dessert @ twenty-fourth
-> 25th: Jonas and I go to his mum's | the 10:12 train @ twenty-fifth
-> Doesn't work for you? | suggest one change @ one change
+> SCENE (photo): Replies.
+> px-replies | Two minutes later. | color key
 
-[calm] "Proposal: the twenty-fourth at Mum and Dad's, six pm, Marie brings dessert. On the twenty-fifth, Jonas and I take the morning train to his mum's. If that doesn't work for you, suggest one change."
+[curious] Two minutes later: three thumbs up and a heart.
 
-> SCENE (photo): A phone on a table lighting up with replies.
-> kind-phone-replies | Three thumbs up. | color key
+> SCENE (photo): Jonas calls.
+> px-call | "We're coming on Sunday." | color key
 
-[curious] Two minutes later: three thumbs up and a heart. Forty-seven messages couldn't do what one proposal did in two minutes.
+[warmly] And Jonas calls his mother: "We're coming on Sunday." She's been waiting a week for that sentence.
 
-> SCENE (photo): Jonas on the video call again, his mother smiling widely.
-> omni-mother-happy | "We're coming on the 25th." | color key
+> SCENE (photo): Easy yes, easy no.
+> px-phone-hand | Suggest one change | color key
+> px-phone-park | Easy to say yes. Easy to say no. | color key @ A kind proposal
 
-[warmly] And Jonas calls his mother: "We're coming on the twenty-fifth. Morning train." She's been waiting a week for that sentence. You can see it on her face.
+[calm] Notice the last line: "if that doesn't work, suggest one change". A kind proposal is easy to say yes to, and easy to say no to.
 
-## Where the rule breaks
+## One everyday use
 
-> SCENE (line): The first limit.
-> A proposal needs an easy way out. @ easy way out
+> SCENE (photo): Friends meet.
+> px-friends | Not "sometime". Saturday, 11? | color key
 
-[calm] The rule has limits. A proposal can feel like an order. So always add an easy way out: "if that doesn't work, suggest one change". Kind means easy to say yes to, and easy to say no to.
+[calm] Try it this week. Not "we should meet up sometime". Say: "Saturday, eleven, at the café by the station?" Sometime never comes. Saturday does.
 
-> SCENE (line): The second limit.
-> Big decisions need everyone's view. @ Big decisions
+## The ending
 
-[calm] And it's for small decisions: a time, a place, a plan. For big ones, moving in together, a new job, a family question, people need to be asked, not handed a plan.
+> SCENE (photo): The birthday table.
+> om-party | Saturday, 6 pm. | color key
 
-## Three everyday uses
+[warmly] On Saturday, Lea's family sits at one table at six. Marie brought dessert. Nobody remembers the forty-seven messages.
 
-> SCENE (photo): Two friends meeting outside a café on a winter evening.
-> kind-friends-cafe | 1. Meeting a friend | color key
+> SCENE (photo): Candles.
+> px-candles | A question you can answer in one breath. | color key
 
-[calm] One. Meeting a friend. Not "we should meet up sometime". Say "Saturday, eleven, at the café by the station?" Sometime never comes. Saturday does.
+[calm] Kindness isn't "anything is fine". It's a question someone can answer in one breath.
 
-> SCENE (photo): Friends looking at a menu together in a restaurant.
-> kind-menu | 2. "Where shall we eat?" | color key
-
-[calm] Two. "Where shall we eat?" Don't answer "I don't mind". Offer two: "Vietnamese or the pizza place?" You've done the hard part, and they still get to choose.
-
-> SCENE (photo): A busy office meeting room with a whiteboard.
-> kind-office | 3. At work | color key
-
-[calm] Three. At work, when your boss asks "when can you have it ready?", don't say "as soon as possible". Say "Thursday noon, or Wednesday if I drop the slides." Now they can decide in one breath.
-
-## The takeaway
-
-> SCENE (line): The rule.
-> Make the problem smaller for the other person. @ So the next time
-
-[calm] So the next time you're about to say "whenever suits you", stop. Make the problem smaller for the other person. Give them a proposal, and an easy way out.
-
-> SCENE (photo): Christmas Eve: Lea's family around a table with candles, Jonas and Lea laughing with Marie.
-> omni-christmas-table | Christmas Eve. | color key
-
-[warmly] On Christmas Eve, Lea's family sits at one table at six pm. Marie brought dessert. Nobody remembers the forty-seven messages.
-
-> SCENE (line): The key line.
-> Kindness isn't "anything is fine". It's a clear yes-or-no. @ Kindness isn't
-
-[calm] Kindness isn't "anything is fine". Kindness is a question someone can answer in one breath.
-
-> SCENE (line): Credit.
-> Inspired by "Algorithms to Live By", B. Christian & T. Griffiths @ Inspired
+> SCENE (photo): The book.
+> px-book | Inspired by "Algorithms to Live By", B. Christian & T. Griffiths | color
 
 [calm] This idea is from the book "Algorithms to Live By", by Brian Christian and Tom Griffiths.
 
-> SCENE (line): Next time.
-> The decision you won't regret. @ Next time
+> SCENE (photo): Next: the fridge.
+> px-fridge | Next: a few things cause most of your trouble | color key
 
-[calm] Next time on Logic to Live By, on New Year's Eve: the decision you won't regret. A simple test for the big ones.
+[calm] Next time: why a few things cause most of your trouble.
 
 > SCENE (end): Closing card.
-

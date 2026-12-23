@@ -1,0 +1,212 @@
+{
+  "topic": "logic-kindness",
+  "note": "Four Gemini Omni clips per episode (creator's yes, 23 Dec 2026), the rest Pixabay stock and drawn scenes.",
+  "clips": [
+    {
+      "id": "om-group-chat",
+      "source": "veo",
+      "file": "veo/kindness/group-chat.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A cosy Berlin flat, winter afternoon. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. Lea sits on the sofa scrolling endlessly on her phone, looking overwhelmed; Jonas leans over her shoulder and winces. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "om-mother-call",
+      "source": "veo",
+      "file": "veo/kindness/mother-call.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A small kitchen. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. He holds a tablet on a video call with his MOTHER: a woman around sixty, grey-streaked curly hair, warm brown skin, green blouse, seen on the tablet screen. She waits patiently, then looks a little sad. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "om-lea-proposal",
+      "source": "veo",
+      "file": "veo/kindness/lea-proposal.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A kitchen table, warm morning light. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. Lea puts her phone down, thinks for a moment with her chin on her hand, smiles, picks it up and types one message with confidence while Jonas grins beside her. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "om-party",
+      "source": "veo",
+      "file": "veo/kindness/party.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A warm family dining room in the evening, a birthday dinner with candles and a cake. LEA: a woman in her early thirties, straight blonde bob, freckles, relaxed cream cardigan. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. They sit around the table with Lea's parents (around sixty) and her sister MARIE (short auburn hair, green dress); the mother, the birthday person, laughs as candles flicker and everyone raises a glass. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-jonas-lea"
+    },
+    {
+      "id": "px-night-city",
+      "source": "pixabay",
+      "pixabayId": 21985,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by SAHN_VIT from Pixabay: https://pixabay.com/videos/id-21985/"
+    },
+    {
+      "id": "px-thumbs",
+      "source": "pixabay",
+      "pixabayId": 348444,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by JonathanSlatterMusic from Pixabay: https://pixabay.com/videos/id-348444/"
+    },
+    {
+      "id": "px-texting",
+      "source": "pixabay",
+      "pixabayId": 142641,
+      "start": 0,
+      "seconds": 8,
+      "speed": 1,
+      "credit": "Video by u_etjkkdz15b from Pixabay: https://pixabay.com/videos/id-142641/"
+    },
+    {
+      "id": "px-calendar",
+      "source": "pixabay",
+      "pixabayId": 197973,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by EnchantedStudios from Pixabay: https://pixabay.com/videos/id-197973/"
+    },
+    {
+      "id": "px-puzzle-pieces",
+      "source": "pixabay",
+      "pixabayId": 148274,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Placidplace from Pixabay: https://pixabay.com/videos/id-148274/"
+    },
+    {
+      "id": "px-puzzle-hands",
+      "source": "pixabay",
+      "pixabayId": 132,
+      "start": 0,
+      "seconds": 15,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-132/"
+    },
+    {
+      "id": "px-replies",
+      "source": "pixabay",
+      "pixabayId": 204526,
+      "start": 0,
+      "seconds": 9,
+      "speed": 1,
+      "credit": "Video by conte_public from Pixabay: https://pixabay.com/videos/id-204526/"
+    },
+    {
+      "id": "px-call",
+      "source": "pixabay",
+      "pixabayId": 214736,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by u_l60ths3fo3 from Pixabay: https://pixabay.com/videos/id-214736/"
+    },
+    {
+      "id": "px-phone-hand",
+      "source": "pixabay",
+      "pixabayId": 168343,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by Amorn_mimi from Pixabay: https://pixabay.com/videos/id-168343/"
+    },
+    {
+      "id": "px-friends",
+      "source": "pixabay",
+      "pixabayId": 41820,
+      "start": 0,
+      "seconds": 17,
+      "speed": 1,
+      "credit": "Video by aghyadnajjar from Pixabay: https://pixabay.com/videos/id-41820/"
+    },
+    {
+      "id": "px-candles",
+      "source": "pixabay",
+      "pixabayId": 145492,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-145492/"
+    },
+    {
+      "id": "px-book",
+      "source": "pixabay",
+      "pixabayId": 135898,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by stefaniejockschat from Pixabay: https://pixabay.com/videos/id-135898/"
+    },
+    {
+      "id": "px-fridge",
+      "source": "pixabay",
+      "pixabayId": 262898,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by conghuynh8 from Pixabay: https://pixabay.com/videos/id-262898/"
+    },
+    {
+      "id": "px-hands-typing",
+      "source": "pixabay",
+      "pixabayId": 1656,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-1656/"
+    },
+    {
+      "id": "px-cake",
+      "source": "pixabay",
+      "pixabayId": 210024,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by AhmedALsharaky from Pixabay: https://pixabay.com/videos/id-210024/"
+    },
+    {
+      "id": "px-train",
+      "source": "pixabay",
+      "pixabayId": 32031,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by M_N_A from Pixabay: https://pixabay.com/videos/id-32031/"
+    },
+    {
+      "id": "px-laptop",
+      "source": "pixabay",
+      "pixabayId": 159030,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by eloguers from Pixabay: https://pixabay.com/videos/id-159030/"
+    },
+    {
+      "id": "px-phone-park",
+      "source": "pixabay",
+      "pixabayId": 83873,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by SYG_Anime from Pixabay: https://pixabay.com/videos/id-83873/"
+    }
+  ]
+}
