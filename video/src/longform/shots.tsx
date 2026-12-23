@@ -5,7 +5,7 @@ import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame, 
 import { OptionCard, PictureTile, type CardState } from '../components';
 import { EuropeMap } from './europe';
 import { StatesMap } from './states';
-import { End, Fact, List, Outro, PhotoScene, Quote, Stat, Term, Words } from './generic';
+import { End, Fact, List, Outro, PhotoScene, Quote, Stat, Term, Words, Crowd } from './generic';
 import { useAccent, useSeries } from './series';
 import { KitScene } from '../kit/Kit';
 import { RigScene } from '../kit/Rig';
@@ -1003,6 +1003,8 @@ export function shotFor(key: string | null, topic: string, title: string, questi
       return <Term topic={topic} />;
     case 'list':
       return <List topic={topic} />;
+    case 'crowd':
+      return <Crowd />;
     case 'stat':
       return <Stat topic={topic} />;
     case 'fact':

@@ -4,203 +4,135 @@ series: logic
 voice: Rr3HT8xllxaRdjMZxGBa
 stability: 1.0
 questions: []
-summary: "Lea notices Jonas smiling at his phone and putting it away when she walks in. Her colleague says it's a sure sign. One question, the base rate, shows why a sign that fits the worst story usually fits a harmless one far more often. In 2007, 160 gynaecologists at a training course were asked what a positive screening test means; most said 90% or 81%, the best answer was about 1 in 10. How to think in 'out of 100', and three everyday uses."
+summary: "Lea notices Jonas smiling at his phone and hiding it. Her colleague says it's a sure sign. One question, the base rate, shows why a sign that fits the worst story usually fits a harmless one far better. Even doctors get this wrong: in 2007, most of 160 gynaecologists thought a positive screening test meant 81-90%; the best answer was about 1 in 10."
 sources: ["G. Gigerenzer, W. Gaissmaier, E. Kurz-Milcke, L. M. Schwartz, S. Woloshin: Helping Doctors and Patients Make Sense of Health Statistics, Psychological Science in the Public Interest 8(2), 53-96 (2007): https://www.stat.berkeley.edu/~aldous/157/Papers/health_stats.pdf"]
-target: about 6-7 minutes
-status: draft 1 (9 Dec 2026), not yet narrated; public Thu 17 Dec 10:00
+target: about 4 minutes (draft 2)
+status: draft 2 (10 Dec 2026, after viewer feedback: shorter, one example, a picture for every sentence), not yet narrated; public Thu 7 Jan 2027 10:00 (moved 22 Dec; Christmas lines replaced)
 ---
 
 <!--
-Logic to Live By, episode 10 (backlog row 15, base rates; beyond the book's
-chapter list, so no "Algorithms to Live By" credit beyond the series line).
-Teased at the end of #9: "a test says yes. How sure should you be? The
-surprising maths of a positive result."
-Personal-life hook (PLAYBOOK): the "test" is a sign in a relationship.
-Characters, all made up, told as "picture" (3D, Pixar look, the same people
-as #9, so the series gets recurring faces): JONAS and LEA, now a couple two
-months after #9; DANA, Lea's colleague (any gender-neutral look is fine; the
-narration names Dana without pronouns). Never a true story, never the
-creator's story. Happy ending: Jonas is planning a Christmas surprise.
-Honesty: the numbers in the Jonas scene are made up and said to be ("say");
-the only study numbers are Gigerenzer 2007, read 9 Dec 2026 (pp. 53-55):
-- 2007 continuing-education session, 160 gynaecologists (GG trained about
-  1,000 gynaecologists in 2006-2007; the paper's first author is at the Max
-  Planck Institute for Human Development and the Harding Center, Berlin).
-- Given: prevalence 1%, sensitivity 90%, false-positive rate 9%, mammography
-  screening "in a certain region" (illustrative figures given to the doctors).
-- Majority answered "90%" or "81%"; estimates ranged from 1% to 90%; 21% chose
-  the best answer, "about 1 in 10"; after training in natural frequencies, 87%.
-- Natural frequencies: 10 of 1,000 women have cancer, 9 of them test positive;
-  of the 990 without, about 89 test positive anyway. 9 of 98 ≈ 1 in 10.
-The narration never gives medical advice beyond "ask what a result means,
-and ask for the follow-up test"; it never says screening is bad.
-Delivery: [calm] base, [warmly] at human peaks, [curious] at turns.
+Logic to Live By, episode 10 (backlog row 15, base rates).
+DRAFT 2 follows the 10 Dec viewer feedback on #9: too long, too many
+examples, narration over no visuals, visuals that don't match the words.
+So: about 4 minutes; ONE story (Jonas and Lea), ONE proof (the doctors'
+puzzle), ONE everyday use, no "where it breaks" lecture; no text-only cards
+under narration: every sentence plays over a picture that shows what it
+says, numbers go on as captions. Each scene line names what it must show.
+Teased at the end of #9: "a test says yes. How sure should you be?"
+Characters, all made up, told as "picture": JONAS and LEA (from #9), DANA
+(Lea's colleague, no pronouns in narration). Happy ending: a birthday surprise.
+Facts (Gigerenzer et al. 2007, pp. 53-55, read 9 Dec 2026): 160
+gynaecologists at a 2007 training session; 1% prevalence, 90% sensitivity,
+9% false positives; most answered 90% or 81%; 21% found the best answer,
+about 1 in 10; 87% after training in "out of 1,000" numbers. Natural
+frequencies: 10 of 1,000 have it, 9 test positive; about 89 of 990
+without it test positive too; 9 of about 98.
 -->
 
 ## Cold open
 
-> SCENE (photo): Evening in a cosy Berlin flat: Jonas on the sofa, smiling at his phone; Lea in the doorway, watching.
-> omni-phone-smile | He smiles at his phone. | color key
+> SCENE (photo): Jonas smiles, then hides the phone.
+> px-walk | Jonas and Lea, two months on | color key
+> om-phone-smile | He smiles at his phone. | color key @ And lately
 
-[calm] Remember Jonas and Lea, from last time? Two months later, they're together. And lately, Lea has noticed something. Jonas smiles at his phone. A lot.
+[calm] Remember Jonas and Lea? Two months later, they're together. And lately, Jonas smiles at his phone a lot.
 
-> SCENE (photo): Jonas quickly turning his phone face down as Lea walks in.
-> omni-phone-down | And puts it away. | color key
+[calm] When Lea walks in, he puts it face down.
 
-[calm] And when she walks into the room, he puts it away. Face down.
+> SCENE (photo): Lea and Dana at lunch.
+> om-dana | "That's a sure sign." | color key
 
-> SCENE (photo): Lea and her colleague Dana at a café table at lunch, Dana raising an eyebrow.
-> omni-dana-sign | "That's a sure sign." | color key
+[curious] At lunch, her colleague Dana says: "Smiling at the phone, then hiding it? That's a sure sign." Is it?
 
-[curious] At lunch she tells her colleague Dana. And Dana says what friends say: "Smiling at the phone, hiding it? That's a sure sign. I've seen it before."
+> SCENE (photo): Series card.
+> px-city | Logic to Live By | color key
 
-> SCENE (photo): A phone lighting up on a dark table.
-> sign-phone-night | Is it a sure sign? | color key
+[warmly] I'm Utpal, and this is Logic to Live By.
 
-[calm] Is it? You know this feeling. A sign that seems to say yes. A message without a reply. A friend who suddenly goes quiet. A test result in a letter. How sure should you be?
+## The rule
 
-> SCENE (line): Series card.
-> Logic to Live By
+> SCENE (photo): A hand writing.
+> px-notebook | How common is it at all? | color key
+> px-notebook-phone | The base rate | color @ the base rate
 
-[warmly] I'm Utpal, and this is Logic to Live By: simple rules for better decisions.
+[calm] Before you believe a sign, ask one question first. How common is the thing at all? That's called the base rate.
 
-> SCENE (title): Title card.
-> LOGIC TO LIVE BY · EPISODE 10
+> SCENE (crowd): 100 couples.
+> 100 | 100 couples where one hides a smiling phone
+> 5 | hiding an affair (a guess) @ Say five
+> 30 | something harmless (a guess) @ Say thirty
 
-[calm] Today: the base rate. The question that stops a sign from fooling you.
+[warmly] So Lea pictures a hundred couples where someone smiles at the phone and hides it. Nobody knows the real numbers, so she guesses generously. Say five are hiding an affair. But a group chat, a game, a surprise? Say thirty.
 
-## The idea
+> SCENE (crowd): 30 against 5.
+> 100 | The sign fits. The harmless story fits six times better
+> 5 | affair
+> 30 | harmless
 
-> SCENE (line): The first question.
-> First ask: how common is it at all? @ first question
-
-[calm] Before you believe a sign, there's a first question most of us skip. How common is the thing at all? That's the base rate.
-
-> SCENE (list): Two questions.
-> How common is it? | the base rate @ How common
-> How often does the sign show up without it? | the false alarms @ without it
-
-[calm] And then a second one. How often does the same sign show up without it? Because a sign that fits the worst story often fits a harmless one too. And harmless stories are usually far more common.
-
-> SCENE (photo): A crowd of commuters walking through a station.
-> sign-crowd | Think in "out of 100". | color key
-
-[curious] The trick is to stop thinking about one person, and picture a hundred.
-
-## The scene
-
-> SCENE (photo): Lea at home in the evening, a notebook on her knees, thinking.
-> omni-lea-notebook | Picture 100 couples. | color key
-
-[warmly] So picture Lea doing what Aylin did for Jonas last time: the maths. Picture a hundred couples where one partner suddenly smiles at the phone and hides it.
-
-> SCENE (stat): The made-up numbers.
-> 5 | say 5 are hiding an affair @ say five
-> 30 | say 30 are hiding something harmless @ say thirty
-
-[calm] Nobody knows the real numbers, so let's say them out loud and be generous. Say five are hiding an affair. Most of them smile at their phones, sure. But of the ninety-five others? Say a third smile and hide it too. A funny group chat. A game. A surprise. That's about thirty harmless smiles, against five.
-
-> SCENE (line): The result.
-> The sign fits. The harmless story fits better. @ fits better
-
-[curious] So the sign does fit Dana's story. It just fits the harmless story about six times better. The sign is real. The conclusion isn't.
-
-> SCENE (photo): A woman in a quiet room looking out of the window, thinking.
-> sign-window | Ask, don't accuse. | color key
-
-[calm] And that changes what Lea should do. Not accuse. Not snoop through his phone. Ask, the way you'd ask about something that's probably nothing.
+[curious] Thirty against five. The sign fits Dana's story. It just fits a harmless story six times better.
 
 ## Even doctors get this wrong
 
-> SCENE (photo): A doctor's desk with papers and a stethoscope.
-> sign-doctor-desk | 2007: 160 gynaecologists | color key
+> SCENE (photo): Doctors at a training session.
+> px-doctor | 2007: 160 gynaecologists | color key
+> px-seminar | One puzzle | color key @ at a training session
 
-[calm] If this feels hard, you're in good company. In 2007, at a training course, a hundred and sixty gynaecologists got a puzzle from the Berlin psychologist Gerd Gigerenzer and his team.
+[calm] If that feels hard, you're in good company. In 2007, a hundred and sixty gynaecologists got this puzzle at a training session, from the Berlin psychologist Gerd Gigerenzer.
 
-> SCENE (list): The puzzle.
-> 1% of women in the region have breast cancer | the base rate @ one percent
-> 90% of them test positive | the test finds it @ ninety percent
-> 9% of healthy women test positive too | false alarms @ nine percent
+> SCENE (photo): A worried woman.
+> px-worried | A positive test. How likely is it? | color key
 
-[calm] A screening test, in a region where one percent of women have breast cancer. If a woman has it, the test is positive ninety percent of the time. If she doesn't, it's still positive nine percent of the time.
-
-> SCENE (line): The question.
-> She tests positive. How likely is it cancer? @ How likely
-
-[curious] A woman tests positive. How likely is it that she has cancer?
+[calm] A woman's screening test is positive. One percent of women like her have the disease. How likely is it that she has it?
 
 > SCENE (stat): What the doctors said.
-> 90% or 81% | what most of them answered @ most of them
-> 21% | found the best answer @ twenty-one
+> bg | px-panel
+> 90% | said most doctors @ ninety percent
+> 81% | or this @ eighty-one
 
-[calm] Most of the doctors said ninety percent, or eighty-one. Their answers ranged from one percent to ninety. Only twenty-one percent found the best answer.
+[calm] Most of the doctors said ninety percent, or eighty-one.
 
-> SCENE (photo): A row of chairs in a quiet waiting room.
-> sign-waiting-room | Picture 1,000 women. | color key
+> SCENE (crowd): 1,000 women.
+> 1000 | 1,000 women: who tests positive?
+> 9 | have it, test positive @ Ten have
+> 1 | has it, test misses @ Ten have
+> 89 | healthy, test positive too @ eighty-nine
 
-[curious] Here it is, in "out of" numbers. Picture a thousand women. Ten of them have cancer, and nine of those test positive. Of the nine hundred and ninety without cancer, about eighty-nine test positive anyway.
+[curious] The answer? Picture a thousand women. Ten have the disease, and nine of them test positive. But about eighty-nine healthy women test positive too. So of about ninety-eight positive tests, only nine are real. About one in ten.
 
-> SCENE (stat): The answer.
-> 9 of 98 | positives who have cancer @ nine out of
-> about 1 in 10 | the best answer @ one in ten
+> SCENE (photo): A doctor, then doctors learning.
+> px-xray | A reason for the next test, not panic | color key
+> px-flipchart | After "out of 1,000": 87% got it right | color key @ after one session
 
-[warmly] So out of about ninety-eight positive tests, nine are cancer. About one in ten. A positive screening result is a reason for the next test, not a reason to panic. And here's the hopeful part: after one session of learning to think in "out of 1,000", eighty-seven percent of those doctors got it right.
+[warmly] A positive screening result is a reason for the next test, not for panic. And after one session of thinking in "out of a thousand", eighty-seven percent of those doctors got it right.
 
-## Where the rule breaks
+## One everyday use
 
-> SCENE (photo): A train platform as a train pulls in.
-> sign-platform | Base rates move. | color key
+> SCENE (photo): A colleague walks past.
+> px-walks-past | No hello? Picture 100 people. | color key
+> px-tired | Tired, busy, or thinking about lunch | color key @ Most are tired
 
-[calm] The rule has limits. Base rates aren't fixed. They depend on who you are and where you are. A positive test means much more for someone with symptoms than for someone in a screening. So for anything medical, ask your doctor one question: out of a hundred people like me who get this result, how many really have it?
+[calm] Try it tomorrow. A colleague walks past without saying hello. Angry with you? Picture a hundred people who walk past without a hello. Most are tired, busy, or thinking about lunch.
 
-> SCENE (line): The second limit.
-> Several signs together change the picture. @ several signs
+## The ending
 
-[calm] And several independent signs together can change the picture. One smile at a phone means little. A pile of different signs, each unlikely without a reason, means more. Then talking is even more important.
+> SCENE (photo): She asks.
+> om-lea-asks | She asks. | color key
 
-## Three everyday uses
+[warmly] So Lea doesn't accuse. She sits down next to Jonas and asks, lightly: "Who keeps making you smile?" He goes red. Then he laughs.
 
-> SCENE (photo): A car alarm blinking on a quiet street at night.
-> sign-car-alarm | 1. The car alarm | color key
+> SCENE (photo): The surprise.
+> om-surprise | A birthday surprise. | color key
 
-[calm] One. The car alarm in your street. Nobody calls the police, and they're right. Car thefts are rare, alarms go off for wind and cats. We already think in base rates here. We just forget to when it's personal.
+[warmly] He's been planning her birthday: a weekend in the mountains. The phone went face down because the surprise was on the screen.
 
-> SCENE (photo): Someone scrolling news on a phone on a tram.
-> sign-news-phone | 2. The scary headline | color key
-
-[calm] Two. The scary headline. Rare events make the news because they're rare. Before you worry, ask: out of a hundred thousand people like me, how many does this actually happen to?
-
-> SCENE (photo): Colleagues passing each other in an office corridor.
-> sign-office | 3. The colleague who didn't say hello | color key
-
-[calm] Three. The colleague who walked past without saying hello. Are they angry with you? Out of a hundred people who walk past without a hello, most are tired, busy, or thinking about lunch.
-
-## The takeaway
-
-> SCENE (line): The rule.
-> Before you believe a sign: how common is it at all? @ So before
-
-[calm] So before you believe a sign, picture a hundred people. How common is the thing at all? And how often does the sign show up without it?
-
-> SCENE (photo): Lea sitting down next to Jonas on the sofa, calm, asking him something.
-> omni-lea-asks | She asks. | color key
-
-[warmly] That evening, Lea sits down next to Jonas and asks, lightly: "Who keeps making you smile?" He goes red. Then he laughs.
-
-> SCENE (photo): Jonas showing Lea his phone: train tickets and a photo of a snowy village; Lea delighted.
-> omni-surprise | A Christmas surprise. | color key
-
-[warmly] He's been planning Christmas. Train tickets to the mountains, and a group chat with her sister to get it right. The phone went face down because the surprise was on the screen.
-
-> SCENE (line): The key line.
-> A sign that fits the worst story usually fits a harmless one better. @ A sign that fits
+> SCENE (photo): Key line.
+> px-spree | A sign that fits the worst story usually fits a harmless one better. | color key
 
 [calm] A sign that fits the worst story usually fits a harmless one better. Picture a hundred. Then ask.
 
-> SCENE (line): Next time.
-> "Whenever suits you" is the hardest answer. @ Next time
+> SCENE (photo): Next: the group chat.
+> px-chat-next | Next: "whenever suits you" | color key
 
-[calm] Next time on Logic to Live By: why "whenever suits you" is the hardest answer to give, and the kindest way to make a plan.
+[calm] Next time: why "whenever suits you" is the hardest answer to give.
 
 > SCENE (end): Closing card.
-

@@ -1,0 +1,158 @@
+{
+  "topic": "logic-regret",
+  "note": "Four Gemini Omni clips per episode (creator's yes, 23 Dec 2026), the rest Pixabay stock and drawn scenes.",
+  "clips": [
+    {
+      "id": "om-window",
+      "source": "veo",
+      "file": "veo/regret/window.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A New Year's Eve party in a Berlin flat at night, string lights. AYLIN: a woman in her early thirties, long black hair in a high ponytail, oversized lilac hoodie. Aylin stands by the window with a glass, staring at her phone, worried, while blurred friends laugh and celebrate behind her. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-aylin"
+    },
+    {
+      "id": "om-mum-call",
+      "source": "veo",
+      "file": "veo/regret/mum-call.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A bedroom in the evening. AYLIN: a woman in her early thirties, long black hair in a high ponytail, oversized lilac hoodie. Aylin is on a video call on a laptop with her MUM: a woman around sixty, black hair with grey streaks pulled back, rust-coloured cardigan, seen on the laptop screen, looking worried and shaking her head gently. Aylin listens, torn. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-aylin"
+    },
+    {
+      "id": "om-balcony",
+      "source": "veo",
+      "file": "veo/regret/balcony.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. A city balcony at night before midnight, Berlin lights and the TV tower far away. AYLIN: a woman in her early thirties, long black hair in a high ponytail, oversized lilac hoodie. JONAS: a man in his early thirties, short curly dark-brown hair, light brown skin, round glasses, mustard-yellow knit sweater. Jonas joins Aylin at the railing and asks her questions, counting on his fingers; Aylin thinks, looks out, then nods slowly with a small brave smile. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.65,
+      "referenceFrom": "ref-aylin"
+    },
+    {
+      "id": "om-hamburg",
+      "source": "veo",
+      "file": "veo/regret/hamburg.mp4",
+      "prompt": "Pixar-style 3D animation, soft global illumination. Hamburg harbour promenade on a bright spring day, cranes and water. AYLIN: a woman in her early thirties, long black hair in a high ponytail, oversized lilac hoodie. Aylin walks with her MUM: a woman around sixty, black hair with grey streaks pulled back, rust-coloured cardigan. They link arms and laugh. No dialogue. No logos, no brand names, no readable text or signs; phone screens show only blurred shapes.",
+      "seconds": 8,
+      "credit": "Made with Gemini Omni",
+      "start": 0,
+      "speed": 0.8,
+      "referenceFrom": "ref-aylin"
+    },
+    {
+      "id": "px-offer",
+      "source": "pixabay",
+      "pixabayId": 3180,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by Coverr-Free-Footage from Pixabay: https://pixabay.com/videos/id-3180/"
+    },
+    {
+      "id": "px-bokeh",
+      "source": "pixabay",
+      "pixabayId": 6455,
+      "start": 0,
+      "seconds": 16,
+      "speed": 1,
+      "credit": "Video by FindingFootage from Pixabay: https://pixabay.com/videos/id-6455/"
+    },
+    {
+      "id": "px-lights",
+      "source": "pixabay",
+      "pixabayId": 28860,
+      "start": 0,
+      "seconds": 14,
+      "speed": 1,
+      "credit": "Video by FreeCreativeStuff from Pixabay: https://pixabay.com/videos/id-28860/"
+    },
+    {
+      "id": "px-red-lights",
+      "source": "pixabay",
+      "pixabayId": 17732,
+      "start": 0,
+      "seconds": 11,
+      "speed": 1,
+      "credit": "Video by APROTV from Pixabay: https://pixabay.com/videos/id-17732/"
+    },
+    {
+      "id": "px-telephone",
+      "source": "pixabay",
+      "pixabayId": 257351,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by adriennicolasmettler from Pixabay: https://pixabay.com/videos/id-257351/"
+    },
+    {
+      "id": "px-caller",
+      "source": "pixabay",
+      "pixabayId": 86866,
+      "start": 0,
+      "seconds": 10,
+      "speed": 1,
+      "credit": "Video by atiqurrahman0047 from Pixabay: https://pixabay.com/videos/id-86866/"
+    },
+    {
+      "id": "px-pen",
+      "source": "pixabay",
+      "pixabayId": 131993,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Dx21 from Pixabay: https://pixabay.com/videos/id-131993/"
+    },
+    {
+      "id": "px-bed-call",
+      "source": "pixabay",
+      "pixabayId": 233390,
+      "start": 0,
+      "seconds": 13,
+      "speed": 1,
+      "credit": "Video by Yasir1120 from Pixabay: https://pixabay.com/videos/id-233390/"
+    },
+    {
+      "id": "px-mum-window",
+      "source": "pixabay",
+      "pixabayId": 170301,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Shayea_Kim from Pixabay: https://pixabay.com/videos/id-170301/"
+    },
+    {
+      "id": "px-fireworks",
+      "source": "pixabay",
+      "pixabayId": 133793,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Kmeel_com from Pixabay: https://pixabay.com/videos/id-133793/"
+    },
+    {
+      "id": "px-next-phone",
+      "source": "pixabay",
+      "pixabayId": 61298,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by Engin_Akyurt from Pixabay: https://pixabay.com/videos/id-61298/"
+    },
+    {
+      "id": "px-watch",
+      "source": "pixabay",
+      "pixabayId": 43295,
+      "start": 0,
+      "seconds": 18,
+      "speed": 1,
+      "credit": "Video by dayanandgarg from Pixabay: https://pixabay.com/videos/id-43295/"
+    }
+  ]
+}

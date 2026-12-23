@@ -383,3 +383,56 @@ export function End() {
     </AbsoluteFill>
   );
 }
+
+/**
+ * A crowd of dots that fills as the voice counts: the first line is
+ * `total | headline`, every further line `count | label @ cue` colours that many
+ * of them; `=count` starts the colouring again from the first dot. Numbers are drawn, not just heard (series/STYLE.md, 8).
+ */
+export function Crowd() {
+  const GOLD = useAccent();
+  const frame = useCurrentFrame();
+  const [head, ...all] = useLines();
+  // A `=count` group wipes the earlier ones once the voice reaches it.
+  const from = all.reduce((start, g, i) => (g.fields[0].startsWith('=') && frame >= g.at ? i : start), 0);
+  const until = all.findIndex((g, i) => i > from && g.fields[0].startsWith('='));
+  const groups = all.slice(from, until < 0 ? all.length : until);
+  const count = (n: string) => Number(n.replace('=', ''));
+  const total = Number(head.fields[0]);
+  const cols = total > 200 ? 50 : 20;
+  const gap = total > 200 ? 8 : 22;
+  const size = total > 200 ? 24 : 54;
+  const colors = [GOLD, '#E8A552', '#C9C3B6'];
+  // Which group each dot belongs to, in order.
+  const owner: number[] = [];
+  groups.forEach((g, i) => {
+    for (let n = 0; n < count(g.fields[0]); n++) owner.push(i);
+  });
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center', gap: 36 }}>
+      <Glow />
+      <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 52, color: C.text, maxWidth: 1600, textAlign: 'center' }}>
+        {head.fields[1]}
+      </div>
+      <div style={{ display: 'grid', gridTemplateColumns: `repeat(${cols}, ${size}px)`, gap }}>
+        {Array.from({ length: total }, (_, i) => {
+          const g = owner[i];
+          const on = g === undefined ? 0 : rise(frame, groups[g].at + Math.min(24, i / 3), 8);
+          return (
+            <div key={i} style={{ width: size, height: size, borderRadius: size, backgroundColor: C.surface, opacity: rise(frame, Math.min(20, i / 10), 8) }}>
+              <div style={{ width: size, height: size, borderRadius: size, backgroundColor: g === undefined ? 'transparent' : colors[g % colors.length], opacity: on }} />
+            </div>
+          );
+        })}
+      </div>
+      <div style={{ display: 'flex', gap: 70, minHeight: 130 }}>
+        {groups.map(({ fields: [n, label], at }, i) => (
+          <div key={i} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: rise(frame, at, 12) }}>
+            <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 84, lineHeight: 1, color: colors[i % colors.length] }}>{count(n)}</div>
+            <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 32, color: C.textMuted, maxWidth: 460, textAlign: 'center' }}>{label}</div>
+          </div>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+}
