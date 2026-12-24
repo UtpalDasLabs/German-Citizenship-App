@@ -392,6 +392,9 @@ export function End() {
 export function Crowd() {
   const GOLD = useAccent();
   const frame = useCurrentFrame();
+  // In a vertical short the scene is shown full size, so it fits the middle 1080 px.
+  const { width, height } = useVideoConfig();
+  const tall = height > width;
   const [head, ...all] = useLines();
   // A `=count` group wipes the earlier ones once the voice reaches it.
   const from = all.reduce((start, g, i) => (g.fields[0].startsWith('=') && frame >= g.at ? i : start), 0);
@@ -400,8 +403,8 @@ export function Crowd() {
   const count = (n: string) => Number(n.replace('=', ''));
   const total = Number(head.fields[0]);
   const cols = total > 200 ? 50 : 20;
-  const gap = total > 200 ? 8 : 22;
-  const size = total > 200 ? 24 : 54;
+  const gap = total > 200 ? (tall ? 5 : 8) : tall ? 12 : 22;
+  const size = total > 200 ? (tall ? 14 : 24) : tall ? 36 : 54;
   const colors = [GOLD, '#E8A552', '#C9C3B6'];
   // Which group each dot belongs to, in order.
   const owner: number[] = [];
@@ -411,7 +414,7 @@ export function Crowd() {
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center', gap: 36 }}>
       <Glow />
-      <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 52, color: C.text, maxWidth: 1600, textAlign: 'center' }}>
+      <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 52, color: C.text, maxWidth: tall ? 940 : 1600, textAlign: 'center' }}>
         {head.fields[1]}
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: `repeat(${cols}, ${size}px)`, gap }}>
@@ -425,11 +428,11 @@ export function Crowd() {
           );
         })}
       </div>
-      <div style={{ display: 'flex', gap: 70, minHeight: 130 }}>
+      <div style={{ display: 'flex', gap: tall ? 36 : 70, minHeight: 130 }}>
         {groups.map(({ fields: [n, label], at }, i) => (
           <div key={i} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: rise(frame, at, 12) }}>
             <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 84, lineHeight: 1, color: colors[i % colors.length] }}>{count(n)}</div>
-            <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 32, color: C.textMuted, maxWidth: 460, textAlign: 'center' }}>{label}</div>
+            <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: tall ? 36 : 32, color: C.textMuted, maxWidth: tall ? 300 : 460, textAlign: 'center' }}>{label}</div>
           </div>
         ))}
       </div>
