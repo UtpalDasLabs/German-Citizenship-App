@@ -6,7 +6,7 @@
  *   { "shorts": [ { "id": "1", "hook": "On-screen hook",
  *                   "spoken": "What the voice says first", "paragraphs": [7, 8, 9] } ] }
  *
- * Each short is the spoken hook, the chosen paragraphs (word for word, with
+ * Each short is the spoken hook (optional), the chosen paragraphs (word for word, with
  * their scenes, so their takes are copied from the long video and cost
  * nothing) and one closing line shared by every short. Then:
  *
@@ -56,7 +56,7 @@ for (const s of shorts) {
     ...(meta.stability ? [`stability: ${meta.stability}`] : []),
     `media: ${topic}`,
     `hook: "${s.hook}"`,
-    `parent: ${meta.title}`,
+    `parent: ${meta.title.replace(/\\"/g, '"')}`,
     'questions: []',
     '---',
     '',
@@ -66,8 +66,8 @@ for (const s of shorts) {
     '',
     picked[0].scene,
     '',
-    `[calm] ${s.spoken}`,
-    '',
+    // Without `spoken` the short opens on its first paragraph and costs nothing.
+    ...(s.spoken ? [`[calm] ${s.spoken}`, ''] : []),
   ];
   let last = picked[0].scene;
   for (const p of picked) {

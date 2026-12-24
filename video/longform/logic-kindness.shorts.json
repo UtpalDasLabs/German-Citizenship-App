@@ -1,0 +1,31 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "47 messages and still no plan",
+      "paragraphs": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "Send a proposal, not a puzzle",
+      "paragraphs": [
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Sometime never comes",
+      "paragraphs": [
+        10,
+        12
+      ]
+    }
+  ]
+}

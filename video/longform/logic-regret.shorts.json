@@ -1,0 +1,31 @@
+{
+  "shorts": [
+    {
+      "id": "1",
+      "hook": "Don't pick ten resolutions",
+      "paragraphs": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "2",
+      "hook": "Stay or go? Ask three questions",
+      "paragraphs": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "3",
+      "hook": "Do you regret doing it, or not doing it?",
+      "paragraphs": [
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}

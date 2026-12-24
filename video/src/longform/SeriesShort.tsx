@@ -56,7 +56,7 @@ function BigLine({ text }: { text: string }) {
 }
 
 /** 16:9 scenes whose content sits in the middle 1080 px and wraps its captions in a vertical video. */
-const CENTRED = new Set(['adventwheel', 'adventwreath', 'adventsundays', 'rivals']);
+const CENTRED = new Set(['adventwheel', 'adventwreath', 'adventsundays', 'rivals', 'crowd']);
 
 /** A 16:9 scene (a diagram, a card) shown whole across the middle of the frame. */
 function Letterboxed({ shot, plan }: { shot: Shot; plan: Plan }) {
