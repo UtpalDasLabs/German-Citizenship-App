@@ -9,7 +9,7 @@ import { End, Fact, List, Outro, PhotoScene, Quote, Stat, Term, Words, Crowd } f
 import { useAccent, useSeries } from './series';
 import { KitScene } from '../kit/Kit';
 import { RigScene } from '../kit/Rig';
-import { Backoff, Bandit, Collide, Curve, Horizon, Jam, Lru, DeskLoft, RulesRace, FutureRule, Noguchi, SortCost, Line, Place, Stopping, Waits, WallTimeline, Edf, Spt, Inversion, Loops, Sessions, Sunk, Theatre, TheatreBars, Spent, Forward, TheatreFade, AdventWheel, Rivals, Receipt, Figure, Stamp, BigNums, ChildGauge, Bars, AluBars, SaltGauge, Notebook } from './series-shots';
+import { Backoff, Bandit, Collide, Curve, Horizon, Jam, Lru, DeskLoft, RulesRace, FutureRule, Noguchi, SortCost, Line, Place, Stopping, Waits, WallTimeline, Edf, Spt, Inversion, Loops, Sessions, Sunk, Theatre, TheatreBars, Spent, Forward, TheatreFade, AdventWheel, Rivals, Receipt, Figure, Stamp, BigNums, ChildGauge, Bars, AluBars, SaltGauge, Notebook, Pareto, Doors, Planes, Satisfice } from './series-shots';
 import { Blob, FireCalendar, Rutsch } from './silvester-shots';
 import { alpha, APP_NAME, C, FONT, GOLD } from '../lib/brand';
 import { load } from '../lib/data';
@@ -1105,6 +1105,14 @@ export function shotFor(key: string | null, topic: string, title: string, questi
       return <Sessions />;
     case 'sunk':
       return <Sunk />;
+    case 'pareto':
+      return <Pareto />;
+    case 'doors':
+      return <Doors />;
+    case 'planes':
+      return <Planes />;
+    case 'satisfice':
+      return <Satisfice />;
     case 'theatre':
       return <Theatre />;
     case 'theatre2':
