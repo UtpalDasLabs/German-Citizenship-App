@@ -1,9 +1,8 @@
 // Law reel 01 "Sounds made up". Narration and claim sheet: private repo
-// series/law-reels/01-sounds-made-up.md. Render (media in a folder of your own):
+// series/law-reels/01-sounds-made-up.md; 3D clips: longform/law-reels.clips.json. Render (media in a folder of your own):
 //   npx remotion render src/reels/law01/index.tsx Law01 out/law01.mp4 --public-dir=<media>
 import React from 'react';
 import { AbsoluteFill, Audio, Composition, Img, OffthreadVideo, Sequence, interpolate, registerRoot, spring, staticFile, useCurrentFrame } from 'remotion';
-import { Character, type Pose } from '../../kit/Kit';
 import words from './words.json';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/700.css';
@@ -50,37 +49,6 @@ const Apple = ({ s = 1 }: { s?: number }) => (
   </g>
 );
 
-const Person = ({ id, x, pose, flip, name, scale = 1.25 }: { id: string; x: number; pose: Pose; flip?: boolean; name?: string; scale?: number }) => {
-  const frame = useCurrentFrame();
-  return (
-    <g transform={`translate(${x} 1340) scale(${scale})`}>
-      <Character id={id} pose={pose} frame={frame} flip={flip} />
-      {name && <text y={-600} textAnchor="middle" fontSize={46} fontWeight={900} fill={INK} stroke={DARK} strokeWidth={9} paintOrder="stroke">{name}</text>}
-    </g>
-  );
-};
-
-const Yard = ({ children, label = true }: { children: React.ReactNode; label?: boolean }) => (
-  <AbsoluteFill style={{ background: 'linear-gradient(#7CC4F0, #CBE9FA 62%, #5DA344 62%, #3F7F30)' }}>
-    <svg width={1080} height={1920} viewBox="0 0 1080 1920">{children}</svg>
-    {label && <div style={{ position: 'absolute', top: 1375, width: '100%', textAlign: 'center', fontSize: 30, fontWeight: 700, color: 'rgba(255,255,255,.85)' }}>made-up neighbours</div>}
-  </AbsoluteFill>
-);
-const Fence = ({ x = 540 }: { x?: number }) => (
-  <g transform={`translate(${x} 0)`} fill="#9C6B43" stroke="#6E4628" strokeWidth={4}>
-    {[-70, -20, 30].map((k) => <path key={k} d={`M ${k} 1340 V 1020 l 20 -28 l 20 28 V 1340 Z`} />)}
-    <rect x={-90} y={1090} width={180} height={28} /><rect x={-90} y={1230} width={180} height={28} />
-  </g>
-);
-const Tree = () => (
-  <g>
-    <rect x={840} y={760} width={70} height={580} fill="#7A4A2E" />
-    <path d="M 860 850 Q 700 800 560 760" stroke="#7A4A2E" strokeWidth={30} fill="none" strokeLinecap="round" />
-    {[[870, 650, 210], [720, 700, 140], [1000, 740, 150], [590, 735, 90]].map(([x, y, r]) => <circle key={`${x}`} cx={x} cy={y} r={r} fill="#3E8A3A" />)}
-    {[[760, 640], [940, 620], [1010, 760], [860, 750]].map(([x, y]) => <g key={`${x}`} transform={`translate(${x} ${y})`}><Apple s={0.42} /></g>)}
-  </g>
-);
-
 const Law = ({ n, title, lines, mark, d = 4 }: { n: string; title: string; lines: string; mark: string; d?: number }) => {
   const frame = useCurrentFrame();
   const sweep = interpolate(frame, [d + 6, d + 24], [0, 100], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -122,21 +90,19 @@ const Hook = () => {
     </AbsoluteFill>
   );
 };
-const Fall = () => {
-  const frame = useCurrentFrame();
-  // leaves Oma's branch on "fell", lands on Noah's side of the fence
-  const x = interpolate(frame, [f(0.2), f(1.5)], [640, 370], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const y = interpolate(frame, [f(0.2), f(0.7), f(1.5)], [790, 720, 1300], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  return (
-    <Yard>
-      <Tree /><Fence />
-      <Person id="noah" x={180} pose={frame > f(1.7) ? 'cheer' : 'stand'} name="NOAH" />
-      <Person id="oma" x={780} pose={frame > f(1.7) ? 'shrug' : 'stand'} flip name="OMA" />
-      <g transform={`translate(${x} ${y}) rotate(${frame * 5})`}><Apple s={0.75} /></g>
-      <g transform="translate(540 430)"><text textAnchor="middle" fontSize={64} fontWeight={900} fill={DARK}>{frame < f(1.6) ? "OMA'S TREE" : "NOAH'S GARDEN"}</text></g>
-    </Yard>
-  );
-};
+const Clip = ({ file, from, children }: { file: string; from: number; children?: React.ReactNode }) => (
+  <AbsoluteFill>
+    <OffthreadVideo muted src={staticFile(file)} startFrom={f(from)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+    <AbsoluteFill style={{ background: 'linear-gradient(rgba(5,15,30,.25) 0%, transparent 25%, transparent 66%, rgba(5,15,30,.6) 100%)' }} />
+    {children}
+  </AbsoluteFill>
+);
+const Fall = () => (
+  <Clip file="apple-fall.mp4" from={1}>
+    <At y={330}><Tag size={66}>Oma's tree, Noah's garden</Tag></At>
+    <At y={1390}><div style={{ fontSize: 30, fontWeight: 700 }}>made-up neighbours</div></At>
+  </Clip>
+);
 const Law911 = () => (
   <Card>
     <At y={800}><Law n="911" title="Fruit that falls over" lines="Fruit that falls from a tree or bush onto a neighbouring plot counts as fruit of that plot. Not if the plot is in public use." mark="counts as fruit of that plot" /></At>
@@ -151,10 +117,10 @@ const Ten = () => (
   <Card>
     <At y={560}><Tag size={60}>worth more than</Tag></At>
     <At y={880}><Pop style={{ fontSize: 520, fontWeight: 900, color: GOLD }}>€10</Pop></At>
-    <At y={1260}><Tag d={f(1.6)} bg={INK} size={64}>and you pick it up</Tag></At>
+    <At y={1260}><Tag d={f(1.6)} bg={INK} size={64}>and you take it</Tag></At>
   </Card>
 );
-const Whose = () => (<Yard label={false}><Person id="noah" x={540} pose="shrug" scale={1.5} /><text x={540} y={450} textAnchor="middle" fontSize={300} fontWeight={900} fill={DARK}>?</text></Yard>);
+const Whose = () => (<Clip file="found-money.mp4" from={2} />);
 const Law965 = () => (
   <Card>
     <At y={830}><Law n="965" title="A finder's duty to report" lines="If the finder does not know who is entitled to the thing, they must report the find to the competent authority without delay. No report is needed if it is worth no more than ten euros." mark="report the find to the competent authority" /></At>
@@ -179,25 +145,9 @@ const Law973 = () => (
     <At y={830}><Law n="973" title="When the finder becomes the owner" d={0} lines="Six months after the find is reported, the finder becomes the owner, unless someone entitled to it has turned up or registered a claim." mark="the finder becomes the owner" /></At>
   </Card>
 );
-const Yours = () => (
-  <AbsoluteFill style={{ background: 'radial-gradient(1000px 1000px at 50% 45%, #FFE9A8, #E2A92E 80%)' }}>
-    <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-    <Person id="noah" x={540} pose="cheer" scale={1.5} />
-    <g transform="translate(540 420) rotate(-6)"><rect x={-260} y={-90} width={520} height={180} rx={22} fill="#fff" stroke={GREEN} strokeWidth={14} /><text y={38} textAnchor="middle" fontSize={108} fontWeight={900} fill={GREEN}>YOURS ✓</text></g>
-    </svg>
-  </AbsoluteFill>
-);
+const Yours = () => (<Clip file="found-money.mp4" from={6}><At y={1290}><Stamp color={GREEN} size={130}>YOURS ✓</Stamp></At></Clip>);
 const Swarm = () => (<AbsoluteFill><Full video="swarm.mp4" from={1} dim={0.05} /><At y={430}><Tag size={96}>YOUR BEES FLY OFF?</Tag></At></AbsoluteFill>);
-const Run = () => {
-  const frame = useCurrentFrame();
-  return (
-    <Yard label={false}>
-      <g transform={`translate(${frame * 14} 0)`}><Person id="noah" x={240} pose="scared" scale={1.3} /></g>
-      {Array.from({ length: 26 }).map((_, i) => <ellipse key={i} cx={620 + frame * 9 + ((i * 97) % 340) - 100 + Math.sin(frame / 3 + i) * 24} cy={620 + ((i * 53) % 300) + Math.cos(frame / 2 + i) * 24} rx={17} ry={12} fill="#F2B90F" stroke="#222" strokeWidth={5} />)}
-      <g transform="translate(540 380) rotate(-6)"><text textAnchor="middle" fontSize={220} fontWeight={900} fill={RED} stroke="#fff" strokeWidth={20} paintOrder="stroke">RUN!</text></g>
-    </Yard>
-  );
-};
+const Run = () => (<Clip file="bee-chase.mp4" from={0.8}><At y={380}><Stamp size={180}>RUN!</Stamp></At></Clip>);
 const Law961 = () => {
   return (
     <Card>
@@ -206,28 +156,13 @@ const Law961 = () => {
     </Card>
   );
 };
-const Gardens = () => {
-  const frame = useCurrentFrame();
-  return (
-    <AbsoluteFill>
-      <Full img="garden.jpg" dim={0.05} />
-      <svg width={1080} height={1920} style={{ position: 'absolute' }}><g transform={`translate(${interpolate(frame, [0, f(2)], [-80, 620], { extrapolateRight: 'clamp' })} 0)`}><Person id="noah" x={0} pose="point" /></g></svg>
-      <At y={430}><Tag size={76}>other people's gardens</Tag></At>
-    </AbsoluteFill>
-  );
-};
+const Gardens = () => (<Clip file="bee-chase.mp4" from={1.9}><At y={330}><Tag size={76}>other people's gardens</Tag></At></Clip>);
 const Law962 = () => (
   <Card>
     <At y={830}><Law n="962" title="The owner's right to follow" d={0} lines="While following it, the owner of the swarm may enter other people's land. They must make good the damage this causes." mark="may enter other people's land" /></At>
   </Card>
 );
-const Damage = () => (
-  <Yard label={false}>
-    <g transform="translate(330 1340)"><path d="M -110 -170 L -10 -170 L -40 -90 L 10 0 L -80 0 Z" fill="#C2683F" /><path d="M 30 -150 L 130 -160 L 100 0 L 40 0 L 60 -70 Z" fill="#C2683F" /><ellipse cx={0} cy={0} rx={190} ry={30} fill="#5B3A22" /><circle cx={160} cy={-30} r={34} fill="#E5484D" /></g>
-    <Person id="oma" x={780} pose="shrug" flip />
-    <g transform="translate(540 430) rotate(-5)"><rect x={-330} y={-100} width={660} height={200} rx={24} fill={DARK} /><text y={36} textAnchor="middle" fontSize={96} fontWeight={900} fill={GOLD}>YOU PAY €</text></g>
-  </Yard>
-);
+const Damage = () => (<Clip file="bee-chase.mp4" from={5}><At y={360}><Tag bg={DARK} color={GOLD} size={100}>YOU PAY €</Tag></At></Clip>);
 const Again = () => (<AbsoluteFill><AbsoluteFill style={{ background: 'radial-gradient(900px 900px at 50% 46%, #6FA35A, #1E4023 75%)' }} /><svg width={1080} height={1920} style={{ position: 'absolute' }}><g transform="translate(540 880)"><Apple s={3.4} /></g></svg><At y={430}><Tag size={84}>SO, THAT APPLE</Tag></At></AbsoluteFill>);
 const Choice = () => {
   const frame = useCurrentFrame();
@@ -240,11 +175,11 @@ const Choice = () => {
   );
 };
 
-const SCENES: [number, React.FC, string][] = [
-  [0, Hook, 'thud'], [1.36, Fall, 'whoosh'], [4.3, Law911, 'whoosh'], [7.7, Fallen, 'pop'], [9.4, Picking, 'whoosh'],
-  [12.4, Found, 'pop'], [13.9, Report, 'thud'], [15.05, Ten, 'pop'], [17.9, Whose, 'whoosh'], [19.1, Law965, 'whoosh'],
-  [21.15, Months, 'pop'], [22.35, Law973, 'whoosh'], [23.2, Yours, 'ding'], [24.35, Swarm, 'whoosh'], [26.2, Run, 'thud'],
-  [27.0, Law961, 'whoosh'], [29.9, Gardens, 'whoosh'], [31.5, Law962, 'whoosh'], [33.2, Damage, 'thud'], [35.1, Again, 'pop'], [36.65, Choice, 'ding'],
+const SCENES: [number, React.FC][] = [
+  [0, Hook], [1.36, Fall], [4.3, Law911], [7.7, Fallen], [9.4, Picking],
+  [12.4, Found], [13.9, Report], [15.05, Ten], [17.9, Whose], [19.1, Law965],
+  [21.15, Months], [22.35, Law973], [23.2, Yours], [24.35, Swarm], [26.2, Run],
+  [27.0, Law961], [29.9, Gardens], [31.5, Law962], [33.2, Damage], [35.1, Again], [36.65, Choice],
 ];
 
 /** One to three words at a time, the spoken one in gold. */
@@ -269,12 +204,10 @@ const Captions = () => {
 
 const Reel = () => (
   <AbsoluteFill style={{ fontFamily: 'Inter', color: INK, background: DARK }}>
-    <Audio src={staticFile('voice.mp3')} />
-    <Audio src={staticFile('music.wav')} volume={0.1} loop />
-    {SCENES.map(([start, Scene, sfx], i) => (
+    <Audio src={staticFile('voice.m4a')} />
+    {SCENES.map(([start, Scene], i) => (
       <Sequence key={i} from={f(start)} durationInFrames={f(i + 1 < SCENES.length ? SCENES[i + 1][0] : END) - f(start)}>
         <Scene />
-        <Audio src={staticFile(`${sfx}.wav`)} volume={0.22} />
       </Sequence>
     ))}
     <div style={{ position: 'absolute', top: 110, left: 60, background: DARK, borderLeft: `12px solid ${GOLD}`, padding: '10px 24px', fontSize: 38, fontWeight: 900, letterSpacing: 3 }}>SOUNDS MADE UP</div>

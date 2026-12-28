@@ -1,0 +1,39 @@
+{
+ "clips": [
+  {
+   "id": "ref-noah-oma",
+   "source": "file",
+   "file": "veo/halloween/noah-oma-turnip.mp4"
+  },
+  {
+   "id": "apple-fall",
+   "source": "veo",
+   "file": "veo/law-reels/apple-fall.mp4",
+   "aspect": "9:16",
+   "referenceFrom": "ref-noah-oma",
+   "seconds": 8,
+   "credit": "Made with Google Gemini Omni",
+   "prompt": "A sunny autumn garden. A low wooden fence divides two back gardens. The grandmother stands on her side under her apple tree. [0-2s] A ripe red apple drops from a branch that hangs over the fence. [2-4s] It lands in the grass on the young man's side. [4-8s] He picks it up, looks at it and smiles; the grandmother watches over the fence, raises an eyebrow and then smiles. Medium shot, both people large in the frame. Keep the same two characters and 3D animation style as the reference image (the young man with curly black hair and blue T-shirt; the grandmother with short grey curly hair, round glasses and purple cardigan), but WITHOUT the hat, cape or pumpkin. New place and daylight as described. No logos, no brand names, no text or signs, no letters or numbers anywhere. Keep the bottom quarter of the frame calm."
+  },
+  {
+   "id": "found-money",
+   "source": "veo",
+   "file": "veo/law-reels/found-money.mp4",
+   "aspect": "9:16",
+   "referenceFrom": "ref-noah-oma",
+   "seconds": 8,
+   "credit": "Made with Google Gemini Omni",
+   "prompt": "A quiet German pavement on a bright autumn day. Only the young man is in this video. He finds a small closed brown leather coin purse with a plain brass clasp. No banknotes and no coins are ever visible. [0-2s] He spots the purse on the ground and picks it up. [2-4s] He looks left and right and shrugs, wondering whose it is. [4-8s] He breaks into a big happy smile and holds the closed purse up. Waist-up, large in the frame. Keep the same two characters and 3D animation style as the reference image (the young man with curly black hair and blue T-shirt; the grandmother with short grey curly hair, round glasses and purple cardigan), but WITHOUT the hat, cape or pumpkin. New place and daylight as described. No logos, no brand names, no text or signs, no letters or numbers anywhere. Keep the bottom quarter of the frame calm."
+  },
+  {
+   "id": "bee-chase",
+   "source": "veo",
+   "file": "veo/law-reels/bee-chase.mp4",
+   "aspect": "9:16",
+   "referenceFrom": "ref-noah-oma",
+   "seconds": 8,
+   "credit": "Made with Google Gemini Omni",
+   "prompt": "A sunny garden. [0-3s] The young man runs fast after a buzzing swarm of bees, through an open wooden garden gate into the grandmother's garden. [3-5s] He bumps into a clay flower pot, which tips over and breaks. [5-8s] He stops, sheepish; the grandmother stands with hands on her hips, shaking her head with a small smile. Full figures, large in the frame, camera follows him. Keep the same two characters and 3D animation style as the reference image (the young man with curly black hair and blue T-shirt; the grandmother with short grey curly hair, round glasses and purple cardigan), but WITHOUT the hat, cape or pumpkin. New place and daylight as described. No logos, no brand names, no text or signs, no letters or numbers anywhere. Keep the bottom quarter of the frame calm."
+  }
+ ]
+}
