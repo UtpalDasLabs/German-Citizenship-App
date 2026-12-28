@@ -109,11 +109,11 @@ for (const c of todo) {
     : c.referenceFrom
       ? ' Keep the people, place and visual style of this reference image.'
       : '';
-  input.push({ type: 'text', text: `Create one ${c.seconds ?? 8}-second video, 16:9 landscape, no on-screen text, no speech.${look} ${c.prompt}` });
+  input.push({ type: 'text', text: `Create one ${c.seconds ?? 8}-second video, ${c.aspect === '9:16' ? '9:16 portrait' : '16:9 landscape'}, no on-screen text, no speech.${look} ${c.prompt}` });
   let result = 'ok';
   try {
     process.stdout.write(`${c.id}: generating… `);
-    let it = await api(`${API}/interactions`, { method: 'POST', body: JSON.stringify({ model, response_modalities: ['video'], input }) });
+    let it = await api(`${API}/interactions`, { method: 'POST', body: JSON.stringify({ model, response_modalities: ['video'], input, ...(c.aspect ? { response_format: { type: 'video', aspect_ratio: c.aspect } } : {}) }) });
     while (it.status && !['completed', 'failed', 'cancelled'].includes(it.status)) {
       await new Promise((r) => setTimeout(r, 10000));
       it = await api(`${API}/interactions/${it.id}`);
